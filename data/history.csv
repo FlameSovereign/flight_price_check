@@ -2092,6 +2092,7 @@ atl-any:beijing,2027-05-01,,2026-11-24,3480,google
 atl-any:beijing,2027-05-01,,2026-11-25,3480,google
 atl-any:beijing,2027-05-01,,2026-11-26,3480,google
 atl-any:beijing,2027-05-01,,2026-11-27,3480,google
+atl-any:beijing,2027-05-01,,2026-11-28,3480,google
 atl-any:beijing,2027-05-03,,2026-08-11,2916,google
 atl-any:beijing,2027-05-03,,2026-08-12,2916,google
 atl-any:beijing,2027-05-03,,2026-08-13,2916,google
@@ -2200,7 +2201,8 @@ atl-any:beijing,2027-05-03,,2026-11-23,3944,google
 atl-any:beijing,2027-05-03,,2026-11-24,3940,google
 atl-any:beijing,2027-05-03,,2026-11-25,3938,google
 atl-any:beijing,2027-05-03,,2026-11-26,3938,google
-atl-any:beijing,2027-05-03,,2026-11-27,3963,google
+atl-any:beijing,2027-05-03,,2026-11-27,3944,google
+atl-any:beijing,2027-05-03,,2026-11-28,3967,google
 atl-any:beijing,2027-05-05,,2026-08-11,3950,google
 atl-any:beijing,2027-05-05,,2026-08-12,3950,google
 atl-any:beijing,2027-05-05,,2026-08-13,3950,google
@@ -2309,7 +2311,8 @@ atl-any:beijing,2027-05-05,,2026-11-23,3671,google
 atl-any:beijing,2027-05-05,,2026-11-24,3668,google
 atl-any:beijing,2027-05-05,,2026-11-25,3667,google
 atl-any:beijing,2027-05-05,,2026-11-26,3667,google
-atl-any:beijing,2027-05-05,,2026-11-27,3689,google
+atl-any:beijing,2027-05-05,,2026-11-27,3667,google
+atl-any:beijing,2027-05-05,,2026-11-28,3693,google
 atl-any:beijing,2027-05-07,,2026-08-11,3216,google
 atl-any:beijing,2027-05-07,,2026-08-12,3216,google
 atl-any:beijing,2027-05-07,,2026-08-13,3216,google
@@ -2418,7 +2421,8 @@ atl-any:beijing,2027-05-07,,2026-11-23,4334,google
 atl-any:beijing,2027-05-07,,2026-11-24,4330,google
 atl-any:beijing,2027-05-07,,2026-11-25,4329,google
 atl-any:beijing,2027-05-07,,2026-11-26,4329,google
-atl-any:beijing,2027-05-07,,2026-11-27,4335,google
+atl-any:beijing,2027-05-07,,2026-11-27,4329,google
+atl-any:beijing,2027-05-07,,2026-11-28,4361,google
 atl-any:beijing,2027-05-09,,2026-08-11,3726,google
 atl-any:beijing,2027-05-09,,2026-08-12,3726,google
 atl-any:beijing,2027-05-09,,2026-08-13,3726,google
@@ -2528,6 +2532,7 @@ atl-any:beijing,2027-05-09,,2026-11-24,3480,google
 atl-any:beijing,2027-05-09,,2026-11-25,3480,google
 atl-any:beijing,2027-05-09,,2026-11-26,3685,google
 atl-any:beijing,2027-05-09,,2026-11-27,3480,google
+atl-any:beijing,2027-05-09,,2026-11-28,3480,google
 atl-any:beijing,2027-05-11,,2026-08-11,4203,google
 atl-any:beijing,2027-05-11,,2026-08-12,4203,google
 atl-any:beijing,2027-05-11,,2026-08-13,2916,google
@@ -2636,6 +2641,8 @@ atl-any:beijing,2027-05-11,,2026-11-23,3410,google
 atl-any:beijing,2027-05-11,,2026-11-24,3480,google
 atl-any:beijing,2027-05-11,,2026-11-25,3480,google
 atl-any:beijing,2027-05-11,,2026-11-26,3480,google
+atl-any:beijing,2027-05-11,,2026-11-27,3480,google
+atl-any:beijing,2027-05-11,,2026-11-28,3480,google
 atl-any:beijing,2027-05-13,,2026-08-11,4203,google
 atl-any:beijing,2027-05-13,,2026-08-12,4203,google
 atl-any:beijing,2027-05-13,,2026-08-13,4203,google
@@ -2743,6 +2750,9 @@ atl-any:beijing,2027-05-13,,2026-11-22,3840,google
 atl-any:beijing,2027-05-13,,2026-11-23,3480,google
 atl-any:beijing,2027-05-13,,2026-11-24,3480,google
 atl-any:beijing,2027-05-13,,2026-11-25,3480,google
+atl-any:beijing,2027-05-13,,2026-11-26,3480,google
+atl-any:beijing,2027-05-13,,2026-11-27,3480,google
+atl-any:beijing,2027-05-13,,2026-11-28,3480,google
 atl-any:beijing,2027-05-13,2027-08-01,2026-10-30,9195,observed
 atl-any:beijing,2027-05-13,2027-08-01,2026-10-31,9149,observed
 atl-any:beijing,2027-05-13,2027-08-01,2026-11-01,9158,observed
@@ -2761,6 +2771,7 @@ atl-any:beijing,2027-05-13,2027-08-01,2026-11-15,8361,observed
 atl-any:beijing,2027-05-13,2027-08-01,2026-11-16,8361,observed
 atl-any:beijing,2027-05-13,2027-08-01,2026-11-20,8476,observed
 atl-any:beijing,2027-05-13,2027-08-01,2026-11-22,8475,observed
+atl-any:beijing,2027-05-13,2027-08-01,2026-11-28,8459,observed
 atl-any:beijing,2027-05-13,2027-08-07,2026-10-30,8896,observed
 atl-any:beijing,2027-05-13,2027-08-07,2026-10-31,8850,observed
 atl-any:beijing,2027-05-13,2027-08-07,2026-11-02,8859,observed
@@ -2825,6 +2836,7 @@ atl-any:beijing,2027-05-13,2027-08-19,2026-11-21,8222,observed
 atl-any:beijing,2027-05-13,2027-08-19,2026-11-23,8222,observed
 atl-any:beijing,2027-05-13,2027-08-19,2026-11-24,8197,observed
 atl-any:beijing,2027-05-13,2027-08-19,2026-11-25,8203,observed
+atl-any:beijing,2027-05-13,2027-08-19,2026-11-28,8207,observed
 atl-any:beijing,2027-05-13,2027-08-25,2026-10-30,8896,observed
 atl-any:beijing,2027-05-13,2027-08-25,2026-10-31,8850,observed
 atl-any:beijing,2027-05-13,2027-08-25,2026-11-01,8859,observed
@@ -2848,6 +2860,7 @@ atl-any:beijing,2027-05-13,2027-08-25,2026-11-21,8222,observed
 atl-any:beijing,2027-05-13,2027-08-25,2026-11-22,8222,observed
 atl-any:beijing,2027-05-13,2027-08-25,2026-11-23,8222,observed
 atl-any:beijing,2027-05-13,2027-08-25,2026-11-27,8212,observed
+atl-any:beijing,2027-05-13,2027-08-25,2026-11-28,8207,observed
 atl-any:beijing,2027-05-15,,2026-08-11,4219,google
 atl-any:beijing,2027-05-15,,2026-08-12,3216,google
 atl-any:beijing,2027-05-15,,2026-08-13,3216,google
@@ -2957,6 +2970,7 @@ atl-any:beijing,2027-05-15,,2026-11-24,3480,google
 atl-any:beijing,2027-05-15,,2026-11-25,3480,google
 atl-any:beijing,2027-05-15,,2026-11-26,3480,google
 atl-any:beijing,2027-05-15,,2026-11-27,3480,google
+atl-any:beijing,2027-05-15,,2026-11-28,3480,google
 atl-any:beijing,2027-05-17,,2026-08-11,4203,google
 atl-any:beijing,2027-05-17,,2026-08-12,2916,google
 atl-any:beijing,2027-05-17,,2026-08-13,2916,google
@@ -3065,7 +3079,8 @@ atl-any:beijing,2027-05-17,,2026-11-23,3944,google
 atl-any:beijing,2027-05-17,,2026-11-24,3940,google
 atl-any:beijing,2027-05-17,,2026-11-25,3938,google
 atl-any:beijing,2027-05-17,,2026-11-26,3938,google
-atl-any:beijing,2027-05-17,,2026-11-27,3963,google
+atl-any:beijing,2027-05-17,,2026-11-27,3944,google
+atl-any:beijing,2027-05-17,,2026-11-28,3967,google
 atl-any:beijing,2027-05-17,2027-08-01,2026-10-11,9466,observed
 atl-any:beijing,2027-05-17,2027-08-01,2026-10-13,9460,observed
 atl-any:beijing,2027-05-17,2027-08-01,2026-10-14,9462,observed
@@ -3175,6 +3190,7 @@ atl-any:beijing,2027-05-17,2027-08-13,2026-11-17,8108,observed
 atl-any:beijing,2027-05-17,2027-08-13,2026-11-20,8130,observed
 atl-any:beijing,2027-05-17,2027-08-13,2026-11-21,8513,observed
 atl-any:beijing,2027-05-17,2027-08-13,2026-11-25,8494,observed
+atl-any:beijing,2027-05-17,2027-08-13,2026-11-28,8498,observed
 atl-any:beijing,2027-05-17,2027-08-19,2026-10-22,9180,observed
 atl-any:beijing,2027-05-17,2027-08-19,2026-10-23,9166,observed
 atl-any:beijing,2027-05-17,2027-08-19,2026-10-24,9166,observed
@@ -3225,6 +3241,7 @@ atl-any:beijing,2027-05-17,2027-08-25,2026-11-21,8513,observed
 atl-any:beijing,2027-05-17,2027-08-25,2026-11-23,8513,observed
 atl-any:beijing,2027-05-17,2027-08-25,2026-11-24,8488,observed
 atl-any:beijing,2027-05-17,2027-08-25,2026-11-25,8500,observed
+atl-any:beijing,2027-05-17,2027-08-25,2026-11-28,8498,observed
 atl-any:beijing,2027-05-19,,2026-08-11,4203,google
 atl-any:beijing,2027-05-19,,2026-08-12,4203,google
 atl-any:beijing,2027-05-19,,2026-08-13,4222,google
@@ -3333,7 +3350,8 @@ atl-any:beijing,2027-05-19,,2026-11-23,3944,google
 atl-any:beijing,2027-05-19,,2026-11-24,3940,google
 atl-any:beijing,2027-05-19,,2026-11-25,3938,google
 atl-any:beijing,2027-05-19,,2026-11-26,3938,google
-atl-any:beijing,2027-05-19,,2026-11-27,3963,google
+atl-any:beijing,2027-05-19,,2026-11-27,3944,google
+atl-any:beijing,2027-05-19,,2026-11-28,3967,google
 atl-any:beijing,2027-05-21,,2026-08-11,4203,google
 atl-any:beijing,2027-05-21,,2026-08-12,3216,google
 atl-any:beijing,2027-05-21,,2026-08-13,3216,google
@@ -3468,6 +3486,7 @@ atl-any:beijing,2027-05-21,2027-08-01,2026-11-21,8590,observed
 atl-any:beijing,2027-05-21,2027-08-01,2026-11-22,8589,observed
 atl-any:beijing,2027-05-21,2027-08-01,2026-11-23,8589,observed
 atl-any:beijing,2027-05-21,2027-08-01,2026-11-24,8565,observed
+atl-any:beijing,2027-05-21,2027-08-01,2026-11-28,8617,observed
 atl-any:beijing,2027-05-21,2027-08-07,2026-10-21,9417,observed
 atl-any:beijing,2027-05-21,2027-08-07,2026-10-22,9423,observed
 atl-any:beijing,2027-05-21,2027-08-07,2026-10-24,9406,observed
@@ -3498,6 +3517,7 @@ atl-any:beijing,2027-05-21,2027-08-07,2026-11-22,8336,observed
 atl-any:beijing,2027-05-21,2027-08-07,2026-11-23,8336,observed
 atl-any:beijing,2027-05-21,2027-08-07,2026-11-24,8312,observed
 atl-any:beijing,2027-05-21,2027-08-07,2026-11-27,8363,observed
+atl-any:beijing,2027-05-21,2027-08-07,2026-11-28,8365,observed
 atl-any:beijing,2027-05-21,2027-08-13,2026-10-21,9865,observed
 atl-any:beijing,2027-05-21,2027-08-13,2026-10-22,9423,observed
 atl-any:beijing,2027-05-21,2027-08-13,2026-10-24,9406,observed
@@ -3552,6 +3572,7 @@ atl-any:beijing,2027-05-21,2027-08-19,2026-11-22,8336,observed
 atl-any:beijing,2027-05-21,2027-08-19,2026-11-24,8312,observed
 atl-any:beijing,2027-05-21,2027-08-19,2026-11-25,8355,observed
 atl-any:beijing,2027-05-21,2027-08-19,2026-11-27,8363,observed
+atl-any:beijing,2027-05-21,2027-08-19,2026-11-28,8365,observed
 atl-any:beijing,2027-05-21,2027-08-25,2026-10-29,9139,observed
 atl-any:beijing,2027-05-21,2027-08-25,2026-10-30,9139,observed
 atl-any:beijing,2027-05-21,2027-08-25,2026-10-31,9159,observed
@@ -3577,6 +3598,7 @@ atl-any:beijing,2027-05-21,2027-08-25,2026-11-22,8336,observed
 atl-any:beijing,2027-05-21,2027-08-25,2026-11-23,8336,observed
 atl-any:beijing,2027-05-21,2027-08-25,2026-11-26,8360,observed
 atl-any:beijing,2027-05-21,2027-08-25,2026-11-27,8373,observed
+atl-any:beijing,2027-05-21,2027-08-25,2026-11-28,8365,observed
 atl-any:beijing,2027-05-23,,2026-08-11,4203,google
 atl-any:beijing,2027-05-23,,2026-08-12,4225,google
 atl-any:beijing,2027-05-23,,2026-08-13,4225,google
@@ -3685,6 +3707,8 @@ atl-any:beijing,2027-05-23,,2026-11-23,3410,google
 atl-any:beijing,2027-05-23,,2026-11-24,3480,google
 atl-any:beijing,2027-05-23,,2026-11-25,3480,google
 atl-any:beijing,2027-05-23,,2026-11-26,3480,google
+atl-any:beijing,2027-05-23,,2026-11-27,3480,google
+atl-any:beijing,2027-05-23,,2026-11-28,3685,google
 atl-any:beijing,2027-05-25,,2026-08-11,4236,google
 atl-any:beijing,2027-05-25,,2026-08-12,4258,google
 atl-any:beijing,2027-05-25,,2026-08-13,4258,google
@@ -3816,6 +3840,7 @@ atl-any:beijing,2027-05-25,2027-08-01,2026-11-21,8491,observed
 atl-any:beijing,2027-05-25,2027-08-01,2026-11-23,8490,observed
 atl-any:beijing,2027-05-25,2027-08-01,2026-11-25,8533,observed
 atl-any:beijing,2027-05-25,2027-08-01,2026-11-27,8533,observed
+atl-any:beijing,2027-05-25,2027-08-01,2026-11-28,8529,observed
 atl-any:beijing,2027-05-25,2027-08-07,2026-10-21,9417,observed
 atl-any:beijing,2027-05-25,2027-08-07,2026-10-22,9423,observed
 atl-any:beijing,2027-05-25,2027-08-07,2026-10-29,9095,observed
@@ -3840,6 +3865,7 @@ atl-any:beijing,2027-05-25,2027-08-07,2026-11-21,8238,observed
 atl-any:beijing,2027-05-25,2027-08-07,2026-11-22,8237,observed
 atl-any:beijing,2027-05-25,2027-08-07,2026-11-23,8237,observed
 atl-any:beijing,2027-05-25,2027-08-07,2026-11-25,8274,observed
+atl-any:beijing,2027-05-25,2027-08-07,2026-11-28,8277,observed
 atl-any:beijing,2027-05-25,2027-08-13,2026-10-22,9423,observed
 atl-any:beijing,2027-05-25,2027-08-13,2026-10-29,9095,observed
 atl-any:beijing,2027-05-25,2027-08-13,2026-10-30,9095,observed
@@ -3864,6 +3890,7 @@ atl-any:beijing,2027-05-25,2027-08-13,2026-11-22,8237,observed
 atl-any:beijing,2027-05-25,2027-08-13,2026-11-24,8213,observed
 atl-any:beijing,2027-05-25,2027-08-13,2026-11-25,8274,observed
 atl-any:beijing,2027-05-25,2027-08-13,2026-11-27,8283,observed
+atl-any:beijing,2027-05-25,2027-08-13,2026-11-28,8277,observed
 atl-any:beijing,2027-05-25,2027-08-19,2026-10-29,9095,observed
 atl-any:beijing,2027-05-25,2027-08-19,2026-10-30,9095,observed
 atl-any:beijing,2027-05-25,2027-08-19,2026-10-31,9114,observed
@@ -3885,6 +3912,7 @@ atl-any:beijing,2027-05-25,2027-08-19,2026-11-22,8237,observed
 atl-any:beijing,2027-05-25,2027-08-19,2026-11-23,8237,observed
 atl-any:beijing,2027-05-25,2027-08-19,2026-11-25,8274,observed
 atl-any:beijing,2027-05-25,2027-08-19,2026-11-27,8273,observed
+atl-any:beijing,2027-05-25,2027-08-19,2026-11-28,8277,observed
 atl-any:beijing,2027-05-25,2027-08-25,2026-10-29,9095,observed
 atl-any:beijing,2027-05-25,2027-08-25,2026-10-30,9095,observed
 atl-any:beijing,2027-05-25,2027-08-25,2026-10-31,9114,observed
@@ -4012,8 +4040,10 @@ atl-any:beijing,2027-05-27,,2026-11-21,4023,google
 atl-any:beijing,2027-05-27,,2026-11-22,4023,google
 atl-any:beijing,2027-05-27,,2026-11-23,4364,google
 atl-any:beijing,2027-05-27,,2026-11-24,4359,google
-atl-any:beijing,2027-05-27,,2026-11-25,4359,google
+atl-any:beijing,2027-05-27,,2026-11-25,4358,google
 atl-any:beijing,2027-05-27,,2026-11-26,4134,google
+atl-any:beijing,2027-05-27,,2026-11-27,4134,google
+atl-any:beijing,2027-05-27,,2026-11-28,4390,google
 atl-any:beijing,2027-05-29,,2026-08-11,3216,google
 atl-any:beijing,2027-05-29,,2026-08-12,3216,google
 atl-any:beijing,2027-05-29,,2026-08-13,3216,google
@@ -4122,7 +4152,8 @@ atl-any:beijing,2027-05-29,,2026-11-23,3929,google
 atl-any:beijing,2027-05-29,,2026-11-24,3929,google
 atl-any:beijing,2027-05-29,,2026-11-25,3991,google
 atl-any:beijing,2027-05-29,,2026-11-26,3991,google
-atl-any:beijing,2027-05-29,,2026-11-27,3999,google
+atl-any:beijing,2027-05-29,,2026-11-27,3991,google
+atl-any:beijing,2027-05-29,,2026-11-28,3999,google
 atl-any:beijing,2027-05-29,2027-08-01,2026-10-11,9709,observed
 atl-any:beijing,2027-05-29,2027-08-01,2026-10-13,9697,observed
 atl-any:beijing,2027-05-29,2027-08-01,2026-10-14,9699,observed
@@ -4155,6 +4186,7 @@ atl-any:beijing,2027-05-29,2027-08-01,2026-11-21,8988,observed
 atl-any:beijing,2027-05-29,2027-08-01,2026-11-22,8987,observed
 atl-any:beijing,2027-05-29,2027-08-01,2026-11-24,8962,observed
 atl-any:beijing,2027-05-29,2027-08-01,2026-11-25,8974,observed
+atl-any:beijing,2027-05-29,2027-08-01,2026-11-28,8971,observed
 atl-any:beijing,2027-05-29,2027-08-07,2026-10-13,9404,observed
 atl-any:beijing,2027-05-29,2027-08-07,2026-10-14,9399,observed
 atl-any:beijing,2027-05-29,2027-08-07,2026-10-15,9403,observed
@@ -4195,6 +4227,7 @@ atl-any:beijing,2027-05-29,2027-08-07,2026-11-21,8735,observed
 atl-any:beijing,2027-05-29,2027-08-07,2026-11-22,8734,observed
 atl-any:beijing,2027-05-29,2027-08-07,2026-11-23,8734,observed
 atl-any:beijing,2027-05-29,2027-08-07,2026-11-27,8717,observed
+atl-any:beijing,2027-05-29,2027-08-07,2026-11-28,8719,observed
 atl-any:beijing,2027-05-29,2027-08-13,2026-10-17,9433,observed
 atl-any:beijing,2027-05-29,2027-08-13,2026-10-18,9433,observed
 atl-any:beijing,2027-05-29,2027-08-13,2026-10-19,9433,observed
@@ -4228,6 +4261,7 @@ atl-any:beijing,2027-05-29,2027-08-13,2026-11-19,8724,observed
 atl-any:beijing,2027-05-29,2027-08-13,2026-11-22,8734,observed
 atl-any:beijing,2027-05-29,2027-08-13,2026-11-24,8709,observed
 atl-any:beijing,2027-05-29,2027-08-13,2026-11-27,8727,observed
+atl-any:beijing,2027-05-29,2027-08-13,2026-11-28,8719,observed
 atl-any:beijing,2027-05-29,2027-08-19,2026-10-23,9409,observed
 atl-any:beijing,2027-05-29,2027-08-19,2026-10-24,9409,observed
 atl-any:beijing,2027-05-29,2027-08-19,2026-10-25,9404,observed
@@ -4384,7 +4418,8 @@ atl-any:beijing,2027-05-31,,2026-11-23,3973,google
 atl-any:beijing,2027-05-31,,2026-11-24,3969,google
 atl-any:beijing,2027-05-31,,2026-11-25,3968,google
 atl-any:beijing,2027-05-31,,2026-11-26,3968,google
-atl-any:beijing,2027-05-31,,2026-11-27,3993,google
+atl-any:beijing,2027-05-31,,2026-11-27,3974,google
+atl-any:beijing,2027-05-31,,2026-11-28,3997,google
 atl-any:beijing,2027-06-02,,2026-08-11,2916,google
 atl-any:beijing,2027-06-02,,2026-08-12,2916,google
 atl-any:beijing,2027-06-02,,2026-08-13,2916,google
@@ -5525,6 +5560,7 @@ atl-any:beijing:back,2027-08-01,,2026-11-24,2806,google
 atl-any:beijing:back,2027-08-01,,2026-11-25,2812,google
 atl-any:beijing:back,2027-08-01,,2026-11-26,2812,google
 atl-any:beijing:back,2027-08-01,,2026-11-27,2812,google
+atl-any:beijing:back,2027-08-01,,2026-11-28,2812,google
 atl-any:beijing:back,2027-08-04,,2026-08-17,4044,google
 atl-any:beijing:back,2027-08-04,,2026-08-18,4044,google
 atl-any:beijing:back,2027-08-04,,2026-08-19,4046,google
@@ -5628,6 +5664,7 @@ atl-any:beijing:back,2027-08-04,,2026-11-24,2751,google
 atl-any:beijing:back,2027-08-04,,2026-11-25,2756,google
 atl-any:beijing:back,2027-08-04,,2026-11-26,2756,google
 atl-any:beijing:back,2027-08-04,,2026-11-27,2756,google
+atl-any:beijing:back,2027-08-04,,2026-11-28,2756,google
 atl-any:beijing:back,2027-08-07,,2026-08-20,4237,google
 atl-any:beijing:back,2027-08-07,,2026-08-21,4246,google
 atl-any:beijing:back,2027-08-07,,2026-08-22,4249,google
@@ -5727,7 +5764,8 @@ atl-any:beijing:back,2027-08-07,,2026-11-23,2809,google
 atl-any:beijing:back,2027-08-07,,2026-11-24,2809,google
 atl-any:beijing:back,2027-08-07,,2026-11-25,2815,google
 atl-any:beijing:back,2027-08-07,,2026-11-26,2815,google
-atl-any:beijing:back,2027-08-07,,2026-11-27,4036,google
+atl-any:beijing:back,2027-08-07,,2026-11-27,2815,google
+atl-any:beijing:back,2027-08-07,,2026-11-28,2815,google
 atl-any:beijing:back,2027-08-10,,2026-08-23,3783,google
 atl-any:beijing:back,2027-08-10,,2026-08-24,3783,google
 atl-any:beijing:back,2027-08-10,,2026-08-25,3783,google
@@ -5803,7 +5841,7 @@ atl-any:beijing:back,2027-08-10,,2026-11-02,2758,google
 atl-any:beijing:back,2027-08-10,,2026-11-03,2758,google
 atl-any:beijing:back,2027-08-10,,2026-11-04,2763,google
 atl-any:beijing:back,2027-08-10,,2026-11-05,2753,google
-atl-any:beijing:back,2027-08-10,,2026-11-06,2754,google
+atl-any:beijing:back,2027-08-10,,2026-11-06,2752,google
 atl-any:beijing:back,2027-08-10,,2026-11-07,2746,google
 atl-any:beijing:back,2027-08-10,,2026-11-08,2751,google
 atl-any:beijing:back,2027-08-10,,2026-11-09,2751,google
@@ -5824,7 +5862,8 @@ atl-any:beijing:back,2027-08-10,,2026-11-23,2754,google
 atl-any:beijing:back,2027-08-10,,2026-11-24,2754,google
 atl-any:beijing:back,2027-08-10,,2026-11-25,3476,google
 atl-any:beijing:back,2027-08-10,,2026-11-26,3476,google
-atl-any:beijing:back,2027-08-10,,2026-11-27,3476,google
+atl-any:beijing:back,2027-08-10,,2026-11-27,2759,google
+atl-any:beijing:back,2027-08-10,,2026-11-28,2759,google
 atl-any:beijing:back,2027-08-13,,2026-08-26,4089,google
 atl-any:beijing:back,2027-08-13,,2026-08-27,4090,google
 atl-any:beijing:back,2027-08-13,,2026-08-28,4088,google
@@ -5897,7 +5936,7 @@ atl-any:beijing:back,2027-08-13,,2026-11-02,2758,google
 atl-any:beijing:back,2027-08-13,,2026-11-03,2758,google
 atl-any:beijing:back,2027-08-13,,2026-11-04,2763,google
 atl-any:beijing:back,2027-08-13,,2026-11-05,2753,google
-atl-any:beijing:back,2027-08-13,,2026-11-06,2754,google
+atl-any:beijing:back,2027-08-13,,2026-11-06,2752,google
 atl-any:beijing:back,2027-08-13,,2026-11-07,2746,google
 atl-any:beijing:back,2027-08-13,,2026-11-08,2751,google
 atl-any:beijing:back,2027-08-13,,2026-11-09,2751,google
@@ -5919,6 +5958,7 @@ atl-any:beijing:back,2027-08-13,,2026-11-24,2751,google
 atl-any:beijing:back,2027-08-13,,2026-11-25,2756,google
 atl-any:beijing:back,2027-08-13,,2026-11-26,2756,google
 atl-any:beijing:back,2027-08-13,,2026-11-27,2756,google
+atl-any:beijing:back,2027-08-13,,2026-11-28,2756,google
 atl-any:beijing:back,2027-08-16,,2026-08-29,4057,google
 atl-any:beijing:back,2027-08-16,,2026-08-30,4054,google
 atl-any:beijing:back,2027-08-16,,2026-08-31,4054,google
@@ -5988,7 +6028,7 @@ atl-any:beijing:back,2027-08-16,,2026-11-02,2758,google
 atl-any:beijing:back,2027-08-16,,2026-11-03,2758,google
 atl-any:beijing:back,2027-08-16,,2026-11-04,2763,google
 atl-any:beijing:back,2027-08-16,,2026-11-05,2753,google
-atl-any:beijing:back,2027-08-16,,2026-11-06,2752,google
+atl-any:beijing:back,2027-08-16,,2026-11-06,2754,google
 atl-any:beijing:back,2027-08-16,,2026-11-07,2746,google
 atl-any:beijing:back,2027-08-16,,2026-11-08,2751,google
 atl-any:beijing:back,2027-08-16,,2026-11-09,2751,google
@@ -6010,6 +6050,7 @@ atl-any:beijing:back,2027-08-16,,2026-11-24,2751,google
 atl-any:beijing:back,2027-08-16,,2026-11-25,2756,google
 atl-any:beijing:back,2027-08-16,,2026-11-26,2756,google
 atl-any:beijing:back,2027-08-16,,2026-11-27,2756,google
+atl-any:beijing:back,2027-08-16,,2026-11-28,2756,google
 atl-any:beijing:back,2027-08-19,,2026-09-01,2701,google
 atl-any:beijing:back,2027-08-19,,2026-09-02,2701,google
 atl-any:beijing:back,2027-08-19,,2026-09-03,2704,google
@@ -6096,7 +6137,9 @@ atl-any:beijing:back,2027-08-19,,2026-11-22,2754,google
 atl-any:beijing:back,2027-08-19,,2026-11-23,2754,google
 atl-any:beijing:back,2027-08-19,,2026-11-24,2754,google
 atl-any:beijing:back,2027-08-19,,2026-11-25,2759,google
-atl-any:beijing:back,2027-08-19,,2026-11-26,2759,google
+atl-any:beijing:back,2027-08-19,,2026-11-26,3476,google
+atl-any:beijing:back,2027-08-19,,2026-11-27,2759,google
+atl-any:beijing:back,2027-08-19,,2026-11-28,2759,google
 atl-any:beijing:back,2027-08-22,,2026-09-04,2761,google
 atl-any:beijing:back,2027-08-22,,2026-09-05,2761,google
 atl-any:beijing:back,2027-08-22,,2026-09-06,2764,google
@@ -6182,6 +6225,7 @@ atl-any:beijing:back,2027-08-22,,2026-11-24,2806,google
 atl-any:beijing:back,2027-08-22,,2026-11-25,2812,google
 atl-any:beijing:back,2027-08-22,,2026-11-26,2812,google
 atl-any:beijing:back,2027-08-22,,2026-11-27,2812,google
+atl-any:beijing:back,2027-08-22,,2026-11-28,2812,google
 atl-any:beijing:back,2027-08-25,,2026-09-07,3788,google
 atl-any:beijing:back,2027-08-25,,2026-09-08,3788,google
 atl-any:beijing:back,2027-08-25,,2026-09-09,3788,google
@@ -6264,6 +6308,7 @@ atl-any:beijing:back,2027-08-25,,2026-11-24,2751,google
 atl-any:beijing:back,2027-08-25,,2026-11-25,2756,google
 atl-any:beijing:back,2027-08-25,,2026-11-26,2756,google
 atl-any:beijing:back,2027-08-25,,2026-11-27,2756,google
+atl-any:beijing:back,2027-08-25,,2026-11-28,2756,google
 atl-any:china,2027-05-01,,2026-10-12,3836,observed
 atl-any:china,2027-05-01,,2026-10-13,4023,observed
 atl-any:china,2027-05-01,,2026-10-15,3690,observed
@@ -6296,6 +6341,7 @@ atl-any:china,2027-05-01,,2026-11-21,3410,observed
 atl-any:china,2027-05-01,,2026-11-22,3410,observed
 atl-any:china,2027-05-01,,2026-11-23,3177,observed
 atl-any:china,2027-05-01,,2026-11-26,3177,observed
+atl-any:china,2027-05-01,,2026-11-28,3177,observed
 atl-any:china,2027-05-01,2027-08-01,2026-10-13,9096,observed
 atl-any:china,2027-05-01,2027-08-01,2026-10-14,9092,observed
 atl-any:china,2027-05-01,2027-08-01,2026-10-19,9118,observed
@@ -6420,6 +6466,7 @@ atl-any:china,2027-05-03,,2026-11-22,2922,observed
 atl-any:china,2027-05-03,,2026-11-24,2877,observed
 atl-any:china,2027-05-03,,2026-11-25,2877,observed
 atl-any:china,2027-05-03,,2026-11-26,2877,observed
+atl-any:china,2027-05-03,,2026-11-28,2877,observed
 atl-any:china,2027-05-05,,2026-10-13,3777,observed
 atl-any:china,2027-05-05,,2026-10-14,3777,observed
 atl-any:china,2027-05-05,,2026-10-16,3777,observed
@@ -6459,6 +6506,7 @@ atl-any:china,2027-05-05,,2026-11-22,3659,observed
 atl-any:china,2027-05-05,,2026-11-24,3656,observed
 atl-any:china,2027-05-05,,2026-11-26,3655,observed
 atl-any:china,2027-05-05,,2026-11-27,3660,observed
+atl-any:china,2027-05-05,,2026-11-28,3678,observed
 atl-any:china,2027-05-05,2027-08-01,2026-10-13,9096,observed
 atl-any:china,2027-05-05,2027-08-01,2026-10-14,9088,observed
 atl-any:china,2027-05-05,2027-08-01,2026-10-15,9090,observed
@@ -6508,6 +6556,7 @@ atl-any:china,2027-05-05,2027-08-07,2026-11-11,8756,observed
 atl-any:china,2027-05-05,2027-08-07,2026-11-20,7819,observed
 atl-any:china,2027-05-05,2027-08-07,2026-11-22,7824,observed
 atl-any:china,2027-05-05,2027-08-07,2026-11-23,7824,observed
+atl-any:china,2027-05-05,2027-08-07,2026-11-28,7809,observed
 atl-any:china,2027-05-05,2027-08-13,2026-10-17,8797,observed
 atl-any:china,2027-05-05,2027-08-13,2026-10-19,8818,observed
 atl-any:china,2027-05-05,2027-08-13,2026-10-20,8805,observed
@@ -6593,6 +6642,7 @@ atl-any:china,2027-05-07,,2026-11-21,3986,observed
 atl-any:china,2027-05-07,,2026-11-22,3222,observed
 atl-any:china,2027-05-07,,2026-11-24,3708,observed
 atl-any:china,2027-05-07,,2026-11-27,3708,observed
+atl-any:china,2027-05-07,,2026-11-28,3708,observed
 atl-any:china,2027-05-09,,2026-10-12,3222,observed
 atl-any:china,2027-05-09,,2026-10-13,3222,observed
 atl-any:china,2027-05-09,,2026-10-14,3222,observed
@@ -6633,6 +6683,7 @@ atl-any:china,2027-05-09,,2026-11-22,3177,observed
 atl-any:china,2027-05-09,,2026-11-24,3480,observed
 atl-any:china,2027-05-09,,2026-11-25,3480,observed
 atl-any:china,2027-05-09,,2026-11-27,3480,observed
+atl-any:china,2027-05-09,,2026-11-28,3480,observed
 atl-any:china,2027-05-09,2027-08-01,2026-10-13,8950,observed
 atl-any:china,2027-05-09,2027-08-01,2026-10-15,8945,observed
 atl-any:china,2027-05-09,2027-08-01,2026-10-16,8948,observed
@@ -6710,6 +6761,7 @@ atl-any:china,2027-05-09,2027-08-19,2026-11-08,8733,observed
 atl-any:china,2027-05-09,2027-08-19,2026-11-09,8733,observed
 atl-any:china,2027-05-09,2027-08-19,2026-11-10,8740,observed
 atl-any:china,2027-05-09,2027-08-19,2026-11-21,7823,observed
+atl-any:china,2027-05-09,2027-08-19,2026-11-28,7907,observed
 atl-any:china,2027-05-09,2027-08-25,2026-10-29,8622,observed
 atl-any:china,2027-05-09,2027-08-25,2026-10-31,8626,observed
 atl-any:china,2027-05-09,2027-08-25,2026-11-03,8655,observed
@@ -6753,6 +6805,7 @@ atl-any:china,2027-05-11,,2026-11-20,3410,observed
 atl-any:china,2027-05-11,,2026-11-21,3410,observed
 atl-any:china,2027-05-11,,2026-11-23,3291,observed
 atl-any:china,2027-05-11,,2026-11-24,3291,observed
+atl-any:china,2027-05-11,,2026-11-28,3291,observed
 atl-any:china,2027-05-13,,2026-10-12,3777,observed
 atl-any:china,2027-05-13,,2026-10-14,3777,observed
 atl-any:china,2027-05-13,,2026-10-17,3566,observed
@@ -6789,6 +6842,7 @@ atl-any:china,2027-05-13,,2026-11-22,3408,observed
 atl-any:china,2027-05-13,,2026-11-24,3408,observed
 atl-any:china,2027-05-13,,2026-11-25,3408,observed
 atl-any:china,2027-05-13,,2026-11-26,3408,observed
+atl-any:china,2027-05-13,,2026-11-28,3408,observed
 atl-any:china,2027-05-13,2027-08-01,2026-10-13,8950,observed
 atl-any:china,2027-05-13,2027-08-01,2026-10-14,8946,observed
 atl-any:china,2027-05-13,2027-08-01,2026-10-17,9028,observed
@@ -6837,6 +6891,7 @@ atl-any:china,2027-05-13,2027-08-07,2026-11-10,8632,observed
 atl-any:china,2027-05-13,2027-08-07,2026-11-11,8555,observed
 atl-any:china,2027-05-13,2027-08-07,2026-11-20,7824,observed
 atl-any:china,2027-05-13,2027-08-07,2026-11-21,7824,observed
+atl-any:china,2027-05-13,2027-08-07,2026-11-28,7804,observed
 atl-any:china,2027-05-13,2027-08-13,2026-10-17,8718,observed
 atl-any:china,2027-05-13,2027-08-13,2026-10-19,8728,observed
 atl-any:china,2027-05-13,2027-08-13,2026-10-20,8722,observed
@@ -6879,6 +6934,7 @@ atl-any:china,2027-05-13,2027-08-19,2026-11-20,7824,observed
 atl-any:china,2027-05-13,2027-08-19,2026-11-21,7823,observed
 atl-any:china,2027-05-13,2027-08-19,2026-11-22,7824,observed
 atl-any:china,2027-05-13,2027-08-19,2026-11-25,7811,observed
+atl-any:china,2027-05-13,2027-08-19,2026-11-28,7804,observed
 atl-any:china,2027-05-13,2027-08-25,2026-10-29,8622,observed
 atl-any:china,2027-05-13,2027-08-25,2026-10-30,8617,observed
 atl-any:china,2027-05-13,2027-08-25,2026-10-31,8626,observed
@@ -6970,6 +7026,7 @@ atl-any:china,2027-05-17,,2026-11-21,3231,observed
 atl-any:china,2027-05-17,,2026-11-22,3231,observed
 atl-any:china,2027-05-17,,2026-11-24,3231,observed
 atl-any:china,2027-05-17,,2026-11-27,3231,observed
+atl-any:china,2027-05-17,,2026-11-28,3231,observed
 atl-any:china,2027-05-17,2027-08-01,2026-10-13,8950,observed
 atl-any:china,2027-05-17,2027-08-01,2026-10-17,9018,observed
 atl-any:china,2027-05-17,2027-08-01,2026-10-18,8972,observed
@@ -7061,6 +7118,7 @@ atl-any:china,2027-05-17,2027-08-25,2026-11-10,8632,observed
 atl-any:china,2027-05-17,2027-08-25,2026-11-14,7892,observed
 atl-any:china,2027-05-17,2027-08-25,2026-11-20,7915,observed
 atl-any:china,2027-05-17,2027-08-25,2026-11-22,7923,observed
+atl-any:china,2027-05-17,2027-08-25,2026-11-28,7907,observed
 atl-any:china,2027-05-19,,2026-10-13,2877,observed
 atl-any:china,2027-05-19,,2026-10-14,2877,observed
 atl-any:china,2027-05-19,,2026-10-15,2877,observed
@@ -7103,6 +7161,7 @@ atl-any:china,2027-05-19,,2026-11-23,2877,observed
 atl-any:china,2027-05-19,,2026-11-25,2877,observed
 atl-any:china,2027-05-19,,2026-11-26,2877,observed
 atl-any:china,2027-05-19,,2026-11-27,2877,observed
+atl-any:china,2027-05-19,,2026-11-28,3876,observed
 atl-any:china,2027-05-21,,2026-10-13,3500,observed
 atl-any:china,2027-05-21,,2026-10-14,3540,observed
 atl-any:china,2027-05-21,,2026-10-15,3540,observed
@@ -7184,6 +7243,7 @@ atl-any:china,2027-05-21,2027-08-07,2026-11-10,8938,observed
 atl-any:china,2027-05-21,2027-08-07,2026-11-11,8955,observed
 atl-any:china,2027-05-21,2027-08-07,2026-11-14,8050,observed
 atl-any:china,2027-05-21,2027-08-07,2026-11-21,8077,observed
+atl-any:china,2027-05-21,2027-08-07,2026-11-28,8061,observed
 atl-any:china,2027-05-21,2027-08-13,2026-10-19,8870,observed
 atl-any:china,2027-05-21,2027-08-13,2026-10-20,8858,observed
 atl-any:china,2027-05-21,2027-08-13,2026-10-21,9304,observed
@@ -7223,6 +7283,7 @@ atl-any:china,2027-05-21,2027-08-19,2026-11-17,8046,observed
 atl-any:china,2027-05-21,2027-08-19,2026-11-18,8076,observed
 atl-any:china,2027-05-21,2027-08-19,2026-11-20,8072,observed
 atl-any:china,2027-05-21,2027-08-19,2026-11-21,8076,observed
+atl-any:china,2027-05-21,2027-08-19,2026-11-28,8061,observed
 atl-any:china,2027-05-21,2027-08-25,2026-10-29,8921,observed
 atl-any:china,2027-05-21,2027-08-25,2026-10-31,8935,observed
 atl-any:china,2027-05-21,2027-08-25,2026-11-02,8935,observed
@@ -7272,6 +7333,7 @@ atl-any:china,2027-05-23,,2026-11-21,3410,observed
 atl-any:china,2027-05-23,,2026-11-22,3410,observed
 atl-any:china,2027-05-23,,2026-11-23,3410,observed
 atl-any:china,2027-05-23,,2026-11-25,3480,observed
+atl-any:china,2027-05-23,,2026-11-28,3591,observed
 atl-any:china,2027-05-25,,2026-10-13,3022,observed
 atl-any:china,2027-05-25,,2026-10-14,3022,observed
 atl-any:china,2027-05-25,,2026-10-16,3022,observed
@@ -7404,6 +7466,7 @@ atl-any:china,2027-05-25,2027-08-19,2026-11-13,8078,observed
 atl-any:china,2027-05-25,2027-08-19,2026-11-21,8017,observed
 atl-any:china,2027-05-25,2027-08-19,2026-11-22,8018,observed
 atl-any:china,2027-05-25,2027-08-19,2026-11-23,8018,observed
+atl-any:china,2027-05-25,2027-08-19,2026-11-28,8058,observed
 atl-any:china,2027-05-25,2027-08-25,2026-10-29,8876,observed
 atl-any:china,2027-05-25,2027-08-25,2026-10-30,8871,observed
 atl-any:china,2027-05-25,2027-08-25,2026-10-31,8881,observed
@@ -7455,6 +7518,7 @@ atl-any:china,2027-05-27,,2026-11-22,3915,observed
 atl-any:china,2027-05-27,,2026-11-24,3915,observed
 atl-any:china,2027-05-27,,2026-11-25,4077,observed
 atl-any:china,2027-05-27,,2026-11-26,4077,observed
+atl-any:china,2027-05-27,,2026-11-28,4077,observed
 atl-any:china,2027-05-29,,2026-10-12,4023,observed
 atl-any:china,2027-05-29,,2026-10-13,4023,observed
 atl-any:china,2027-05-29,,2026-10-14,4023,observed
@@ -7491,6 +7555,7 @@ atl-any:china,2027-05-29,,2026-11-20,3929,observed
 atl-any:china,2027-05-29,,2026-11-21,3929,observed
 atl-any:china,2027-05-29,,2026-11-22,3929,observed
 atl-any:china,2027-05-29,,2026-11-25,3991,observed
+atl-any:china,2027-05-29,,2026-11-28,3999,observed
 atl-any:china,2027-05-29,2027-08-01,2026-10-13,9205,observed
 atl-any:china,2027-05-29,2027-08-01,2026-10-14,9141,observed
 atl-any:china,2027-05-29,2027-08-01,2026-10-16,9146,observed
@@ -7514,6 +7579,7 @@ atl-any:china,2027-05-29,2027-08-01,2026-11-13,8382,observed
 atl-any:china,2027-05-29,2027-08-01,2026-11-14,8364,observed
 atl-any:china,2027-05-29,2027-08-01,2026-11-20,8330,observed
 atl-any:china,2027-05-29,2027-08-01,2026-11-22,8599,observed
+atl-any:china,2027-05-29,2027-08-01,2026-11-28,8584,observed
 atl-any:china,2027-05-29,2027-08-07,2026-10-14,8841,observed
 atl-any:china,2027-05-29,2027-08-07,2026-10-15,8844,observed
 atl-any:china,2027-05-29,2027-08-07,2026-10-16,8847,observed
@@ -7537,6 +7603,7 @@ atl-any:china,2027-05-29,2027-08-07,2026-11-13,8128,observed
 atl-any:china,2027-05-29,2027-08-07,2026-11-14,8110,observed
 atl-any:china,2027-05-29,2027-08-07,2026-11-21,8347,observed
 atl-any:china,2027-05-29,2027-08-07,2026-11-22,8347,observed
+atl-any:china,2027-05-29,2027-08-07,2026-11-28,8331,observed
 atl-any:china,2027-05-29,2027-08-13,2026-10-18,8926,observed
 atl-any:china,2027-05-29,2027-08-13,2026-10-19,8926,observed
 atl-any:china,2027-05-29,2027-08-13,2026-10-20,8920,observed
@@ -7625,6 +7692,7 @@ atl-any:china,2027-05-31,,2026-11-23,3777,observed
 atl-any:china,2027-05-31,,2026-11-24,3777,observed
 atl-any:china,2027-05-31,,2026-11-25,3915,observed
 atl-any:china,2027-05-31,,2026-11-26,3915,observed
+atl-any:china,2027-05-31,,2026-11-28,3908,observed
 atl-any:china:back,2027-08-01,,2026-10-13,2771,observed
 atl-any:china:back,2027-08-01,,2026-10-14,2771,observed
 atl-any:china:back,2027-08-01,,2026-10-15,2770,observed
@@ -7663,6 +7731,7 @@ atl-any:china:back,2027-08-01,,2026-11-23,2812,observed
 atl-any:china:back,2027-08-01,,2026-11-25,2812,observed
 atl-any:china:back,2027-08-01,,2026-11-26,2812,observed
 atl-any:china:back,2027-08-01,,2026-11-27,2812,observed
+atl-any:china:back,2027-08-01,,2026-11-28,2812,observed
 atl-any:china:back,2027-08-04,,2026-10-12,2715,observed
 atl-any:china:back,2027-08-04,,2026-10-13,2715,observed
 atl-any:china:back,2027-08-04,,2026-10-14,2715,observed
@@ -7739,6 +7808,7 @@ atl-any:china:back,2027-08-07,,2026-11-20,2814,observed
 atl-any:china:back,2027-08-07,,2026-11-22,2809,observed
 atl-any:china:back,2027-08-07,,2026-11-23,3958,observed
 atl-any:china:back,2027-08-07,,2026-11-26,3958,observed
+atl-any:china:back,2027-08-07,,2026-11-28,4036,observed
 atl-any:china:back,2027-08-10,,2026-10-13,2715,observed
 atl-any:china:back,2027-08-10,,2026-10-14,2715,observed
 atl-any:china:back,2027-08-10,,2026-10-15,2715,observed
@@ -7774,6 +7844,7 @@ atl-any:china:back,2027-08-10,,2026-11-20,3475,observed
 atl-any:china:back,2027-08-10,,2026-11-21,3470,observed
 atl-any:china:back,2027-08-10,,2026-11-22,2754,observed
 atl-any:china:back,2027-08-10,,2026-11-24,3268,observed
+atl-any:china:back,2027-08-10,,2026-11-28,2759,observed
 atl-any:china:back,2027-08-13,,2026-10-12,2715,observed
 atl-any:china:back,2027-08-13,,2026-10-13,2715,observed
 atl-any:china:back,2027-08-13,,2026-10-14,2715,observed
@@ -7809,6 +7880,7 @@ atl-any:china:back,2027-08-13,,2026-11-21,2751,observed
 atl-any:china:back,2027-08-13,,2026-11-22,2751,observed
 atl-any:china:back,2027-08-13,,2026-11-25,2756,observed
 atl-any:china:back,2027-08-13,,2026-11-27,2756,observed
+atl-any:china:back,2027-08-13,,2026-11-28,2756,observed
 atl-any:china:back,2027-08-16,,2026-10-12,2715,observed
 atl-any:china:back,2027-08-16,,2026-10-13,2715,observed
 atl-any:china:back,2027-08-16,,2026-10-14,2715,observed
@@ -7849,6 +7921,7 @@ atl-any:china:back,2027-08-16,,2026-11-22,2751,observed
 atl-any:china:back,2027-08-16,,2026-11-24,2756,observed
 atl-any:china:back,2027-08-16,,2026-11-25,2756,observed
 atl-any:china:back,2027-08-16,,2026-11-27,2756,observed
+atl-any:china:back,2027-08-16,,2026-11-28,2756,observed
 atl-any:china:back,2027-08-19,,2026-10-12,2715,observed
 atl-any:china:back,2027-08-19,,2026-10-14,2715,observed
 atl-any:china:back,2027-08-19,,2026-10-16,2746,observed
@@ -7886,6 +7959,7 @@ atl-any:china:back,2027-08-19,,2026-11-20,2758,observed
 atl-any:china:back,2027-08-19,,2026-11-21,2754,observed
 atl-any:china:back,2027-08-19,,2026-11-22,2754,observed
 atl-any:china:back,2027-08-19,,2026-11-27,3504,observed
+atl-any:china:back,2027-08-19,,2026-11-28,3504,observed
 atl-any:china:back,2027-08-22,,2026-10-12,2771,observed
 atl-any:china:back,2027-08-22,,2026-10-13,2771,observed
 atl-any:china:back,2027-08-22,,2026-10-14,2771,observed
@@ -7927,6 +8001,7 @@ atl-any:china:back,2027-08-22,,2026-11-22,2806,observed
 atl-any:china:back,2027-08-22,,2026-11-23,2812,observed
 atl-any:china:back,2027-08-22,,2026-11-26,2812,observed
 atl-any:china:back,2027-08-22,,2026-11-27,2812,observed
+atl-any:china:back,2027-08-22,,2026-11-28,2812,observed
 atl-any:china:back,2027-08-25,,2026-10-13,2715,observed
 atl-any:china:back,2027-08-25,,2026-10-14,2715,observed
 atl-any:china:back,2027-08-25,,2026-10-15,2745,observed
@@ -7966,6 +8041,7 @@ atl-any:china:back,2027-08-25,,2026-11-22,2751,observed
 atl-any:china:back,2027-08-25,,2026-11-23,2756,observed
 atl-any:china:back,2027-08-25,,2026-11-24,2756,observed
 atl-any:china:back,2027-08-25,,2026-11-27,2756,observed
+atl-any:china:back,2027-08-25,,2026-11-28,2756,observed
 atl-any:shanghai,2026-10-23,,2026-08-11,3591,google
 atl-any:shanghai,2026-10-23,,2026-08-12,3943,google
 atl-any:shanghai,2026-10-23,,2026-08-13,3943,google
@@ -10059,6 +10135,7 @@ atl-any:shanghai,2027-05-01,,2026-11-24,3480,google
 atl-any:shanghai,2027-05-01,,2026-11-25,3480,google
 atl-any:shanghai,2027-05-01,,2026-11-26,3480,google
 atl-any:shanghai,2027-05-01,,2026-11-27,3480,google
+atl-any:shanghai,2027-05-01,,2026-11-28,3480,google
 atl-any:shanghai,2027-05-01,2027-08-01,2026-10-11,9096,observed
 atl-any:shanghai,2027-05-01,2027-08-01,2026-10-12,9096,observed
 atl-any:shanghai,2027-05-01,2027-08-01,2026-10-13,9096,observed
@@ -10161,6 +10238,7 @@ atl-any:shanghai,2027-05-01,2027-08-13,2026-11-23,7967,observed
 atl-any:shanghai,2027-05-01,2027-08-13,2026-11-24,7943,observed
 atl-any:shanghai,2027-05-01,2027-08-13,2026-11-25,7899,observed
 atl-any:shanghai,2027-05-01,2027-08-13,2026-11-27,7912,observed
+atl-any:shanghai,2027-05-01,2027-08-13,2026-11-28,7907,observed
 atl-any:shanghai,2027-05-01,2027-08-19,2026-10-23,8796,observed
 atl-any:shanghai,2027-05-01,2027-08-19,2026-10-24,8796,observed
 atl-any:shanghai,2027-05-01,2027-08-19,2026-10-25,8791,observed
@@ -10186,6 +10264,7 @@ atl-any:shanghai,2027-05-01,2027-08-19,2026-11-22,7967,observed
 atl-any:shanghai,2027-05-01,2027-08-19,2026-11-25,7904,observed
 atl-any:shanghai,2027-05-01,2027-08-19,2026-11-26,7903,observed
 atl-any:shanghai,2027-05-01,2027-08-19,2026-11-27,7906,observed
+atl-any:shanghai,2027-05-01,2027-08-19,2026-11-28,7907,observed
 atl-any:shanghai,2027-05-01,2027-08-25,2026-10-29,8618,observed
 atl-any:shanghai,2027-05-01,2027-08-25,2026-10-30,8616,observed
 atl-any:shanghai,2027-05-01,2027-08-25,2026-10-31,8626,observed
@@ -10314,7 +10393,8 @@ atl-any:shanghai,2027-05-03,,2026-11-23,3819,google
 atl-any:shanghai,2027-05-03,,2026-11-24,3940,google
 atl-any:shanghai,2027-05-03,,2026-11-25,3938,google
 atl-any:shanghai,2027-05-03,,2026-11-26,3938,google
-atl-any:shanghai,2027-05-03,,2026-11-27,4386,google
+atl-any:shanghai,2027-05-03,,2026-11-27,3944,google
+atl-any:shanghai,2027-05-03,,2026-11-28,3967,google
 atl-any:shanghai,2027-05-05,,2026-08-11,2875,google
 atl-any:shanghai,2027-05-05,,2026-08-12,2875,google
 atl-any:shanghai,2027-05-05,,2026-08-13,2875,google
@@ -10423,7 +10503,8 @@ atl-any:shanghai,2027-05-05,,2026-11-23,3671,google
 atl-any:shanghai,2027-05-05,,2026-11-24,3668,google
 atl-any:shanghai,2027-05-05,,2026-11-25,3667,google
 atl-any:shanghai,2027-05-05,,2026-11-26,3667,google
-atl-any:shanghai,2027-05-05,,2026-11-27,3819,google
+atl-any:shanghai,2027-05-05,,2026-11-27,3672,google
+atl-any:shanghai,2027-05-05,,2026-11-28,3693,google
 atl-any:shanghai,2027-05-05,2027-08-01,2026-10-11,8946,observed
 atl-any:shanghai,2027-05-05,2027-08-01,2026-10-13,9096,observed
 atl-any:shanghai,2027-05-05,2027-08-01,2026-10-14,9088,observed
@@ -10456,6 +10537,7 @@ atl-any:shanghai,2027-05-05,2027-08-01,2026-11-17,8248,observed
 atl-any:shanghai,2027-05-05,2027-08-01,2026-11-22,8076,observed
 atl-any:shanghai,2027-05-05,2027-08-01,2026-11-23,8076,observed
 atl-any:shanghai,2027-05-05,2027-08-01,2026-11-27,8064,observed
+atl-any:shanghai,2027-05-05,2027-08-01,2026-11-28,8062,observed
 atl-any:shanghai,2027-05-05,2027-08-07,2026-10-11,8796,observed
 atl-any:shanghai,2027-05-05,2027-08-07,2026-10-13,8791,observed
 atl-any:shanghai,2027-05-05,2027-08-07,2026-10-14,8788,observed
@@ -10537,6 +10619,7 @@ atl-any:shanghai,2027-05-05,2027-08-19,2026-11-20,7819,observed
 atl-any:shanghai,2027-05-05,2027-08-19,2026-11-22,7824,observed
 atl-any:shanghai,2027-05-05,2027-08-19,2026-11-23,7824,observed
 atl-any:shanghai,2027-05-05,2027-08-19,2026-11-25,7806,observed
+atl-any:shanghai,2027-05-05,2027-08-19,2026-11-28,7809,observed
 atl-any:shanghai,2027-05-05,2027-08-25,2026-10-29,8622,observed
 atl-any:shanghai,2027-05-05,2027-08-25,2026-10-30,8616,observed
 atl-any:shanghai,2027-05-05,2027-08-25,2026-11-01,8781,observed
@@ -10668,7 +10751,8 @@ atl-any:shanghai,2027-05-07,,2026-11-23,4334,google
 atl-any:shanghai,2027-05-07,,2026-11-24,4330,google
 atl-any:shanghai,2027-05-07,,2026-11-25,4329,google
 atl-any:shanghai,2027-05-07,,2026-11-26,4329,google
-atl-any:shanghai,2027-05-07,,2026-11-27,4623,google
+atl-any:shanghai,2027-05-07,,2026-11-27,4335,google
+atl-any:shanghai,2027-05-07,,2026-11-28,4361,google
 atl-any:shanghai,2027-05-09,,2026-08-11,3175,google
 atl-any:shanghai,2027-05-09,,2026-08-12,3175,google
 atl-any:shanghai,2027-05-09,,2026-08-13,3175,google
@@ -10778,6 +10862,7 @@ atl-any:shanghai,2027-05-09,,2026-11-24,3480,google
 atl-any:shanghai,2027-05-09,,2026-11-25,3480,google
 atl-any:shanghai,2027-05-09,,2026-11-26,3480,google
 atl-any:shanghai,2027-05-09,,2026-11-27,3480,google
+atl-any:shanghai,2027-05-09,,2026-11-28,3480,google
 atl-any:shanghai,2027-05-09,2027-08-01,2026-10-11,8950,observed
 atl-any:shanghai,2027-05-09,2027-08-01,2026-10-13,8950,observed
 atl-any:shanghai,2027-05-09,2027-08-01,2026-10-14,8946,observed
@@ -10909,6 +10994,7 @@ atl-any:shanghai,2027-05-09,2027-08-19,2026-11-20,7824,observed
 atl-any:shanghai,2027-05-09,2027-08-19,2026-11-21,7823,observed
 atl-any:shanghai,2027-05-09,2027-08-19,2026-11-22,7824,observed
 atl-any:shanghai,2027-05-09,2027-08-19,2026-11-24,7801,observed
+atl-any:shanghai,2027-05-09,2027-08-19,2026-11-28,7907,observed
 atl-any:shanghai,2027-05-09,2027-08-25,2026-10-29,8622,observed
 atl-any:shanghai,2027-05-09,2027-08-25,2026-10-30,8621,observed
 atl-any:shanghai,2027-05-09,2027-08-25,2026-10-31,8626,observed
@@ -11040,6 +11126,7 @@ atl-any:shanghai,2027-05-11,,2026-11-24,3480,google
 atl-any:shanghai,2027-05-11,,2026-11-25,3480,google
 atl-any:shanghai,2027-05-11,,2026-11-26,3480,google
 atl-any:shanghai,2027-05-11,,2026-11-27,3480,google
+atl-any:shanghai,2027-05-11,,2026-11-28,3480,google
 atl-any:shanghai,2027-05-13,,2026-08-11,2875,google
 atl-any:shanghai,2027-05-13,,2026-08-12,2875,google
 atl-any:shanghai,2027-05-13,,2026-08-13,2875,google
@@ -11148,7 +11235,8 @@ atl-any:shanghai,2027-05-13,,2026-11-23,3410,google
 atl-any:shanghai,2027-05-13,,2026-11-24,3480,google
 atl-any:shanghai,2027-05-13,,2026-11-25,3480,google
 atl-any:shanghai,2027-05-13,,2026-11-26,3480,google
-atl-any:shanghai,2027-05-13,,2026-11-27,4245,google
+atl-any:shanghai,2027-05-13,,2026-11-27,3480,google
+atl-any:shanghai,2027-05-13,,2026-11-28,3480,google
 atl-any:shanghai,2027-05-13,2027-08-01,2026-10-11,8950,observed
 atl-any:shanghai,2027-05-13,2027-08-01,2026-10-13,8950,observed
 atl-any:shanghai,2027-05-13,2027-08-01,2026-10-14,8946,observed
@@ -11188,6 +11276,7 @@ atl-any:shanghai,2027-05-13,2027-08-01,2026-11-18,8091,observed
 atl-any:shanghai,2027-05-13,2027-08-01,2026-11-19,8071,observed
 atl-any:shanghai,2027-05-13,2027-08-01,2026-11-20,8077,observed
 atl-any:shanghai,2027-05-13,2027-08-01,2026-11-22,8076,observed
+atl-any:shanghai,2027-05-13,2027-08-01,2026-11-28,8057,observed
 atl-any:shanghai,2027-05-13,2027-08-07,2026-10-13,8645,observed
 atl-any:shanghai,2027-05-13,2027-08-07,2026-10-14,8646,observed
 atl-any:shanghai,2027-05-13,2027-08-07,2026-10-15,8644,observed
@@ -11224,6 +11313,7 @@ atl-any:shanghai,2027-05-13,2027-08-07,2026-11-21,7824,observed
 atl-any:shanghai,2027-05-13,2027-08-07,2026-11-23,7824,observed
 atl-any:shanghai,2027-05-13,2027-08-07,2026-11-24,7801,observed
 atl-any:shanghai,2027-05-13,2027-08-07,2026-11-27,7805,observed
+atl-any:shanghai,2027-05-13,2027-08-07,2026-11-28,7804,observed
 atl-any:shanghai,2027-05-13,2027-08-13,2026-10-17,8718,observed
 atl-any:shanghai,2027-05-13,2027-08-13,2026-10-18,8728,observed
 atl-any:shanghai,2027-05-13,2027-08-13,2026-10-19,8728,observed
@@ -11256,6 +11346,7 @@ atl-any:shanghai,2027-05-13,2027-08-13,2026-11-19,7818,observed
 atl-any:shanghai,2027-05-13,2027-08-13,2026-11-20,7824,observed
 atl-any:shanghai,2027-05-13,2027-08-13,2026-11-21,7823,observed
 atl-any:shanghai,2027-05-13,2027-08-13,2026-11-24,7801,observed
+atl-any:shanghai,2027-05-13,2027-08-13,2026-11-28,7804,observed
 atl-any:shanghai,2027-05-13,2027-08-19,2026-10-23,8650,observed
 atl-any:shanghai,2027-05-13,2027-08-19,2026-10-24,8650,observed
 atl-any:shanghai,2027-05-13,2027-08-19,2026-10-25,8704,observed
@@ -11303,6 +11394,7 @@ atl-any:shanghai,2027-05-13,2027-08-25,2026-11-18,7823,observed
 atl-any:shanghai,2027-05-13,2027-08-25,2026-11-21,7823,observed
 atl-any:shanghai,2027-05-13,2027-08-25,2026-11-22,7824,observed
 atl-any:shanghai,2027-05-13,2027-08-25,2026-11-27,7805,observed
+atl-any:shanghai,2027-05-13,2027-08-25,2026-11-28,7804,observed
 atl-any:shanghai,2027-05-15,,2026-08-11,3175,google
 atl-any:shanghai,2027-05-15,,2026-08-12,3175,google
 atl-any:shanghai,2027-05-15,,2026-08-13,3175,google
@@ -11520,7 +11612,8 @@ atl-any:shanghai,2027-05-17,,2026-11-23,3777,google
 atl-any:shanghai,2027-05-17,,2026-11-24,3777,google
 atl-any:shanghai,2027-05-17,,2026-11-25,3938,google
 atl-any:shanghai,2027-05-17,,2026-11-26,3938,google
-atl-any:shanghai,2027-05-17,,2026-11-27,4386,google
+atl-any:shanghai,2027-05-17,,2026-11-27,3944,google
+atl-any:shanghai,2027-05-17,,2026-11-28,3967,google
 atl-any:shanghai,2027-05-17,2027-08-01,2026-10-11,8950,observed
 atl-any:shanghai,2027-05-17,2027-08-01,2026-10-12,8950,observed
 atl-any:shanghai,2027-05-17,2027-08-01,2026-10-13,8950,observed
@@ -11632,6 +11725,7 @@ atl-any:shanghai,2027-05-17,2027-08-13,2026-11-21,7922,observed
 atl-any:shanghai,2027-05-17,2027-08-13,2026-11-22,7923,observed
 atl-any:shanghai,2027-05-17,2027-08-13,2026-11-23,7923,observed
 atl-any:shanghai,2027-05-17,2027-08-13,2026-11-25,7905,observed
+atl-any:shanghai,2027-05-17,2027-08-13,2026-11-28,7907,observed
 atl-any:shanghai,2027-05-17,2027-08-19,2026-10-23,8650,observed
 atl-any:shanghai,2027-05-17,2027-08-19,2026-10-24,8647,observed
 atl-any:shanghai,2027-05-17,2027-08-19,2026-10-25,8645,observed
@@ -11659,6 +11753,7 @@ atl-any:shanghai,2027-05-17,2027-08-19,2026-11-22,7923,observed
 atl-any:shanghai,2027-05-17,2027-08-19,2026-11-23,7923,observed
 atl-any:shanghai,2027-05-17,2027-08-19,2026-11-24,7899,observed
 atl-any:shanghai,2027-05-17,2027-08-19,2026-11-27,7906,observed
+atl-any:shanghai,2027-05-17,2027-08-19,2026-11-28,7907,observed
 atl-any:shanghai,2027-05-17,2027-08-25,2026-10-29,8618,observed
 atl-any:shanghai,2027-05-17,2027-08-25,2026-10-30,8616,observed
 atl-any:shanghai,2027-05-17,2027-08-25,2026-10-31,8692,observed
@@ -11679,6 +11774,7 @@ atl-any:shanghai,2027-05-17,2027-08-25,2026-11-23,7923,observed
 atl-any:shanghai,2027-05-17,2027-08-25,2026-11-24,7899,observed
 atl-any:shanghai,2027-05-17,2027-08-25,2026-11-25,7910,observed
 atl-any:shanghai,2027-05-17,2027-08-25,2026-11-27,7912,observed
+atl-any:shanghai,2027-05-17,2027-08-25,2026-11-28,7907,observed
 atl-any:shanghai,2027-05-19,,2026-08-11,4144,google
 atl-any:shanghai,2027-05-19,,2026-08-12,2875,google
 atl-any:shanghai,2027-05-19,,2026-08-13,2875,google
@@ -11787,7 +11883,8 @@ atl-any:shanghai,2027-05-19,,2026-11-23,3777,google
 atl-any:shanghai,2027-05-19,,2026-11-24,3777,google
 atl-any:shanghai,2027-05-19,,2026-11-25,3819,google
 atl-any:shanghai,2027-05-19,,2026-11-26,3938,google
-atl-any:shanghai,2027-05-19,,2026-11-27,4386,google
+atl-any:shanghai,2027-05-19,,2026-11-27,3944,google
+atl-any:shanghai,2027-05-19,,2026-11-28,3967,google
 atl-any:shanghai,2027-05-21,,2026-08-11,4203,google
 atl-any:shanghai,2027-05-21,,2026-08-12,3175,google
 atl-any:shanghai,2027-05-21,,2026-08-13,3175,google
@@ -11896,7 +11993,8 @@ atl-any:shanghai,2027-05-21,,2026-11-23,4077,google
 atl-any:shanghai,2027-05-21,,2026-11-24,4077,google
 atl-any:shanghai,2027-05-21,,2026-11-25,4329,google
 atl-any:shanghai,2027-05-21,,2026-11-26,4329,google
-atl-any:shanghai,2027-05-21,,2026-11-27,4623,google
+atl-any:shanghai,2027-05-21,,2026-11-27,4335,google
+atl-any:shanghai,2027-05-21,,2026-11-28,4361,google
 atl-any:shanghai,2027-05-21,2027-08-01,2026-10-11,9205,observed
 atl-any:shanghai,2027-05-21,2027-08-01,2026-10-13,9205,observed
 atl-any:shanghai,2027-05-21,2027-08-01,2026-10-14,9145,observed
@@ -11999,6 +12097,7 @@ atl-any:shanghai,2027-05-21,2027-08-13,2026-11-20,8072,observed
 atl-any:shanghai,2027-05-21,2027-08-13,2026-11-21,8076,observed
 atl-any:shanghai,2027-05-21,2027-08-13,2026-11-23,8077,observed
 atl-any:shanghai,2027-05-21,2027-08-13,2026-11-25,8143,observed
+atl-any:shanghai,2027-05-21,2027-08-13,2026-11-28,8061,observed
 atl-any:shanghai,2027-05-21,2027-08-19,2026-10-22,8862,observed
 atl-any:shanghai,2027-05-21,2027-08-19,2026-10-23,8849,observed
 atl-any:shanghai,2027-05-21,2027-08-19,2026-10-24,8849,observed
@@ -12025,6 +12124,7 @@ atl-any:shanghai,2027-05-21,2027-08-19,2026-11-18,8076,observed
 atl-any:shanghai,2027-05-21,2027-08-19,2026-11-20,8072,observed
 atl-any:shanghai,2027-05-21,2027-08-19,2026-11-22,8077,observed
 atl-any:shanghai,2027-05-21,2027-08-19,2026-11-25,8148,observed
+atl-any:shanghai,2027-05-21,2027-08-19,2026-11-28,8061,observed
 atl-any:shanghai,2027-05-21,2027-08-25,2026-10-29,8921,observed
 atl-any:shanghai,2027-05-21,2027-08-25,2026-10-30,8915,observed
 atl-any:shanghai,2027-05-21,2027-08-25,2026-10-31,8935,observed
@@ -12048,6 +12148,7 @@ atl-any:shanghai,2027-05-21,2027-08-25,2026-11-19,8066,observed
 atl-any:shanghai,2027-05-21,2027-08-25,2026-11-20,8072,observed
 atl-any:shanghai,2027-05-21,2027-08-25,2026-11-23,8077,observed
 atl-any:shanghai,2027-05-21,2027-08-25,2026-11-26,8135,observed
+atl-any:shanghai,2027-05-21,2027-08-25,2026-11-28,8061,observed
 atl-any:shanghai,2027-05-23,,2026-08-11,4203,google
 atl-any:shanghai,2027-05-23,,2026-08-12,2875,google
 atl-any:shanghai,2027-05-23,,2026-08-13,2875,google
@@ -12157,6 +12258,7 @@ atl-any:shanghai,2027-05-23,,2026-11-24,3480,google
 atl-any:shanghai,2027-05-23,,2026-11-25,3480,google
 atl-any:shanghai,2027-05-23,,2026-11-26,3480,google
 atl-any:shanghai,2027-05-23,,2026-11-27,4245,google
+atl-any:shanghai,2027-05-23,,2026-11-28,4245,google
 atl-any:shanghai,2027-05-25,,2026-08-11,4144,google
 atl-any:shanghai,2027-05-25,,2026-08-12,2875,google
 atl-any:shanghai,2027-05-25,,2026-08-13,2875,google
@@ -12266,6 +12368,7 @@ atl-any:shanghai,2027-05-25,,2026-11-24,3777,google
 atl-any:shanghai,2027-05-25,,2026-11-25,3919,google
 atl-any:shanghai,2027-05-25,,2026-11-26,3919,google
 atl-any:shanghai,2027-05-25,,2026-11-27,3919,google
+atl-any:shanghai,2027-05-25,,2026-11-28,4294,google
 atl-any:shanghai,2027-05-25,2027-08-01,2026-10-11,9205,observed
 atl-any:shanghai,2027-05-25,2027-08-01,2026-10-13,9205,observed
 atl-any:shanghai,2027-05-25,2027-08-01,2026-10-14,9141,observed
@@ -12305,6 +12408,7 @@ atl-any:shanghai,2027-05-25,2027-08-01,2026-11-20,8271,observed
 atl-any:shanghai,2027-05-25,2027-08-01,2026-11-21,8270,observed
 atl-any:shanghai,2027-05-25,2027-08-01,2026-11-22,8270,observed
 atl-any:shanghai,2027-05-25,2027-08-01,2026-11-26,8301,observed
+atl-any:shanghai,2027-05-25,2027-08-01,2026-11-28,8311,observed
 atl-any:shanghai,2027-05-25,2027-08-07,2026-10-13,8900,observed
 atl-any:shanghai,2027-05-25,2027-08-07,2026-10-15,8843,observed
 atl-any:shanghai,2027-05-25,2027-08-07,2026-10-16,8846,observed
@@ -12343,6 +12447,7 @@ atl-any:shanghai,2027-05-25,2027-08-07,2026-11-20,8018,observed
 atl-any:shanghai,2027-05-25,2027-08-07,2026-11-21,8018,observed
 atl-any:shanghai,2027-05-25,2027-08-07,2026-11-25,8060,observed
 atl-any:shanghai,2027-05-25,2027-08-07,2026-11-27,8054,observed
+atl-any:shanghai,2027-05-25,2027-08-07,2026-11-28,8058,observed
 atl-any:shanghai,2027-05-25,2027-08-13,2026-10-18,8870,observed
 atl-any:shanghai,2027-05-25,2027-08-13,2026-10-19,8870,observed
 atl-any:shanghai,2027-05-25,2027-08-13,2026-10-20,8864,observed
@@ -12377,6 +12482,7 @@ atl-any:shanghai,2027-05-25,2027-08-13,2026-11-23,8018,observed
 atl-any:shanghai,2027-05-25,2027-08-13,2026-11-24,7995,observed
 atl-any:shanghai,2027-05-25,2027-08-13,2026-11-25,8055,observed
 atl-any:shanghai,2027-05-25,2027-08-13,2026-11-27,8054,observed
+atl-any:shanghai,2027-05-25,2027-08-13,2026-11-28,8058,observed
 atl-any:shanghai,2027-05-25,2027-08-19,2026-10-23,8905,observed
 atl-any:shanghai,2027-05-25,2027-08-19,2026-10-24,8905,observed
 atl-any:shanghai,2027-05-25,2027-08-19,2026-10-25,8900,observed
@@ -12405,6 +12511,7 @@ atl-any:shanghai,2027-05-25,2027-08-19,2026-11-21,8017,observed
 atl-any:shanghai,2027-05-25,2027-08-19,2026-11-24,7995,observed
 atl-any:shanghai,2027-05-25,2027-08-19,2026-11-26,8054,observed
 atl-any:shanghai,2027-05-25,2027-08-19,2026-11-27,8048,observed
+atl-any:shanghai,2027-05-25,2027-08-19,2026-11-28,8058,observed
 atl-any:shanghai,2027-05-25,2027-08-25,2026-10-29,8876,observed
 atl-any:shanghai,2027-05-25,2027-08-25,2026-10-30,8871,observed
 atl-any:shanghai,2027-05-25,2027-08-25,2026-10-31,8881,observed
@@ -12431,6 +12538,7 @@ atl-any:shanghai,2027-05-25,2027-08-25,2026-11-22,8018,observed
 atl-any:shanghai,2027-05-25,2027-08-25,2026-11-24,7995,observed
 atl-any:shanghai,2027-05-25,2027-08-25,2026-11-26,8048,observed
 atl-any:shanghai,2027-05-25,2027-08-25,2026-11-27,8054,observed
+atl-any:shanghai,2027-05-25,2027-08-25,2026-11-28,8058,observed
 atl-any:shanghai,2027-05-27,,2026-08-11,4236,google
 atl-any:shanghai,2027-05-27,,2026-08-12,3810,google
 atl-any:shanghai,2027-05-27,,2026-08-13,3810,google
@@ -12538,6 +12646,9 @@ atl-any:shanghai,2027-05-27,,2026-11-22,4015,google
 atl-any:shanghai,2027-05-27,,2026-11-23,4077,google
 atl-any:shanghai,2027-05-27,,2026-11-24,4077,google
 atl-any:shanghai,2027-05-27,,2026-11-25,4077,google
+atl-any:shanghai,2027-05-27,,2026-11-26,4077,google
+atl-any:shanghai,2027-05-27,,2026-11-27,4077,google
+atl-any:shanghai,2027-05-27,,2026-11-28,4077,google
 atl-any:shanghai,2027-05-29,,2026-08-11,3175,google
 atl-any:shanghai,2027-05-29,,2026-08-12,3175,google
 atl-any:shanghai,2027-05-29,,2026-08-13,3175,google
@@ -12646,6 +12757,8 @@ atl-any:shanghai,2027-05-29,,2026-11-23,4077,google
 atl-any:shanghai,2027-05-29,,2026-11-24,4077,google
 atl-any:shanghai,2027-05-29,,2026-11-25,4077,google
 atl-any:shanghai,2027-05-29,,2026-11-26,4077,google
+atl-any:shanghai,2027-05-29,,2026-11-27,4077,google
+atl-any:shanghai,2027-05-29,,2026-11-28,4077,google
 atl-any:shanghai,2027-05-29,2027-08-01,2026-10-11,9205,observed
 atl-any:shanghai,2027-05-29,2027-08-01,2026-10-13,9205,observed
 atl-any:shanghai,2027-05-29,2027-08-01,2026-10-14,9141,observed
@@ -12684,6 +12797,7 @@ atl-any:shanghai,2027-05-29,2027-08-01,2026-11-21,8599,observed
 atl-any:shanghai,2027-05-29,2027-08-01,2026-11-22,8599,observed
 atl-any:shanghai,2027-05-29,2027-08-01,2026-11-24,8576,observed
 atl-any:shanghai,2027-05-29,2027-08-01,2026-11-25,8576,observed
+atl-any:shanghai,2027-05-29,2027-08-01,2026-11-28,8584,observed
 atl-any:shanghai,2027-05-29,2027-08-07,2026-10-13,8900,observed
 atl-any:shanghai,2027-05-29,2027-08-07,2026-10-14,8841,observed
 atl-any:shanghai,2027-05-29,2027-08-07,2026-10-16,8847,observed
@@ -12718,6 +12832,7 @@ atl-any:shanghai,2027-05-29,2027-08-07,2026-11-21,8347,observed
 atl-any:shanghai,2027-05-29,2027-08-07,2026-11-22,8347,observed
 atl-any:shanghai,2027-05-29,2027-08-07,2026-11-23,8347,observed
 atl-any:shanghai,2027-05-29,2027-08-07,2026-11-27,8327,observed
+atl-any:shanghai,2027-05-29,2027-08-07,2026-11-28,8331,observed
 atl-any:shanghai,2027-05-29,2027-08-13,2026-10-18,8926,observed
 atl-any:shanghai,2027-05-29,2027-08-13,2026-10-19,8926,observed
 atl-any:shanghai,2027-05-29,2027-08-13,2026-10-20,8920,observed
@@ -12747,6 +12862,7 @@ atl-any:shanghai,2027-05-29,2027-08-13,2026-11-19,8066,observed
 atl-any:shanghai,2027-05-29,2027-08-13,2026-11-20,8077,observed
 atl-any:shanghai,2027-05-29,2027-08-13,2026-11-21,8346,observed
 atl-any:shanghai,2027-05-29,2027-08-13,2026-11-23,8347,observed
+atl-any:shanghai,2027-05-29,2027-08-13,2026-11-28,8331,observed
 atl-any:shanghai,2027-05-29,2027-08-19,2026-10-23,8905,observed
 atl-any:shanghai,2027-05-29,2027-08-19,2026-10-24,8947,observed
 atl-any:shanghai,2027-05-29,2027-08-19,2026-10-25,8945,observed
@@ -12776,6 +12892,7 @@ atl-any:shanghai,2027-05-29,2027-08-19,2026-11-22,8347,observed
 atl-any:shanghai,2027-05-29,2027-08-19,2026-11-23,8347,observed
 atl-any:shanghai,2027-05-29,2027-08-19,2026-11-25,8328,observed
 atl-any:shanghai,2027-05-29,2027-08-19,2026-11-27,8321,observed
+atl-any:shanghai,2027-05-29,2027-08-19,2026-11-28,8331,observed
 atl-any:shanghai,2027-05-29,2027-08-25,2026-10-29,8917,observed
 atl-any:shanghai,2027-05-29,2027-08-25,2026-10-30,8916,observed
 atl-any:shanghai,2027-05-29,2027-08-25,2026-10-31,8925,observed
@@ -12904,7 +13021,8 @@ atl-any:shanghai,2027-05-31,,2026-11-23,3777,google
 atl-any:shanghai,2027-05-31,,2026-11-24,3777,google
 atl-any:shanghai,2027-05-31,,2026-11-25,3777,google
 atl-any:shanghai,2027-05-31,,2026-11-26,3968,google
-atl-any:shanghai,2027-05-31,,2026-11-27,4386,google
+atl-any:shanghai,2027-05-31,,2026-11-27,3974,google
+atl-any:shanghai,2027-05-31,,2026-11-28,3997,google
 atl-any:shanghai,2027-06-02,,2026-08-11,2875,google
 atl-any:shanghai,2027-06-02,,2026-08-12,2875,google
 atl-any:shanghai,2027-06-02,,2026-08-13,2875,google
@@ -14048,7 +14166,8 @@ atl-any:shanghai:back,2027-08-01,,2026-11-23,3950,google
 atl-any:shanghai:back,2027-08-01,,2026-11-24,3950,google
 atl-any:shanghai:back,2027-08-01,,2026-11-25,3958,google
 atl-any:shanghai:back,2027-08-01,,2026-11-26,4036,google
-atl-any:shanghai:back,2027-08-01,,2026-11-27,4036,google
+atl-any:shanghai:back,2027-08-01,,2026-11-27,4315,google
+atl-any:shanghai:back,2027-08-01,,2026-11-28,4315,google
 atl-any:shanghai:back,2027-08-04,,2026-08-13,3333,google
 atl-any:shanghai:back,2027-08-04,,2026-08-14,3334,google
 atl-any:shanghai:back,2027-08-04,,2026-08-15,3334,google
@@ -14155,7 +14274,8 @@ atl-any:shanghai:back,2027-08-04,,2026-11-23,3808,google
 atl-any:shanghai:back,2027-08-04,,2026-11-24,3808,google
 atl-any:shanghai:back,2027-08-04,,2026-11-25,3815,google
 atl-any:shanghai:back,2027-08-04,,2026-11-26,3815,google
-atl-any:shanghai:back,2027-08-04,,2026-11-27,3815,google
+atl-any:shanghai:back,2027-08-04,,2026-11-27,3895,google
+atl-any:shanghai:back,2027-08-04,,2026-11-28,3895,google
 atl-any:shanghai:back,2027-08-07,,2026-08-21,3489,google
 atl-any:shanghai:back,2027-08-07,,2026-08-22,3492,google
 atl-any:shanghai:back,2027-08-07,,2026-08-23,3494,google
@@ -14255,6 +14375,7 @@ atl-any:shanghai:back,2027-08-07,,2026-11-24,3950,google
 atl-any:shanghai:back,2027-08-07,,2026-11-25,3958,google
 atl-any:shanghai:back,2027-08-07,,2026-11-26,3958,google
 atl-any:shanghai:back,2027-08-07,,2026-11-27,3958,google
+atl-any:shanghai:back,2027-08-07,,2026-11-28,3958,google
 atl-any:shanghai:back,2027-08-10,,2026-08-19,3910,google
 atl-any:shanghai:back,2027-08-10,,2026-08-20,3909,google
 atl-any:shanghai:back,2027-08-10,,2026-08-21,3917,google
@@ -14333,7 +14454,7 @@ atl-any:shanghai:back,2027-08-10,,2026-11-01,3817,google
 atl-any:shanghai:back,2027-08-10,,2026-11-02,3817,google
 atl-any:shanghai:back,2027-08-10,,2026-11-03,3817,google
 atl-any:shanghai:back,2027-08-10,,2026-11-04,3824,google
-atl-any:shanghai:back,2027-08-10,,2026-11-05,3806,google
+atl-any:shanghai:back,2027-08-10,,2026-11-05,3811,google
 atl-any:shanghai:back,2027-08-10,,2026-11-06,3812,google
 atl-any:shanghai:back,2027-08-10,,2026-11-07,3802,google
 atl-any:shanghai:back,2027-08-10,,2026-11-08,3808,google
@@ -14353,6 +14474,10 @@ atl-any:shanghai:back,2027-08-10,,2026-11-21,3814,google
 atl-any:shanghai:back,2027-08-10,,2026-11-22,3808,google
 atl-any:shanghai:back,2027-08-10,,2026-11-23,3808,google
 atl-any:shanghai:back,2027-08-10,,2026-11-24,3808,google
+atl-any:shanghai:back,2027-08-10,,2026-11-25,3815,google
+atl-any:shanghai:back,2027-08-10,,2026-11-26,3815,google
+atl-any:shanghai:back,2027-08-10,,2026-11-27,3815,google
+atl-any:shanghai:back,2027-08-10,,2026-11-28,3815,google
 atl-any:shanghai:back,2027-08-13,,2026-08-27,3783,google
 atl-any:shanghai:back,2027-08-13,,2026-08-28,3782,google
 atl-any:shanghai:back,2027-08-13,,2026-08-29,3782,google
@@ -14424,8 +14549,8 @@ atl-any:shanghai:back,2027-08-13,,2026-11-02,3817,google
 atl-any:shanghai:back,2027-08-13,,2026-11-03,3817,google
 atl-any:shanghai:back,2027-08-13,,2026-11-04,3824,google
 atl-any:shanghai:back,2027-08-13,,2026-11-05,3811,google
-atl-any:shanghai:back,2027-08-13,,2026-11-06,3812,google
-atl-any:shanghai:back,2027-08-13,,2026-11-07,3802,google
+atl-any:shanghai:back,2027-08-13,,2026-11-06,3810,google
+atl-any:shanghai:back,2027-08-13,,2026-11-07,3801,google
 atl-any:shanghai:back,2027-08-13,,2026-11-08,3808,google
 atl-any:shanghai:back,2027-08-13,,2026-11-09,3808,google
 atl-any:shanghai:back,2027-08-13,,2026-11-10,3808,google
@@ -14446,6 +14571,7 @@ atl-any:shanghai:back,2027-08-13,,2026-11-24,3808,google
 atl-any:shanghai:back,2027-08-13,,2026-11-25,3815,google
 atl-any:shanghai:back,2027-08-13,,2026-11-26,3815,google
 atl-any:shanghai:back,2027-08-13,,2026-11-27,3815,google
+atl-any:shanghai:back,2027-08-13,,2026-11-28,3815,google
 atl-any:shanghai:back,2027-08-16,,2026-08-25,3922,google
 atl-any:shanghai:back,2027-08-16,,2026-08-26,3921,google
 atl-any:shanghai:back,2027-08-16,,2026-08-27,3922,google
@@ -14540,7 +14666,8 @@ atl-any:shanghai:back,2027-08-16,,2026-11-23,3808,google
 atl-any:shanghai:back,2027-08-16,,2026-11-24,3808,google
 atl-any:shanghai:back,2027-08-16,,2026-11-25,3958,google
 atl-any:shanghai:back,2027-08-16,,2026-11-26,3958,google
-atl-any:shanghai:back,2027-08-16,,2026-11-27,3958,google
+atl-any:shanghai:back,2027-08-16,,2026-11-27,4124,google
+atl-any:shanghai:back,2027-08-16,,2026-11-28,3958,google
 atl-any:shanghai:back,2027-08-19,,2026-08-28,3921,google
 atl-any:shanghai:back,2027-08-19,,2026-08-29,3921,google
 atl-any:shanghai:back,2027-08-19,,2026-08-30,3918,google
@@ -14611,7 +14738,7 @@ atl-any:shanghai:back,2027-08-19,,2026-11-02,3817,google
 atl-any:shanghai:back,2027-08-19,,2026-11-03,3817,google
 atl-any:shanghai:back,2027-08-19,,2026-11-04,3824,google
 atl-any:shanghai:back,2027-08-19,,2026-11-05,3811,google
-atl-any:shanghai:back,2027-08-19,,2026-11-06,3812,google
+atl-any:shanghai:back,2027-08-19,,2026-11-06,3810,google
 atl-any:shanghai:back,2027-08-19,,2026-11-07,3802,google
 atl-any:shanghai:back,2027-08-19,,2026-11-08,3808,google
 atl-any:shanghai:back,2027-08-19,,2026-11-09,3808,google
@@ -14632,6 +14759,8 @@ atl-any:shanghai:back,2027-08-19,,2026-11-23,3808,google
 atl-any:shanghai:back,2027-08-19,,2026-11-24,3808,google
 atl-any:shanghai:back,2027-08-19,,2026-11-25,3815,google
 atl-any:shanghai:back,2027-08-19,,2026-11-26,3815,google
+atl-any:shanghai:back,2027-08-19,,2026-11-27,3815,google
+atl-any:shanghai:back,2027-08-19,,2026-11-28,3815,google
 atl-any:shanghai:back,2027-08-22,,2026-08-31,4137,google
 atl-any:shanghai:back,2027-08-22,,2026-09-01,4137,google
 atl-any:shanghai:back,2027-08-22,,2026-09-02,4137,google
@@ -14721,6 +14850,7 @@ atl-any:shanghai:back,2027-08-22,,2026-11-24,3950,google
 atl-any:shanghai:back,2027-08-22,,2026-11-25,3958,google
 atl-any:shanghai:back,2027-08-22,,2026-11-26,4036,google
 atl-any:shanghai:back,2027-08-22,,2026-11-27,4036,google
+atl-any:shanghai:back,2027-08-22,,2026-11-28,4036,google
 atl-any:shanghai:back,2027-08-25,,2026-09-03,4089,google
 atl-any:shanghai:back,2027-08-25,,2026-09-04,4091,google
 atl-any:shanghai:back,2027-08-25,,2026-09-05,4091,google
@@ -14785,7 +14915,7 @@ atl-any:shanghai:back,2027-08-25,,2026-11-02,3817,google
 atl-any:shanghai:back,2027-08-25,,2026-11-03,3817,google
 atl-any:shanghai:back,2027-08-25,,2026-11-04,3824,google
 atl-any:shanghai:back,2027-08-25,,2026-11-05,3811,google
-atl-any:shanghai:back,2027-08-25,,2026-11-06,3812,google
+atl-any:shanghai:back,2027-08-25,,2026-11-06,3810,google
 atl-any:shanghai:back,2027-08-25,,2026-11-07,3802,google
 atl-any:shanghai:back,2027-08-25,,2026-11-08,3808,google
 atl-any:shanghai:back,2027-08-25,,2026-11-09,3808,google
@@ -14807,6 +14937,7 @@ atl-any:shanghai:back,2027-08-25,,2026-11-24,3808,google
 atl-any:shanghai:back,2027-08-25,,2026-11-25,3815,google
 atl-any:shanghai:back,2027-08-25,,2026-11-26,3815,google
 atl-any:shanghai:back,2027-08-25,,2026-11-27,3815,google
+atl-any:shanghai:back,2027-08-25,,2026-11-28,3815,google
 atl-japan:beijing,2026-10-23,,2026-10-11,7187,observed
 atl-japan:beijing,2026-10-29,,2026-10-11,5498,observed
 atl-japan:beijing,2026-11-04,,2026-10-11,5498,observed
@@ -14883,6 +15014,7 @@ atl-japan:beijing,2027-05-01,,2026-11-23,4777,observed
 atl-japan:beijing,2027-05-01,,2026-11-24,4777,observed
 atl-japan:beijing,2027-05-01,,2026-11-25,4777,observed
 atl-japan:beijing,2027-05-01,,2026-11-27,4777,observed
+atl-japan:beijing,2027-05-01,,2026-11-28,4777,observed
 atl-japan:beijing,2027-05-03,,2026-10-11,4839,observed
 atl-japan:beijing,2027-05-03,,2026-10-12,4839,observed
 atl-japan:beijing,2027-05-03,,2026-10-13,4839,observed
@@ -14930,6 +15062,7 @@ atl-japan:beijing,2027-05-03,,2026-11-24,4503,observed
 atl-japan:beijing,2027-05-03,,2026-11-25,4503,observed
 atl-japan:beijing,2027-05-03,,2026-11-26,4503,observed
 atl-japan:beijing,2027-05-03,,2026-11-27,4503,observed
+atl-japan:beijing,2027-05-03,,2026-11-28,4503,observed
 atl-japan:beijing,2027-05-05,,2026-10-11,5779,observed
 atl-japan:beijing,2027-05-05,,2026-10-12,4839,observed
 atl-japan:beijing,2027-05-05,,2026-10-13,4839,observed
@@ -15019,6 +15152,7 @@ atl-japan:beijing,2027-05-07,,2026-11-24,4777,observed
 atl-japan:beijing,2027-05-07,,2026-11-25,4777,observed
 atl-japan:beijing,2027-05-07,,2026-11-26,4777,observed
 atl-japan:beijing,2027-05-07,,2026-11-27,4777,observed
+atl-japan:beijing,2027-05-07,,2026-11-28,4777,observed
 atl-japan:beijing,2027-05-09,,2026-10-11,5089,observed
 atl-japan:beijing,2027-05-09,,2026-10-12,5089,observed
 atl-japan:beijing,2027-05-09,,2026-10-14,5089,observed
@@ -15101,6 +15235,7 @@ atl-japan:beijing,2027-05-11,,2026-11-22,4433,observed
 atl-japan:beijing,2027-05-11,,2026-11-23,4503,observed
 atl-japan:beijing,2027-05-11,,2026-11-24,4503,observed
 atl-japan:beijing,2027-05-11,,2026-11-25,4503,observed
+atl-japan:beijing,2027-05-11,,2026-11-28,4503,observed
 atl-japan:beijing,2027-05-13,,2026-10-11,4839,observed
 atl-japan:beijing,2027-05-13,,2026-10-14,4839,observed
 atl-japan:beijing,2027-05-13,,2026-10-15,4839,observed
@@ -15267,6 +15402,7 @@ atl-japan:beijing,2027-05-19,,2026-11-24,4503,observed
 atl-japan:beijing,2027-05-19,,2026-11-25,4503,observed
 atl-japan:beijing,2027-05-19,,2026-11-26,4503,observed
 atl-japan:beijing,2027-05-19,,2026-11-27,4503,observed
+atl-japan:beijing,2027-05-19,,2026-11-28,4503,observed
 atl-japan:beijing,2027-05-21,,2026-10-11,6998,observed
 atl-japan:beijing,2027-05-21,,2026-10-12,5089,observed
 atl-japan:beijing,2027-05-21,,2026-10-13,5089,observed
@@ -15349,6 +15485,7 @@ atl-japan:beijing,2027-05-23,,2026-11-22,4707,observed
 atl-japan:beijing,2027-05-23,,2026-11-23,4707,observed
 atl-japan:beijing,2027-05-23,,2026-11-24,4777,observed
 atl-japan:beijing,2027-05-23,,2026-11-27,4777,observed
+atl-japan:beijing,2027-05-23,,2026-11-28,4777,observed
 atl-japan:beijing,2027-05-25,,2026-10-11,4839,observed
 atl-japan:beijing,2027-05-25,,2026-10-12,4839,observed
 atl-japan:beijing,2027-05-25,,2026-10-13,5068,observed
@@ -15391,6 +15528,7 @@ atl-japan:beijing,2027-05-25,,2026-11-22,4839,observed
 atl-japan:beijing,2027-05-25,,2026-11-23,4839,observed
 atl-japan:beijing,2027-05-25,,2026-11-24,4839,observed
 atl-japan:beijing,2027-05-25,,2026-11-27,4839,observed
+atl-japan:beijing,2027-05-25,,2026-11-28,4839,observed
 atl-japan:beijing,2027-05-27,,2026-10-11,4839,observed
 atl-japan:beijing,2027-05-27,,2026-10-12,5773,observed
 atl-japan:beijing,2027-05-27,,2026-10-13,5773,observed
@@ -15477,6 +15615,7 @@ atl-japan:beijing,2027-05-29,,2026-11-24,5089,observed
 atl-japan:beijing,2027-05-29,,2026-11-25,5089,observed
 atl-japan:beijing,2027-05-29,,2026-11-26,5089,observed
 atl-japan:beijing,2027-05-29,,2026-11-27,5089,observed
+atl-japan:beijing,2027-05-29,,2026-11-28,5089,observed
 atl-japan:beijing,2027-05-31,,2026-10-11,5716,observed
 atl-japan:beijing,2027-05-31,,2026-10-12,5716,observed
 atl-japan:beijing,2027-05-31,,2026-10-13,5068,observed
@@ -15522,6 +15661,7 @@ atl-japan:beijing,2027-05-31,,2026-11-24,4839,observed
 atl-japan:beijing,2027-05-31,,2026-11-25,4839,observed
 atl-japan:beijing,2027-05-31,,2026-11-26,4839,observed
 atl-japan:beijing,2027-05-31,,2026-11-27,4839,observed
+atl-japan:beijing,2027-05-31,,2026-11-28,4839,observed
 atl-japan:beijing,2027-06-02,,2026-10-11,5716,observed
 atl-japan:beijing,2027-06-08,,2026-10-11,4839,observed
 atl-japan:beijing,2027-06-14,,2026-10-11,5068,observed
@@ -15582,6 +15722,7 @@ atl-japan:beijing:back,2027-08-01,,2026-11-24,5073,observed
 atl-japan:beijing:back,2027-08-01,,2026-11-25,5073,observed
 atl-japan:beijing:back,2027-08-01,,2026-11-26,6724,observed
 atl-japan:beijing:back,2027-08-01,,2026-11-27,6724,observed
+atl-japan:beijing:back,2027-08-01,,2026-11-28,6724,observed
 atl-japan:beijing:back,2027-08-04,,2026-10-11,3902,observed
 atl-japan:beijing:back,2027-08-04,,2026-10-12,3902,observed
 atl-japan:beijing:back,2027-08-04,,2026-10-13,3902,observed
@@ -15626,6 +15767,7 @@ atl-japan:beijing:back,2027-08-04,,2026-11-23,3918,observed
 atl-japan:beijing:back,2027-08-04,,2026-11-24,3918,observed
 atl-japan:beijing:back,2027-08-04,,2026-11-25,3918,observed
 atl-japan:beijing:back,2027-08-04,,2026-11-27,3918,observed
+atl-japan:beijing:back,2027-08-04,,2026-11-28,3918,observed
 atl-japan:beijing:back,2027-08-07,,2026-10-11,9167,observed
 atl-japan:beijing:back,2027-08-07,,2026-10-12,7427,observed
 atl-japan:beijing:back,2027-08-07,,2026-10-13,5656,observed
@@ -15670,6 +15812,7 @@ atl-japan:beijing:back,2027-08-07,,2026-11-24,5679,observed
 atl-japan:beijing:back,2027-08-07,,2026-11-25,6568,observed
 atl-japan:beijing:back,2027-08-07,,2026-11-26,6568,observed
 atl-japan:beijing:back,2027-08-07,,2026-11-27,6724,observed
+atl-japan:beijing:back,2027-08-07,,2026-11-28,6885,observed
 atl-japan:beijing:back,2027-08-10,,2026-10-11,9167,observed
 atl-japan:beijing:back,2027-08-10,,2026-10-12,9167,observed
 atl-japan:beijing:back,2027-08-10,,2026-10-13,9167,observed
@@ -15714,6 +15857,7 @@ atl-japan:beijing:back,2027-08-10,,2026-11-23,5073,observed
 atl-japan:beijing:back,2027-08-10,,2026-11-24,5073,observed
 atl-japan:beijing:back,2027-08-10,,2026-11-25,6286,observed
 atl-japan:beijing:back,2027-08-10,,2026-11-26,6286,observed
+atl-japan:beijing:back,2027-08-10,,2026-11-28,6286,observed
 atl-japan:beijing:back,2027-08-13,,2026-10-11,6542,observed
 atl-japan:beijing:back,2027-08-13,,2026-10-12,6542,observed
 atl-japan:beijing:back,2027-08-13,,2026-10-13,6542,observed
@@ -15756,6 +15900,7 @@ atl-japan:beijing:back,2027-08-13,,2026-11-21,5668,observed
 atl-japan:beijing:back,2027-08-13,,2026-11-23,5679,observed
 atl-japan:beijing:back,2027-08-13,,2026-11-24,5679,observed
 atl-japan:beijing:back,2027-08-13,,2026-11-26,5679,observed
+atl-japan:beijing:back,2027-08-13,,2026-11-28,6568,observed
 atl-japan:beijing:back,2027-08-16,,2026-10-11,4907,observed
 atl-japan:beijing:back,2027-08-16,,2026-10-12,4907,observed
 atl-japan:beijing:back,2027-08-16,,2026-10-13,4907,observed
@@ -15796,6 +15941,7 @@ atl-japan:beijing:back,2027-08-16,,2026-11-24,4926,observed
 atl-japan:beijing:back,2027-08-16,,2026-11-25,4926,observed
 atl-japan:beijing:back,2027-08-16,,2026-11-26,4926,observed
 atl-japan:beijing:back,2027-08-16,,2026-11-27,4926,observed
+atl-japan:beijing:back,2027-08-16,,2026-11-28,4926,observed
 atl-japan:beijing:back,2027-08-19,,2026-10-11,3902,observed
 atl-japan:beijing:back,2027-08-19,,2026-10-12,3902,observed
 atl-japan:beijing:back,2027-08-19,,2026-10-13,3902,observed
@@ -15838,6 +15984,7 @@ atl-japan:beijing:back,2027-08-19,,2026-11-22,3910,observed
 atl-japan:beijing:back,2027-08-19,,2026-11-23,3918,observed
 atl-japan:beijing:back,2027-08-19,,2026-11-24,3918,observed
 atl-japan:beijing:back,2027-08-19,,2026-11-25,3918,observed
+atl-japan:beijing:back,2027-08-19,,2026-11-28,3918,observed
 atl-japan:beijing:back,2027-08-22,,2026-10-11,4126,observed
 atl-japan:beijing:back,2027-08-22,,2026-10-12,4126,observed
 atl-japan:beijing:back,2027-08-22,,2026-10-13,3899,observed
@@ -15882,6 +16029,7 @@ atl-japan:beijing:back,2027-08-22,,2026-11-22,4135,observed
 atl-japan:beijing:back,2027-08-22,,2026-11-23,4143,observed
 atl-japan:beijing:back,2027-08-22,,2026-11-25,4143,observed
 atl-japan:beijing:back,2027-08-22,,2026-11-27,4143,observed
+atl-japan:beijing:back,2027-08-22,,2026-11-28,4143,observed
 atl-japan:beijing:back,2027-08-25,,2026-10-11,3902,observed
 atl-japan:beijing:back,2027-08-25,,2026-10-12,3902,observed
 atl-japan:beijing:back,2027-08-25,,2026-10-13,3902,observed
@@ -15923,6 +16071,7 @@ atl-japan:beijing:back,2027-08-25,,2026-11-23,3918,observed
 atl-japan:beijing:back,2027-08-25,,2026-11-24,3918,observed
 atl-japan:beijing:back,2027-08-25,,2026-11-25,3918,observed
 atl-japan:beijing:back,2027-08-25,,2026-11-27,3918,observed
+atl-japan:beijing:back,2027-08-25,,2026-11-28,3918,observed
 atl-japan:china,2027-05-01,,2026-10-12,5031,observed
 atl-japan:china,2027-05-01,,2026-10-14,5031,observed
 atl-japan:china,2027-05-01,,2026-10-16,5031,observed
@@ -15958,6 +16107,7 @@ atl-japan:china,2027-05-01,,2026-11-20,4425,observed
 atl-japan:china,2027-05-01,,2026-11-21,4425,observed
 atl-japan:china,2027-05-01,,2026-11-22,4707,observed
 atl-japan:china,2027-05-01,,2026-11-23,4767,observed
+atl-japan:china,2027-05-01,,2026-11-28,4767,observed
 atl-japan:china,2027-05-03,,2026-10-13,4781,observed
 atl-japan:china,2027-05-03,,2026-10-14,4781,observed
 atl-japan:china,2027-05-03,,2026-10-16,4781,observed
@@ -15995,6 +16145,7 @@ atl-japan:china,2027-05-03,,2026-11-23,4433,observed
 atl-japan:china,2027-05-03,,2026-11-24,4503,observed
 atl-japan:china,2027-05-03,,2026-11-26,4503,observed
 atl-japan:china,2027-05-03,,2026-11-27,4503,observed
+atl-japan:china,2027-05-03,,2026-11-28,4503,observed
 atl-japan:china,2027-05-05,,2026-10-13,4839,observed
 atl-japan:china,2027-05-05,,2026-10-14,5182,observed
 atl-japan:china,2027-05-05,,2026-10-15,5182,observed
@@ -16034,6 +16185,7 @@ atl-japan:china,2027-05-05,,2026-11-21,4173,observed
 atl-japan:china,2027-05-05,,2026-11-22,4433,observed
 atl-japan:china,2027-05-05,,2026-11-23,4433,observed
 atl-japan:china,2027-05-05,,2026-11-25,4503,observed
+atl-japan:china,2027-05-05,,2026-11-28,5730,observed
 atl-japan:china,2027-05-07,,2026-10-13,5089,observed
 atl-japan:china,2027-05-07,,2026-10-14,5883,observed
 atl-japan:china,2027-05-07,,2026-10-16,5898,observed
@@ -16071,6 +16223,7 @@ atl-japan:china,2027-05-07,,2026-11-23,5660,observed
 atl-japan:china,2027-05-07,,2026-11-24,5341,observed
 atl-japan:china,2027-05-07,,2026-11-25,4777,observed
 atl-japan:china,2027-05-07,,2026-11-26,4777,observed
+atl-japan:china,2027-05-07,,2026-11-28,4777,observed
 atl-japan:china,2027-05-09,,2026-10-13,5089,observed
 atl-japan:china,2027-05-09,,2026-10-14,5089,observed
 atl-japan:china,2027-05-09,,2026-10-15,5089,observed
@@ -16140,6 +16293,7 @@ atl-japan:china,2027-05-11,,2026-11-20,4165,observed
 atl-japan:china,2027-05-11,,2026-11-23,4503,observed
 atl-japan:china,2027-05-11,,2026-11-24,4503,observed
 atl-japan:china,2027-05-11,,2026-11-25,5201,observed
+atl-japan:china,2027-05-11,,2026-11-28,4503,observed
 atl-japan:china,2027-05-13,,2026-10-14,4781,observed
 atl-japan:china,2027-05-13,,2026-10-15,4781,observed
 atl-japan:china,2027-05-13,,2026-10-16,4781,observed
@@ -16175,6 +16329,7 @@ atl-japan:china,2027-05-13,,2026-11-19,4285,observed
 atl-japan:china,2027-05-13,,2026-11-21,4165,observed
 atl-japan:china,2027-05-13,,2026-11-25,4503,observed
 atl-japan:china,2027-05-13,,2026-11-27,4503,observed
+atl-japan:china,2027-05-13,,2026-11-28,4503,observed
 atl-japan:china,2027-05-15,,2026-10-12,5031,observed
 atl-japan:china,2027-05-15,,2026-10-13,5322,observed
 atl-japan:china,2027-05-15,,2026-10-14,5322,observed
@@ -16250,6 +16405,7 @@ atl-japan:china,2027-05-17,,2026-11-23,4433,observed
 atl-japan:china,2027-05-17,,2026-11-24,4503,observed
 atl-japan:china,2027-05-17,,2026-11-25,4781,observed
 atl-japan:china,2027-05-17,,2026-11-26,4503,observed
+atl-japan:china,2027-05-17,,2026-11-28,4503,observed
 atl-japan:china,2027-05-19,,2026-10-14,4781,observed
 atl-japan:china,2027-05-19,,2026-10-16,4781,observed
 atl-japan:china,2027-05-19,,2026-10-19,4781,observed
@@ -16285,6 +16441,7 @@ atl-japan:china,2027-05-19,,2026-11-21,4165,observed
 atl-japan:china,2027-05-19,,2026-11-23,4433,observed
 atl-japan:china,2027-05-19,,2026-11-26,4503,observed
 atl-japan:china,2027-05-19,,2026-11-27,4503,observed
+atl-japan:china,2027-05-19,,2026-11-28,4503,observed
 atl-japan:china,2027-05-21,,2026-10-13,5031,observed
 atl-japan:china,2027-05-21,,2026-10-14,5031,observed
 atl-japan:china,2027-05-21,,2026-10-15,5031,observed
@@ -16325,6 +16482,7 @@ atl-japan:china,2027-05-21,,2026-11-20,4425,observed
 atl-japan:china,2027-05-21,,2026-11-21,4425,observed
 atl-japan:china,2027-05-21,,2026-11-23,4707,observed
 atl-japan:china,2027-05-21,,2026-11-27,4777,observed
+atl-japan:china,2027-05-21,,2026-11-28,4777,observed
 atl-japan:china,2027-05-23,,2026-10-13,5039,observed
 atl-japan:china,2027-05-23,,2026-10-14,5039,observed
 atl-japan:china,2027-05-23,,2026-10-16,5039,observed
@@ -16359,6 +16517,7 @@ atl-japan:china,2027-05-23,,2026-11-19,4553,observed
 atl-japan:china,2027-05-23,,2026-11-21,4433,observed
 atl-japan:china,2027-05-23,,2026-11-23,4707,observed
 atl-japan:china,2027-05-23,,2026-11-27,4777,observed
+atl-japan:china,2027-05-23,,2026-11-28,4777,observed
 atl-japan:china,2027-05-25,,2026-10-13,4781,observed
 atl-japan:china,2027-05-25,,2026-10-14,4781,observed
 atl-japan:china,2027-05-25,,2026-10-15,4781,observed
@@ -16434,6 +16593,7 @@ atl-japan:china,2027-05-27,,2026-11-21,4165,observed
 atl-japan:china,2027-05-27,,2026-11-22,4781,observed
 atl-japan:china,2027-05-27,,2026-11-25,4781,observed
 atl-japan:china,2027-05-27,,2026-11-26,4781,observed
+atl-japan:china,2027-05-27,,2026-11-28,4781,observed
 atl-japan:china,2027-05-29,,2026-10-13,5031,observed
 atl-japan:china,2027-05-29,,2026-10-14,5031,observed
 atl-japan:china,2027-05-29,,2026-10-16,5031,observed
@@ -16471,6 +16631,7 @@ atl-japan:china,2027-05-29,,2026-11-22,5089,observed
 atl-japan:china,2027-05-29,,2026-11-25,5089,observed
 atl-japan:china,2027-05-29,,2026-11-26,5089,observed
 atl-japan:china,2027-05-29,,2026-11-27,5089,observed
+atl-japan:china,2027-05-29,,2026-11-28,5089,observed
 atl-japan:china,2027-05-31,,2026-10-12,5182,observed
 atl-japan:china,2027-05-31,,2026-10-13,5068,observed
 atl-japan:china,2027-05-31,,2026-10-14,4781,observed
@@ -16508,6 +16669,7 @@ atl-japan:china,2027-05-31,,2026-11-22,4839,observed
 atl-japan:china,2027-05-31,,2026-11-23,4839,observed
 atl-japan:china,2027-05-31,,2026-11-24,4839,observed
 atl-japan:china,2027-05-31,,2026-11-25,4839,observed
+atl-japan:china,2027-05-31,,2026-11-28,4839,observed
 atl-japan:china:back,2027-08-01,,2026-10-12,4126,observed
 atl-japan:china:back,2027-08-01,,2026-10-13,3254,observed
 atl-japan:china:back,2027-08-01,,2026-10-14,3254,observed
@@ -16547,6 +16709,7 @@ atl-japan:china:back,2027-08-01,,2026-11-22,3261,observed
 atl-japan:china:back,2027-08-01,,2026-11-24,3268,observed
 atl-japan:china:back,2027-08-01,,2026-11-25,3268,observed
 atl-japan:china:back,2027-08-01,,2026-11-27,3268,observed
+atl-japan:china:back,2027-08-01,,2026-11-28,3268,observed
 atl-japan:china:back,2027-08-04,,2026-10-13,3902,observed
 atl-japan:china:back,2027-08-04,,2026-10-14,3902,observed
 atl-japan:china:back,2027-08-04,,2026-10-16,3903,observed
@@ -16584,6 +16747,7 @@ atl-japan:china:back,2027-08-04,,2026-11-23,3268,observed
 atl-japan:china:back,2027-08-04,,2026-11-24,3268,observed
 atl-japan:china:back,2027-08-04,,2026-11-26,3268,observed
 atl-japan:china:back,2027-08-04,,2026-11-27,3268,observed
+atl-japan:china:back,2027-08-04,,2026-11-28,3268,observed
 atl-japan:china:back,2027-08-07,,2026-10-12,7420,observed
 atl-japan:china:back,2027-08-07,,2026-10-13,5656,observed
 atl-japan:china:back,2027-08-07,,2026-10-14,6510,observed
@@ -16622,6 +16786,7 @@ atl-japan:china:back,2027-08-07,,2026-11-21,5979,observed
 atl-japan:china:back,2027-08-07,,2026-11-22,5979,observed
 atl-japan:china:back,2027-08-07,,2026-11-25,5663,observed
 atl-japan:china:back,2027-08-07,,2026-11-27,5998,observed
+atl-japan:china:back,2027-08-07,,2026-11-28,6506,observed
 atl-japan:china:back,2027-08-10,,2026-10-12,7047,observed
 atl-japan:china:back,2027-08-10,,2026-10-13,6374,observed
 atl-japan:china:back,2027-08-10,,2026-10-14,5052,observed
@@ -16661,6 +16826,7 @@ atl-japan:china:back,2027-08-10,,2026-11-22,6267,observed
 atl-japan:china:back,2027-08-10,,2026-11-23,3268,observed
 atl-japan:china:back,2027-08-10,,2026-11-24,3268,observed
 atl-japan:china:back,2027-08-10,,2026-11-25,3268,observed
+atl-japan:china:back,2027-08-10,,2026-11-28,5071,observed
 atl-japan:china:back,2027-08-13,,2026-10-12,6542,observed
 atl-japan:china:back,2027-08-13,,2026-10-13,6374,observed
 atl-japan:china:back,2027-08-13,,2026-10-14,5656,observed
@@ -16699,6 +16865,7 @@ atl-japan:china:back,2027-08-13,,2026-11-23,5679,observed
 atl-japan:china:back,2027-08-13,,2026-11-25,5679,observed
 atl-japan:china:back,2027-08-13,,2026-11-26,5663,observed
 atl-japan:china:back,2027-08-13,,2026-11-27,5663,observed
+atl-japan:china:back,2027-08-13,,2026-11-28,5663,observed
 atl-japan:china:back,2027-08-16,,2026-10-12,4907,observed
 atl-japan:china:back,2027-08-16,,2026-10-13,4907,observed
 atl-japan:china:back,2027-08-16,,2026-10-14,4907,observed
@@ -16740,6 +16907,7 @@ atl-japan:china:back,2027-08-16,,2026-11-20,4924,observed
 atl-japan:china:back,2027-08-16,,2026-11-21,4916,observed
 atl-japan:china:back,2027-08-16,,2026-11-25,4926,observed
 atl-japan:china:back,2027-08-16,,2026-11-26,4926,observed
+atl-japan:china:back,2027-08-16,,2026-11-28,4926,observed
 atl-japan:china:back,2027-08-19,,2026-10-12,3902,observed
 atl-japan:china:back,2027-08-19,,2026-10-13,3902,observed
 atl-japan:china:back,2027-08-19,,2026-10-14,3902,observed
@@ -16779,6 +16947,7 @@ atl-japan:china:back,2027-08-19,,2026-11-21,3910,observed
 atl-japan:china:back,2027-08-19,,2026-11-22,3910,observed
 atl-japan:china:back,2027-08-19,,2026-11-24,3615,observed
 atl-japan:china:back,2027-08-19,,2026-11-26,3614,observed
+atl-japan:china:back,2027-08-19,,2026-11-28,3614,observed
 atl-japan:china:back,2027-08-22,,2026-10-12,4126,observed
 atl-japan:china:back,2027-08-22,,2026-10-13,3899,observed
 atl-japan:china:back,2027-08-22,,2026-10-14,3899,observed
@@ -16816,6 +16985,7 @@ atl-japan:china:back,2027-08-22,,2026-11-21,3261,observed
 atl-japan:china:back,2027-08-22,,2026-11-22,3261,observed
 atl-japan:china:back,2027-08-22,,2026-11-24,3268,observed
 atl-japan:china:back,2027-08-22,,2026-11-27,3268,observed
+atl-japan:china:back,2027-08-22,,2026-11-28,3268,observed
 atl-japan:china:back,2027-08-25,,2026-10-13,3902,observed
 atl-japan:china:back,2027-08-25,,2026-10-14,3902,observed
 atl-japan:china:back,2027-08-25,,2026-10-15,3902,observed
@@ -16855,6 +17025,7 @@ atl-japan:china:back,2027-08-25,,2026-11-23,3268,observed
 atl-japan:china:back,2027-08-25,,2026-11-25,3268,observed
 atl-japan:china:back,2027-08-25,,2026-11-26,3268,observed
 atl-japan:china:back,2027-08-25,,2026-11-27,3268,observed
+atl-japan:china:back,2027-08-25,,2026-11-28,3268,observed
 atl-japan:shanghai,2026-10-23,,2026-10-11,8969,observed
 atl-japan:shanghai,2026-10-29,,2026-10-11,5182,observed
 atl-japan:shanghai,2026-11-04,,2026-10-11,5182,observed
@@ -16932,6 +17103,7 @@ atl-japan:shanghai,2027-05-01,,2026-11-23,4767,observed
 atl-japan:shanghai,2027-05-01,,2026-11-24,4767,observed
 atl-japan:shanghai,2027-05-01,,2026-11-25,4767,observed
 atl-japan:shanghai,2027-05-01,,2026-11-27,4767,observed
+atl-japan:shanghai,2027-05-01,,2026-11-28,4767,observed
 atl-japan:shanghai,2027-05-03,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-05-03,,2026-10-12,4781,observed
 atl-japan:shanghai,2027-05-03,,2026-10-13,4781,observed
@@ -16975,6 +17147,7 @@ atl-japan:shanghai,2027-05-03,,2026-11-22,5660,observed
 atl-japan:shanghai,2027-05-03,,2026-11-23,5660,observed
 atl-japan:shanghai,2027-05-03,,2026-11-25,4781,observed
 atl-japan:shanghai,2027-05-03,,2026-11-26,4781,observed
+atl-japan:shanghai,2027-05-03,,2026-11-28,4781,observed
 atl-japan:shanghai,2027-05-05,,2026-10-11,5182,observed
 atl-japan:shanghai,2027-05-05,,2026-10-12,5182,observed
 atl-japan:shanghai,2027-05-05,,2026-10-13,5182,observed
@@ -17018,6 +17191,7 @@ atl-japan:shanghai,2027-05-05,,2026-11-23,5742,observed
 atl-japan:shanghai,2027-05-05,,2026-11-24,5730,observed
 atl-japan:shanghai,2027-05-05,,2026-11-25,5742,observed
 atl-japan:shanghai,2027-05-05,,2026-11-26,5730,observed
+atl-japan:shanghai,2027-05-05,,2026-11-28,5730,observed
 atl-japan:shanghai,2027-05-07,,2026-10-11,5883,observed
 atl-japan:shanghai,2027-05-07,,2026-10-12,5883,observed
 atl-japan:shanghai,2027-05-07,,2026-10-13,5883,observed
@@ -17062,6 +17236,7 @@ atl-japan:shanghai,2027-05-07,,2026-11-22,5341,observed
 atl-japan:shanghai,2027-05-07,,2026-11-23,5660,observed
 atl-japan:shanghai,2027-05-07,,2026-11-24,5341,observed
 atl-japan:shanghai,2027-05-07,,2026-11-25,5341,observed
+atl-japan:shanghai,2027-05-07,,2026-11-28,5730,observed
 atl-japan:shanghai,2027-05-09,,2026-10-11,5031,observed
 atl-japan:shanghai,2027-05-09,,2026-10-12,5322,observed
 atl-japan:shanghai,2027-05-09,,2026-10-14,5322,observed
@@ -17196,6 +17371,7 @@ atl-japan:shanghai,2027-05-13,,2026-11-24,4781,observed
 atl-japan:shanghai,2027-05-13,,2026-11-25,4781,observed
 atl-japan:shanghai,2027-05-13,,2026-11-26,4781,observed
 atl-japan:shanghai,2027-05-13,,2026-11-27,4781,observed
+atl-japan:shanghai,2027-05-13,,2026-11-28,4781,observed
 atl-japan:shanghai,2027-05-15,,2026-10-11,5031,observed
 atl-japan:shanghai,2027-05-15,,2026-10-12,5031,observed
 atl-japan:shanghai,2027-05-15,,2026-10-13,5322,observed
@@ -17281,6 +17457,7 @@ atl-japan:shanghai,2027-05-17,,2026-11-23,4781,observed
 atl-japan:shanghai,2027-05-17,,2026-11-24,4781,observed
 atl-japan:shanghai,2027-05-17,,2026-11-25,4781,observed
 atl-japan:shanghai,2027-05-17,,2026-11-27,4781,observed
+atl-japan:shanghai,2027-05-17,,2026-11-28,4781,observed
 atl-japan:shanghai,2027-05-19,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-05-19,,2026-10-12,4781,observed
 atl-japan:shanghai,2027-05-19,,2026-10-13,4781,observed
@@ -17326,6 +17503,7 @@ atl-japan:shanghai,2027-05-19,,2026-11-23,4781,observed
 atl-japan:shanghai,2027-05-19,,2026-11-24,4781,observed
 atl-japan:shanghai,2027-05-19,,2026-11-25,4781,observed
 atl-japan:shanghai,2027-05-19,,2026-11-27,4781,observed
+atl-japan:shanghai,2027-05-19,,2026-11-28,4781,observed
 atl-japan:shanghai,2027-05-21,,2026-10-11,5031,observed
 atl-japan:shanghai,2027-05-21,,2026-10-12,5031,observed
 atl-japan:shanghai,2027-05-21,,2026-10-14,5031,observed
@@ -17368,6 +17546,7 @@ atl-japan:shanghai,2027-05-21,,2026-11-23,4928,observed
 atl-japan:shanghai,2027-05-21,,2026-11-24,4998,observed
 atl-japan:shanghai,2027-05-21,,2026-11-26,4998,observed
 atl-japan:shanghai,2027-05-21,,2026-11-27,4998,observed
+atl-japan:shanghai,2027-05-21,,2026-11-28,4998,observed
 atl-japan:shanghai,2027-05-23,,2026-10-11,5031,observed
 atl-japan:shanghai,2027-05-23,,2026-10-13,5039,observed
 atl-japan:shanghai,2027-05-23,,2026-10-14,5039,observed
@@ -17411,6 +17590,7 @@ atl-japan:shanghai,2027-05-23,,2026-11-23,4936,observed
 atl-japan:shanghai,2027-05-23,,2026-11-24,4998,observed
 atl-japan:shanghai,2027-05-23,,2026-11-25,4998,observed
 atl-japan:shanghai,2027-05-23,,2026-11-27,5006,observed
+atl-japan:shanghai,2027-05-23,,2026-11-28,5006,observed
 atl-japan:shanghai,2027-05-25,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-05-25,,2026-10-12,4781,observed
 atl-japan:shanghai,2027-05-25,,2026-10-13,4781,observed
@@ -17450,6 +17630,7 @@ atl-japan:shanghai,2027-05-25,,2026-11-22,4781,observed
 atl-japan:shanghai,2027-05-25,,2026-11-23,4781,observed
 atl-japan:shanghai,2027-05-25,,2026-11-24,4781,observed
 atl-japan:shanghai,2027-05-25,,2026-11-27,4781,observed
+atl-japan:shanghai,2027-05-25,,2026-11-28,4781,observed
 atl-japan:shanghai,2027-05-27,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-05-27,,2026-10-12,4781,observed
 atl-japan:shanghai,2027-05-27,,2026-10-13,4781,observed
@@ -17492,6 +17673,7 @@ atl-japan:shanghai,2027-05-27,,2026-11-23,4781,observed
 atl-japan:shanghai,2027-05-27,,2026-11-24,4781,observed
 atl-japan:shanghai,2027-05-27,,2026-11-25,4781,observed
 atl-japan:shanghai,2027-05-27,,2026-11-27,4781,observed
+atl-japan:shanghai,2027-05-27,,2026-11-28,4781,observed
 atl-japan:shanghai,2027-05-29,,2026-10-11,5031,observed
 atl-japan:shanghai,2027-05-29,,2026-10-12,5031,observed
 atl-japan:shanghai,2027-05-29,,2026-10-13,5031,observed
@@ -17537,6 +17719,7 @@ atl-japan:shanghai,2027-05-29,,2026-11-23,6016,observed
 atl-japan:shanghai,2027-05-29,,2026-11-24,6016,observed
 atl-japan:shanghai,2027-05-29,,2026-11-25,5730,observed
 atl-japan:shanghai,2027-05-29,,2026-11-27,6016,observed
+atl-japan:shanghai,2027-05-29,,2026-11-28,5341,observed
 atl-japan:shanghai,2027-05-31,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-05-31,,2026-10-12,5182,observed
 atl-japan:shanghai,2027-05-31,,2026-10-14,4781,observed
@@ -17580,6 +17763,7 @@ atl-japan:shanghai,2027-05-31,,2026-11-23,5651,observed
 atl-japan:shanghai,2027-05-31,,2026-11-25,5651,observed
 atl-japan:shanghai,2027-05-31,,2026-11-26,5651,observed
 atl-japan:shanghai,2027-05-31,,2026-11-27,5651,observed
+atl-japan:shanghai,2027-05-31,,2026-11-28,5651,observed
 atl-japan:shanghai,2027-06-02,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-06-08,,2026-10-11,4781,observed
 atl-japan:shanghai,2027-06-14,,2026-10-11,5182,observed
@@ -17635,6 +17819,7 @@ atl-japan:shanghai:back,2027-08-01,,2026-11-22,5979,observed
 atl-japan:shanghai:back,2027-08-01,,2026-11-23,5991,observed
 atl-japan:shanghai:back,2027-08-01,,2026-11-24,5998,observed
 atl-japan:shanghai:back,2027-08-01,,2026-11-25,5998,observed
+atl-japan:shanghai:back,2027-08-01,,2026-11-28,6506,observed
 atl-japan:shanghai:back,2027-08-04,,2026-10-11,7047,observed
 atl-japan:shanghai:back,2027-08-04,,2026-10-12,5257,observed
 atl-japan:shanghai:back,2027-08-04,,2026-10-13,5257,observed
@@ -17679,6 +17864,7 @@ atl-japan:shanghai:back,2027-08-04,,2026-11-23,5479,observed
 atl-japan:shanghai:back,2027-08-04,,2026-11-24,5480,observed
 atl-japan:shanghai:back,2027-08-04,,2026-11-25,5480,observed
 atl-japan:shanghai:back,2027-08-04,,2026-11-27,5479,observed
+atl-japan:shanghai:back,2027-08-04,,2026-11-28,5479,observed
 atl-japan:shanghai:back,2027-08-07,,2026-10-11,7420,observed
 atl-japan:shanghai:back,2027-08-07,,2026-10-12,7420,observed
 atl-japan:shanghai:back,2027-08-07,,2026-10-13,6510,observed
@@ -17724,6 +17910,7 @@ atl-japan:shanghai:back,2027-08-07,,2026-11-24,5991,observed
 atl-japan:shanghai:back,2027-08-07,,2026-11-25,5998,observed
 atl-japan:shanghai:back,2027-08-07,,2026-11-26,5998,observed
 atl-japan:shanghai:back,2027-08-07,,2026-11-27,5998,observed
+atl-japan:shanghai:back,2027-08-07,,2026-11-28,6506,observed
 atl-japan:shanghai:back,2027-08-10,,2026-10-11,7047,observed
 atl-japan:shanghai:back,2027-08-10,,2026-10-12,7047,observed
 atl-japan:shanghai:back,2027-08-10,,2026-10-13,6374,observed
@@ -17768,6 +17955,7 @@ atl-japan:shanghai:back,2027-08-10,,2026-11-24,6372,observed
 atl-japan:shanghai:back,2027-08-10,,2026-11-25,5911,observed
 atl-japan:shanghai:back,2027-08-10,,2026-11-26,5911,observed
 atl-japan:shanghai:back,2027-08-10,,2026-11-27,5911,observed
+atl-japan:shanghai:back,2027-08-10,,2026-11-28,5911,observed
 atl-japan:shanghai:back,2027-08-13,,2026-10-11,7047,observed
 atl-japan:shanghai:back,2027-08-13,,2026-10-12,7047,observed
 atl-japan:shanghai:back,2027-08-13,,2026-10-13,6374,observed
@@ -17810,6 +17998,7 @@ atl-japan:shanghai:back,2027-08-13,,2026-11-22,6353,observed
 atl-japan:shanghai:back,2027-08-13,,2026-11-23,6366,observed
 atl-japan:shanghai:back,2027-08-13,,2026-11-24,6342,observed
 atl-japan:shanghai:back,2027-08-13,,2026-11-27,6372,observed
+atl-japan:shanghai:back,2027-08-13,,2026-11-28,6372,observed
 atl-japan:shanghai:back,2027-08-16,,2026-10-11,5257,observed
 atl-japan:shanghai:back,2027-08-16,,2026-10-12,5257,observed
 atl-japan:shanghai:back,2027-08-16,,2026-10-13,5257,observed
@@ -17858,6 +18047,7 @@ atl-japan:shanghai:back,2027-08-16,,2026-11-24,5480,observed
 atl-japan:shanghai:back,2027-08-16,,2026-11-25,5480,observed
 atl-japan:shanghai:back,2027-08-16,,2026-11-26,5479,observed
 atl-japan:shanghai:back,2027-08-16,,2026-11-27,5479,observed
+atl-japan:shanghai:back,2027-08-16,,2026-11-28,5479,observed
 atl-japan:shanghai:back,2027-08-19,,2026-10-11,7047,observed
 atl-japan:shanghai:back,2027-08-19,,2026-10-12,5257,observed
 atl-japan:shanghai:back,2027-08-19,,2026-10-13,5257,observed
@@ -17899,6 +18089,7 @@ atl-japan:shanghai:back,2027-08-19,,2026-11-21,5469,observed
 atl-japan:shanghai:back,2027-08-19,,2026-11-22,5469,observed
 atl-japan:shanghai:back,2027-08-19,,2026-11-23,5479,observed
 atl-japan:shanghai:back,2027-08-19,,2026-11-27,5479,observed
+atl-japan:shanghai:back,2027-08-19,,2026-11-28,5479,observed
 atl-japan:shanghai:back,2027-08-22,,2026-10-11,5693,observed
 atl-japan:shanghai:back,2027-08-22,,2026-10-12,5693,observed
 atl-japan:shanghai:back,2027-08-22,,2026-10-13,5693,observed
@@ -17939,6 +18130,7 @@ atl-japan:shanghai:back,2027-08-22,,2026-11-22,5906,observed
 atl-japan:shanghai:back,2027-08-22,,2026-11-23,5991,observed
 atl-japan:shanghai:back,2027-08-22,,2026-11-24,5991,observed
 atl-japan:shanghai:back,2027-08-22,,2026-11-26,6506,observed
+atl-japan:shanghai:back,2027-08-22,,2026-11-28,5918,observed
 atl-japan:shanghai:back,2027-08-25,,2026-10-11,5257,observed
 atl-japan:shanghai:back,2027-08-25,,2026-10-12,5257,observed
 atl-japan:shanghai:back,2027-08-25,,2026-10-13,5257,observed
@@ -17981,6 +18173,7 @@ atl-japan:shanghai:back,2027-08-25,,2026-11-22,5469,observed
 atl-japan:shanghai:back,2027-08-25,,2026-11-24,5480,observed
 atl-japan:shanghai:back,2027-08-25,,2026-11-26,5479,observed
 atl-japan:shanghai:back,2027-08-25,,2026-11-27,5479,observed
+atl-japan:shanghai:back,2027-08-25,,2026-11-28,5479,observed
 atl-tk:beijing,2026-10-29,,2026-08-11,7427,google
 atl-tk:beijing,2026-10-29,,2026-08-12,7427,google
 atl-tk:beijing,2026-10-29,,2026-08-13,7427,google
@@ -20012,6 +20205,7 @@ atl-tk:beijing,2027-05-01,,2026-11-24,7654,google
 atl-tk:beijing,2027-05-01,,2026-11-25,7654,google
 atl-tk:beijing,2027-05-01,,2026-11-26,7654,google
 atl-tk:beijing,2027-05-01,,2026-11-27,7654,google
+atl-tk:beijing,2027-05-01,,2026-11-28,7654,google
 atl-tk:beijing,2027-05-03,,2026-08-11,7377,google
 atl-tk:beijing,2027-05-03,,2026-08-12,7377,google
 atl-tk:beijing,2027-05-03,,2026-08-13,7377,google
@@ -20121,6 +20315,7 @@ atl-tk:beijing,2027-05-03,,2026-11-24,7554,google
 atl-tk:beijing,2027-05-03,,2026-11-25,7554,google
 atl-tk:beijing,2027-05-03,,2026-11-26,7554,google
 atl-tk:beijing,2027-05-03,,2026-11-27,7554,google
+atl-tk:beijing,2027-05-03,,2026-11-28,7554,google
 atl-tk:beijing,2027-05-05,,2026-08-11,7377,google
 atl-tk:beijing,2027-05-05,,2026-08-12,7377,google
 atl-tk:beijing,2027-05-05,,2026-08-13,7377,google
@@ -20230,6 +20425,7 @@ atl-tk:beijing,2027-05-05,,2026-11-24,7554,google
 atl-tk:beijing,2027-05-05,,2026-11-25,7554,google
 atl-tk:beijing,2027-05-05,,2026-11-26,7554,google
 atl-tk:beijing,2027-05-05,,2026-11-27,7554,google
+atl-tk:beijing,2027-05-05,,2026-11-28,7554,google
 atl-tk:beijing,2027-05-07,,2026-08-11,7827,google
 atl-tk:beijing,2027-05-07,,2026-08-12,7827,google
 atl-tk:beijing,2027-05-07,,2026-08-13,7827,google
@@ -20338,6 +20534,8 @@ atl-tk:beijing,2027-05-07,,2026-11-23,8004,google
 atl-tk:beijing,2027-05-07,,2026-11-24,8004,google
 atl-tk:beijing,2027-05-07,,2026-11-25,8004,google
 atl-tk:beijing,2027-05-07,,2026-11-26,8004,google
+atl-tk:beijing,2027-05-07,,2026-11-27,8004,google
+atl-tk:beijing,2027-05-07,,2026-11-28,8004,google
 atl-tk:beijing,2027-05-09,,2026-08-11,7777,google
 atl-tk:beijing,2027-05-09,,2026-08-12,7777,google
 atl-tk:beijing,2027-05-09,,2026-08-13,7777,google
@@ -20447,6 +20645,7 @@ atl-tk:beijing,2027-05-09,,2026-11-24,7954,google
 atl-tk:beijing,2027-05-09,,2026-11-25,7954,google
 atl-tk:beijing,2027-05-09,,2026-11-26,7954,google
 atl-tk:beijing,2027-05-09,,2026-11-27,7954,google
+atl-tk:beijing,2027-05-09,,2026-11-28,7954,google
 atl-tk:beijing,2027-05-11,,2026-08-11,7727,google
 atl-tk:beijing,2027-05-11,,2026-08-12,7727,google
 atl-tk:beijing,2027-05-11,,2026-08-13,7727,google
@@ -20556,6 +20755,7 @@ atl-tk:beijing,2027-05-11,,2026-11-24,7904,google
 atl-tk:beijing,2027-05-11,,2026-11-25,7904,google
 atl-tk:beijing,2027-05-11,,2026-11-26,7904,google
 atl-tk:beijing,2027-05-11,,2026-11-27,7904,google
+atl-tk:beijing,2027-05-11,,2026-11-28,7904,google
 atl-tk:beijing,2027-05-13,,2026-08-11,7777,google
 atl-tk:beijing,2027-05-13,,2026-08-12,7777,google
 atl-tk:beijing,2027-05-13,,2026-08-13,7777,google
@@ -20882,6 +21082,7 @@ atl-tk:beijing,2027-05-17,,2026-11-24,7904,google
 atl-tk:beijing,2027-05-17,,2026-11-25,7904,google
 atl-tk:beijing,2027-05-17,,2026-11-26,7904,google
 atl-tk:beijing,2027-05-17,,2026-11-27,7904,google
+atl-tk:beijing,2027-05-17,,2026-11-28,7904,google
 atl-tk:beijing,2027-05-19,,2026-08-11,7727,google
 atl-tk:beijing,2027-05-19,,2026-08-12,7727,google
 atl-tk:beijing,2027-05-19,,2026-08-13,7727,google
@@ -20990,6 +21191,8 @@ atl-tk:beijing,2027-05-19,,2026-11-23,7904,google
 atl-tk:beijing,2027-05-19,,2026-11-24,7904,google
 atl-tk:beijing,2027-05-19,,2026-11-25,7904,google
 atl-tk:beijing,2027-05-19,,2026-11-26,7904,google
+atl-tk:beijing,2027-05-19,,2026-11-27,7904,google
+atl-tk:beijing,2027-05-19,,2026-11-28,7904,google
 atl-tk:beijing,2027-05-21,,2026-08-11,7827,google
 atl-tk:beijing,2027-05-21,,2026-08-12,7827,google
 atl-tk:beijing,2027-05-21,,2026-08-13,7827,google
@@ -21099,6 +21302,7 @@ atl-tk:beijing,2027-05-21,,2026-11-24,8004,google
 atl-tk:beijing,2027-05-21,,2026-11-25,8004,google
 atl-tk:beijing,2027-05-21,,2026-11-26,8004,google
 atl-tk:beijing,2027-05-21,,2026-11-27,8004,google
+atl-tk:beijing,2027-05-21,,2026-11-28,8004,google
 atl-tk:beijing,2027-05-23,,2026-08-11,7777,google
 atl-tk:beijing,2027-05-23,,2026-08-12,7777,google
 atl-tk:beijing,2027-05-23,,2026-08-13,7777,google
@@ -21424,6 +21628,7 @@ atl-tk:beijing,2027-05-27,,2026-11-24,7954,google
 atl-tk:beijing,2027-05-27,,2026-11-25,7954,google
 atl-tk:beijing,2027-05-27,,2026-11-26,7954,google
 atl-tk:beijing,2027-05-27,,2026-11-27,7954,google
+atl-tk:beijing,2027-05-27,,2026-11-28,7954,google
 atl-tk:beijing,2027-05-29,,2026-08-11,7827,google
 atl-tk:beijing,2027-05-29,,2026-08-12,7827,google
 atl-tk:beijing,2027-05-29,,2026-08-13,7827,google
@@ -21532,6 +21737,8 @@ atl-tk:beijing,2027-05-29,,2026-11-23,8004,google
 atl-tk:beijing,2027-05-29,,2026-11-24,8004,google
 atl-tk:beijing,2027-05-29,,2026-11-25,8004,google
 atl-tk:beijing,2027-05-29,,2026-11-26,8004,google
+atl-tk:beijing,2027-05-29,,2026-11-27,8004,google
+atl-tk:beijing,2027-05-29,,2026-11-28,8004,google
 atl-tk:beijing,2027-05-31,,2026-08-11,7727,google
 atl-tk:beijing,2027-05-31,,2026-08-12,7727,google
 atl-tk:beijing,2027-05-31,,2026-08-13,7727,google
@@ -21641,6 +21848,7 @@ atl-tk:beijing,2027-05-31,,2026-11-24,7904,google
 atl-tk:beijing,2027-05-31,,2026-11-25,7904,google
 atl-tk:beijing,2027-05-31,,2026-11-26,7904,google
 atl-tk:beijing,2027-05-31,,2026-11-27,7904,google
+atl-tk:beijing,2027-05-31,,2026-11-28,7904,google
 atl-tk:beijing,2027-06-02,,2026-08-11,7727,google
 atl-tk:beijing,2027-06-02,,2026-08-12,7727,google
 atl-tk:beijing,2027-06-02,,2026-08-13,7727,google
@@ -22719,6 +22927,7 @@ atl-tk:beijing:back,2027-08-01,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-01,,2026-11-25,5509,google
 atl-tk:beijing:back,2027-08-01,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-01,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-01,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-04,,2026-08-17,5278,google
 atl-tk:beijing:back,2027-08-04,,2026-08-18,5278,google
 atl-tk:beijing:back,2027-08-04,,2026-08-19,5280,google
@@ -22822,6 +23031,7 @@ atl-tk:beijing:back,2027-08-04,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-04,,2026-11-25,5509,google
 atl-tk:beijing:back,2027-08-04,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-04,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-04,,2026-11-28,5509,google
 atl-tk:beijing:back,2027-08-07,,2026-08-20,5278,google
 atl-tk:beijing:back,2027-08-07,,2026-08-21,5289,google
 atl-tk:beijing:back,2027-08-07,,2026-08-22,5293,google
@@ -22922,6 +23132,7 @@ atl-tk:beijing:back,2027-08-07,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-07,,2026-11-25,5509,google
 atl-tk:beijing:back,2027-08-07,,2026-11-26,5509,google
 atl-tk:beijing:back,2027-08-07,,2026-11-27,5509,google
+atl-tk:beijing:back,2027-08-07,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-10,,2026-08-23,5294,google
 atl-tk:beijing:back,2027-08-10,,2026-08-24,5294,google
 atl-tk:beijing:back,2027-08-10,,2026-08-25,5294,google
@@ -22997,8 +23208,8 @@ atl-tk:beijing:back,2027-08-10,,2026-11-02,5334,google
 atl-tk:beijing:back,2027-08-10,,2026-11-03,5333,google
 atl-tk:beijing:back,2027-08-10,,2026-11-04,5343,google
 atl-tk:beijing:back,2027-08-10,,2026-11-05,5325,google
-atl-tk:beijing:back,2027-08-10,,2026-11-06,5327,google
-atl-tk:beijing:back,2027-08-10,,2026-11-07,5312,google
+atl-tk:beijing:back,2027-08-10,,2026-11-06,5323,google
+atl-tk:beijing:back,2027-08-10,,2026-11-07,5311,google
 atl-tk:beijing:back,2027-08-10,,2026-11-08,5323,google
 atl-tk:beijing:back,2027-08-10,,2026-11-09,5323,google
 atl-tk:beijing:back,2027-08-10,,2026-11-10,5323,google
@@ -23019,6 +23230,7 @@ atl-tk:beijing:back,2027-08-10,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-10,,2026-11-25,5509,google
 atl-tk:beijing:back,2027-08-10,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-10,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-10,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-13,,2026-08-26,5292,google
 atl-tk:beijing:back,2027-08-13,,2026-08-27,5294,google
 atl-tk:beijing:back,2027-08-13,,2026-08-28,5292,google
@@ -23113,6 +23325,7 @@ atl-tk:beijing:back,2027-08-13,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-13,,2026-11-25,5509,google
 atl-tk:beijing:back,2027-08-13,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-13,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-13,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-16,,2026-08-29,5292,google
 atl-tk:beijing:back,2027-08-16,,2026-08-30,5288,google
 atl-tk:beijing:back,2027-08-16,,2026-08-31,5288,google
@@ -23204,6 +23417,7 @@ atl-tk:beijing:back,2027-08-16,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-16,,2026-11-25,5510,google
 atl-tk:beijing:back,2027-08-16,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-16,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-16,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-19,,2026-09-01,5289,google
 atl-tk:beijing:back,2027-08-19,,2026-09-02,5289,google
 atl-tk:beijing:back,2027-08-19,,2026-09-03,5294,google
@@ -23292,6 +23506,7 @@ atl-tk:beijing:back,2027-08-19,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-19,,2026-11-25,5510,google
 atl-tk:beijing:back,2027-08-19,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-19,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-19,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-22,,2026-09-04,4247,google
 atl-tk:beijing:back,2027-08-22,,2026-09-05,4247,google
 atl-tk:beijing:back,2027-08-22,,2026-09-06,4252,google
@@ -23377,6 +23592,7 @@ atl-tk:beijing:back,2027-08-22,,2026-11-24,5498,google
 atl-tk:beijing:back,2027-08-22,,2026-11-25,5510,google
 atl-tk:beijing:back,2027-08-22,,2026-11-26,5508,google
 atl-tk:beijing:back,2027-08-22,,2026-11-27,5508,google
+atl-tk:beijing:back,2027-08-22,,2026-11-28,5508,google
 atl-tk:beijing:back,2027-08-25,,2026-09-07,4251,google
 atl-tk:beijing:back,2027-08-25,,2026-09-08,4251,google
 atl-tk:beijing:back,2027-08-25,,2026-09-09,4251,google
@@ -23459,6 +23675,7 @@ atl-tk:beijing:back,2027-08-25,,2026-11-24,4444,google
 atl-tk:beijing:back,2027-08-25,,2026-11-25,4453,google
 atl-tk:beijing:back,2027-08-25,,2026-11-26,4452,google
 atl-tk:beijing:back,2027-08-25,,2026-11-27,4452,google
+atl-tk:beijing:back,2027-08-25,,2026-11-28,4452,google
 atl-tk:china,2027-05-01,,2026-10-12,7477,observed
 atl-tk:china,2027-05-01,,2026-10-14,7477,observed
 atl-tk:china,2027-05-01,,2026-10-16,7477,observed
@@ -23494,6 +23711,7 @@ atl-tk:china,2027-05-01,,2026-11-21,7654,observed
 atl-tk:china,2027-05-01,,2026-11-22,7654,observed
 atl-tk:china,2027-05-01,,2026-11-24,7654,observed
 atl-tk:china,2027-05-01,,2026-11-27,7654,observed
+atl-tk:china,2027-05-01,,2026-11-28,7654,observed
 atl-tk:china,2027-05-03,,2026-10-12,7377,observed
 atl-tk:china,2027-05-03,,2026-10-13,7377,observed
 atl-tk:china,2027-05-03,,2026-10-14,7377,observed
@@ -23533,6 +23751,7 @@ atl-tk:china,2027-05-03,,2026-11-21,7554,observed
 atl-tk:china,2027-05-03,,2026-11-22,7554,observed
 atl-tk:china,2027-05-03,,2026-11-24,7554,observed
 atl-tk:china,2027-05-03,,2026-11-27,7554,observed
+atl-tk:china,2027-05-03,,2026-11-28,7554,observed
 atl-tk:china,2027-05-05,,2026-10-12,7377,observed
 atl-tk:china,2027-05-05,,2026-10-13,7377,observed
 atl-tk:china,2027-05-05,,2026-10-14,7377,observed
@@ -23578,6 +23797,7 @@ atl-tk:china,2027-05-05,,2026-11-23,7554,observed
 atl-tk:china,2027-05-05,,2026-11-24,7554,observed
 atl-tk:china,2027-05-05,,2026-11-26,7554,observed
 atl-tk:china,2027-05-05,,2026-11-27,7554,observed
+atl-tk:china,2027-05-05,,2026-11-28,7554,observed
 atl-tk:china,2027-05-07,,2026-10-14,7827,observed
 atl-tk:china,2027-05-07,,2026-10-15,7827,observed
 atl-tk:china,2027-05-07,,2026-10-17,7827,observed
@@ -23614,6 +23834,7 @@ atl-tk:china,2027-05-07,,2026-11-19,8004,observed
 atl-tk:china,2027-05-07,,2026-11-20,8004,observed
 atl-tk:china,2027-05-07,,2026-11-21,8004,observed
 atl-tk:china,2027-05-07,,2026-11-22,8004,observed
+atl-tk:china,2027-05-07,,2026-11-28,8004,observed
 atl-tk:china,2027-05-09,,2026-10-14,7777,observed
 atl-tk:china,2027-05-09,,2026-10-15,7777,observed
 atl-tk:china,2027-05-09,,2026-10-16,7777,observed
@@ -23651,6 +23872,7 @@ atl-tk:china,2027-05-09,,2026-11-22,7954,observed
 atl-tk:china,2027-05-09,,2026-11-24,7954,observed
 atl-tk:china,2027-05-09,,2026-11-26,7954,observed
 atl-tk:china,2027-05-09,,2026-11-27,7954,observed
+atl-tk:china,2027-05-09,,2026-11-28,7954,observed
 atl-tk:china,2027-05-11,,2026-10-14,7727,observed
 atl-tk:china,2027-05-11,,2026-10-15,7727,observed
 atl-tk:china,2027-05-11,,2026-10-16,7727,observed
@@ -23724,6 +23946,7 @@ atl-tk:china,2027-05-13,,2026-11-22,7954,observed
 atl-tk:china,2027-05-13,,2026-11-23,7954,observed
 atl-tk:china,2027-05-13,,2026-11-24,7954,observed
 atl-tk:china,2027-05-13,,2026-11-27,7954,observed
+atl-tk:china,2027-05-13,,2026-11-28,7954,observed
 atl-tk:china,2027-05-15,,2026-10-13,7827,observed
 atl-tk:china,2027-05-15,,2026-10-14,7827,observed
 atl-tk:china,2027-05-15,,2026-10-19,7827,observed
@@ -23802,6 +24025,7 @@ atl-tk:china,2027-05-17,,2026-11-23,7904,observed
 atl-tk:china,2027-05-17,,2026-11-24,7904,observed
 atl-tk:china,2027-05-17,,2026-11-25,7904,observed
 atl-tk:china,2027-05-17,,2026-11-26,7904,observed
+atl-tk:china,2027-05-17,,2026-11-28,7904,observed
 atl-tk:china,2027-05-19,,2026-10-14,7727,observed
 atl-tk:china,2027-05-19,,2026-10-15,7727,observed
 atl-tk:china,2027-05-19,,2026-10-19,7727,observed
@@ -23840,6 +24064,7 @@ atl-tk:china,2027-05-19,,2026-11-23,7904,observed
 atl-tk:china,2027-05-19,,2026-11-24,7904,observed
 atl-tk:china,2027-05-19,,2026-11-25,7904,observed
 atl-tk:china,2027-05-19,,2026-11-26,7904,observed
+atl-tk:china,2027-05-19,,2026-11-28,7904,observed
 atl-tk:china,2027-05-21,,2026-10-15,7827,observed
 atl-tk:china,2027-05-21,,2026-10-16,7827,observed
 atl-tk:china,2027-05-21,,2026-10-17,7827,observed
@@ -23877,6 +24102,7 @@ atl-tk:china,2027-05-21,,2026-11-21,8004,observed
 atl-tk:china,2027-05-21,,2026-11-23,8004,observed
 atl-tk:china,2027-05-21,,2026-11-24,8004,observed
 atl-tk:china,2027-05-21,,2026-11-27,8004,observed
+atl-tk:china,2027-05-21,,2026-11-28,8004,observed
 atl-tk:china,2027-05-23,,2026-10-12,7777,observed
 atl-tk:china,2027-05-23,,2026-10-13,7777,observed
 atl-tk:china,2027-05-23,,2026-10-14,7777,observed
@@ -23920,6 +24146,7 @@ atl-tk:china,2027-05-23,,2026-11-23,7954,observed
 atl-tk:china,2027-05-23,,2026-11-24,7954,observed
 atl-tk:china,2027-05-23,,2026-11-26,7954,observed
 atl-tk:china,2027-05-23,,2026-11-27,7954,observed
+atl-tk:china,2027-05-23,,2026-11-28,7954,observed
 atl-tk:china,2027-05-25,,2026-10-13,7727,observed
 atl-tk:china,2027-05-25,,2026-10-14,7727,observed
 atl-tk:china,2027-05-25,,2026-10-15,7727,observed
@@ -23960,6 +24187,7 @@ atl-tk:china,2027-05-25,,2026-11-23,7904,observed
 atl-tk:china,2027-05-25,,2026-11-24,7904,observed
 atl-tk:china,2027-05-25,,2026-11-25,7904,observed
 atl-tk:china,2027-05-25,,2026-11-26,7904,observed
+atl-tk:china,2027-05-25,,2026-11-28,7904,observed
 atl-tk:china,2027-05-27,,2026-10-12,7777,observed
 atl-tk:china,2027-05-27,,2026-10-13,7777,observed
 atl-tk:china,2027-05-27,,2026-10-14,7777,observed
@@ -24077,6 +24305,7 @@ atl-tk:china,2027-05-31,,2026-11-22,7904,observed
 atl-tk:china,2027-05-31,,2026-11-23,7904,observed
 atl-tk:china,2027-05-31,,2026-11-26,7904,observed
 atl-tk:china,2027-05-31,,2026-11-27,7904,observed
+atl-tk:china,2027-05-31,,2026-11-28,7904,observed
 atl-tk:china:back,2027-08-01,,2026-10-12,5313,observed
 atl-tk:china:back,2027-08-01,,2026-10-13,5313,observed
 atl-tk:china:back,2027-08-01,,2026-10-14,5313,observed
@@ -24112,6 +24341,7 @@ atl-tk:china:back,2027-08-01,,2026-11-22,5498,observed
 atl-tk:china:back,2027-08-01,,2026-11-23,5509,observed
 atl-tk:china:back,2027-08-01,,2026-11-24,5509,observed
 atl-tk:china:back,2027-08-01,,2026-11-26,5508,observed
+atl-tk:china:back,2027-08-01,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-04,,2026-10-13,5313,observed
 atl-tk:china:back,2027-08-04,,2026-10-14,5313,observed
 atl-tk:china:back,2027-08-04,,2026-10-15,5312,observed
@@ -24186,6 +24416,7 @@ atl-tk:china:back,2027-08-07,,2026-11-20,5507,observed
 atl-tk:china:back,2027-08-07,,2026-11-21,5497,observed
 atl-tk:china:back,2027-08-07,,2026-11-22,5498,observed
 atl-tk:china:back,2027-08-07,,2026-11-23,5509,observed
+atl-tk:china:back,2027-08-07,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-10,,2026-10-12,5314,observed
 atl-tk:china:back,2027-08-10,,2026-10-13,5314,observed
 atl-tk:china:back,2027-08-10,,2026-10-14,5313,observed
@@ -24223,6 +24454,7 @@ atl-tk:china:back,2027-08-10,,2026-11-24,5509,observed
 atl-tk:china:back,2027-08-10,,2026-11-25,5508,observed
 atl-tk:china:back,2027-08-10,,2026-11-26,5508,observed
 atl-tk:china:back,2027-08-10,,2026-11-27,5508,observed
+atl-tk:china:back,2027-08-10,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-13,,2026-10-12,5314,observed
 atl-tk:china:back,2027-08-13,,2026-10-13,5314,observed
 atl-tk:china:back,2027-08-13,,2026-10-14,5313,observed
@@ -24257,6 +24489,7 @@ atl-tk:china:back,2027-08-13,,2026-11-19,5506,observed
 atl-tk:china:back,2027-08-13,,2026-11-20,5507,observed
 atl-tk:china:back,2027-08-13,,2026-11-21,5498,observed
 atl-tk:china:back,2027-08-13,,2026-11-27,5508,observed
+atl-tk:china:back,2027-08-13,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-16,,2026-10-13,5314,observed
 atl-tk:china:back,2027-08-16,,2026-10-14,5313,observed
 atl-tk:china:back,2027-08-16,,2026-10-15,5312,observed
@@ -24290,6 +24523,7 @@ atl-tk:china:back,2027-08-16,,2026-11-20,5507,observed
 atl-tk:china:back,2027-08-16,,2026-11-21,5498,observed
 atl-tk:china:back,2027-08-16,,2026-11-22,5498,observed
 atl-tk:china:back,2027-08-16,,2026-11-27,5508,observed
+atl-tk:china:back,2027-08-16,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-19,,2026-10-12,4262,observed
 atl-tk:china:back,2027-08-19,,2026-10-13,4262,observed
 atl-tk:china:back,2027-08-19,,2026-10-14,4261,observed
@@ -24328,6 +24562,7 @@ atl-tk:china:back,2027-08-19,,2026-11-21,5497,observed
 atl-tk:china:back,2027-08-19,,2026-11-22,5498,observed
 atl-tk:china:back,2027-08-19,,2026-11-23,5509,observed
 atl-tk:china:back,2027-08-19,,2026-11-25,5508,observed
+atl-tk:china:back,2027-08-19,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-22,,2026-10-12,4262,observed
 atl-tk:china:back,2027-08-22,,2026-10-13,4261,observed
 atl-tk:china:back,2027-08-22,,2026-10-14,4261,observed
@@ -24370,6 +24605,7 @@ atl-tk:china:back,2027-08-22,,2026-11-23,5509,observed
 atl-tk:china:back,2027-08-22,,2026-11-24,5509,observed
 atl-tk:china:back,2027-08-22,,2026-11-25,5509,observed
 atl-tk:china:back,2027-08-22,,2026-11-26,5508,observed
+atl-tk:china:back,2027-08-22,,2026-11-28,5508,observed
 atl-tk:china:back,2027-08-25,,2026-10-13,4261,observed
 atl-tk:china:back,2027-08-25,,2026-10-15,4260,observed
 atl-tk:china:back,2027-08-25,,2026-10-16,4261,observed
@@ -24406,6 +24642,7 @@ atl-tk:china:back,2027-08-25,,2026-11-20,4451,observed
 atl-tk:china:back,2027-08-25,,2026-11-21,4443,observed
 atl-tk:china:back,2027-08-25,,2026-11-22,4443,observed
 atl-tk:china:back,2027-08-25,,2026-11-27,4452,observed
+atl-tk:china:back,2027-08-25,,2026-11-28,4452,observed
 atl-tk:shanghai,2026-10-29,,2026-08-11,7427,google
 atl-tk:shanghai,2026-10-29,,2026-08-12,7427,google
 atl-tk:shanghai,2026-10-29,,2026-08-13,7427,google
@@ -26437,6 +26674,7 @@ atl-tk:shanghai,2027-05-01,,2026-11-24,7654,google
 atl-tk:shanghai,2027-05-01,,2026-11-25,7654,google
 atl-tk:shanghai,2027-05-01,,2026-11-26,7654,google
 atl-tk:shanghai,2027-05-01,,2026-11-27,7654,google
+atl-tk:shanghai,2027-05-01,,2026-11-28,7654,google
 atl-tk:shanghai,2027-05-03,,2026-08-11,7377,google
 atl-tk:shanghai,2027-05-03,,2026-08-12,7377,google
 atl-tk:shanghai,2027-05-03,,2026-08-13,7377,google
@@ -26546,6 +26784,7 @@ atl-tk:shanghai,2027-05-03,,2026-11-24,7554,google
 atl-tk:shanghai,2027-05-03,,2026-11-25,7554,google
 atl-tk:shanghai,2027-05-03,,2026-11-26,7554,google
 atl-tk:shanghai,2027-05-03,,2026-11-27,7554,google
+atl-tk:shanghai,2027-05-03,,2026-11-28,7554,google
 atl-tk:shanghai,2027-05-05,,2026-08-11,7377,google
 atl-tk:shanghai,2027-05-05,,2026-08-12,7377,google
 atl-tk:shanghai,2027-05-05,,2026-08-13,7377,google
@@ -26655,6 +26894,7 @@ atl-tk:shanghai,2027-05-05,,2026-11-24,7554,google
 atl-tk:shanghai,2027-05-05,,2026-11-25,7554,google
 atl-tk:shanghai,2027-05-05,,2026-11-26,7554,google
 atl-tk:shanghai,2027-05-05,,2026-11-27,7554,google
+atl-tk:shanghai,2027-05-05,,2026-11-28,7554,google
 atl-tk:shanghai,2027-05-07,,2026-08-11,7827,google
 atl-tk:shanghai,2027-05-07,,2026-08-12,7827,google
 atl-tk:shanghai,2027-05-07,,2026-08-13,7827,google
@@ -26762,6 +27002,9 @@ atl-tk:shanghai,2027-05-07,,2026-11-22,8004,google
 atl-tk:shanghai,2027-05-07,,2026-11-23,8004,google
 atl-tk:shanghai,2027-05-07,,2026-11-24,8004,google
 atl-tk:shanghai,2027-05-07,,2026-11-25,8004,google
+atl-tk:shanghai,2027-05-07,,2026-11-26,8004,google
+atl-tk:shanghai,2027-05-07,,2026-11-27,8004,google
+atl-tk:shanghai,2027-05-07,,2026-11-28,8004,google
 atl-tk:shanghai,2027-05-09,,2026-08-11,7777,google
 atl-tk:shanghai,2027-05-09,,2026-08-12,7777,google
 atl-tk:shanghai,2027-05-09,,2026-08-13,7777,google
@@ -26980,6 +27223,7 @@ atl-tk:shanghai,2027-05-11,,2026-11-24,7904,google
 atl-tk:shanghai,2027-05-11,,2026-11-25,7904,google
 atl-tk:shanghai,2027-05-11,,2026-11-26,7904,google
 atl-tk:shanghai,2027-05-11,,2026-11-27,7904,google
+atl-tk:shanghai,2027-05-11,,2026-11-28,7904,google
 atl-tk:shanghai,2027-05-13,,2026-08-11,7777,google
 atl-tk:shanghai,2027-05-13,,2026-08-12,7777,google
 atl-tk:shanghai,2027-05-13,,2026-08-13,7777,google
@@ -27198,6 +27442,7 @@ atl-tk:shanghai,2027-05-15,,2026-11-24,8004,google
 atl-tk:shanghai,2027-05-15,,2026-11-25,8004,google
 atl-tk:shanghai,2027-05-15,,2026-11-26,8004,google
 atl-tk:shanghai,2027-05-15,,2026-11-27,8004,google
+atl-tk:shanghai,2027-05-15,,2026-11-28,8004,google
 atl-tk:shanghai,2027-05-17,,2026-08-11,7727,google
 atl-tk:shanghai,2027-05-17,,2026-08-12,7727,google
 atl-tk:shanghai,2027-05-17,,2026-08-13,7727,google
@@ -27307,6 +27552,7 @@ atl-tk:shanghai,2027-05-17,,2026-11-24,7904,google
 atl-tk:shanghai,2027-05-17,,2026-11-25,7904,google
 atl-tk:shanghai,2027-05-17,,2026-11-26,7904,google
 atl-tk:shanghai,2027-05-17,,2026-11-27,7904,google
+atl-tk:shanghai,2027-05-17,,2026-11-28,7904,google
 atl-tk:shanghai,2027-05-19,,2026-08-11,7727,google
 atl-tk:shanghai,2027-05-19,,2026-08-12,7727,google
 atl-tk:shanghai,2027-05-19,,2026-08-13,7727,google
@@ -27416,6 +27662,7 @@ atl-tk:shanghai,2027-05-19,,2026-11-24,7904,google
 atl-tk:shanghai,2027-05-19,,2026-11-25,7904,google
 atl-tk:shanghai,2027-05-19,,2026-11-26,7904,google
 atl-tk:shanghai,2027-05-19,,2026-11-27,7904,google
+atl-tk:shanghai,2027-05-19,,2026-11-28,7904,google
 atl-tk:shanghai,2027-05-21,,2026-08-11,7827,google
 atl-tk:shanghai,2027-05-21,,2026-08-12,7827,google
 atl-tk:shanghai,2027-05-21,,2026-08-13,7827,google
@@ -27634,6 +27881,7 @@ atl-tk:shanghai,2027-05-23,,2026-11-24,7954,google
 atl-tk:shanghai,2027-05-23,,2026-11-25,7954,google
 atl-tk:shanghai,2027-05-23,,2026-11-26,7954,google
 atl-tk:shanghai,2027-05-23,,2026-11-27,7954,google
+atl-tk:shanghai,2027-05-23,,2026-11-28,7954,google
 atl-tk:shanghai,2027-05-25,,2026-08-11,7727,google
 atl-tk:shanghai,2027-05-25,,2026-08-12,7727,google
 atl-tk:shanghai,2027-05-25,,2026-08-13,7727,google
@@ -27852,6 +28100,7 @@ atl-tk:shanghai,2027-05-27,,2026-11-24,7954,google
 atl-tk:shanghai,2027-05-27,,2026-11-25,7954,google
 atl-tk:shanghai,2027-05-27,,2026-11-26,7954,google
 atl-tk:shanghai,2027-05-27,,2026-11-27,7954,google
+atl-tk:shanghai,2027-05-27,,2026-11-28,7954,google
 atl-tk:shanghai,2027-05-29,,2026-08-11,7827,google
 atl-tk:shanghai,2027-05-29,,2026-08-12,7827,google
 atl-tk:shanghai,2027-05-29,,2026-08-13,7827,google
@@ -27961,6 +28210,7 @@ atl-tk:shanghai,2027-05-29,,2026-11-24,8004,google
 atl-tk:shanghai,2027-05-29,,2026-11-25,8004,google
 atl-tk:shanghai,2027-05-29,,2026-11-26,8004,google
 atl-tk:shanghai,2027-05-29,,2026-11-27,8004,google
+atl-tk:shanghai,2027-05-29,,2026-11-28,8004,google
 atl-tk:shanghai,2027-05-31,,2026-08-11,7727,google
 atl-tk:shanghai,2027-05-31,,2026-08-12,7727,google
 atl-tk:shanghai,2027-05-31,,2026-08-13,7727,google
@@ -28070,6 +28320,7 @@ atl-tk:shanghai,2027-05-31,,2026-11-24,7904,google
 atl-tk:shanghai,2027-05-31,,2026-11-25,7904,google
 atl-tk:shanghai,2027-05-31,,2026-11-26,7904,google
 atl-tk:shanghai,2027-05-31,,2026-11-27,7904,google
+atl-tk:shanghai,2027-05-31,,2026-11-28,7904,google
 atl-tk:shanghai,2027-06-02,,2026-08-11,7727,google
 atl-tk:shanghai,2027-06-02,,2026-08-12,7727,google
 atl-tk:shanghai,2027-06-02,,2026-08-13,7727,google
@@ -29134,6 +29385,7 @@ atl-tk:shanghai:back,2027-08-01,,2026-11-24,5498,google
 atl-tk:shanghai:back,2027-08-01,,2026-11-25,5509,google
 atl-tk:shanghai:back,2027-08-01,,2026-11-26,5508,google
 atl-tk:shanghai:back,2027-08-01,,2026-11-27,5508,google
+atl-tk:shanghai:back,2027-08-01,,2026-11-28,5508,google
 atl-tk:shanghai:back,2027-08-04,,2026-09-07,5300,google
 atl-tk:shanghai:back,2027-08-04,,2026-09-08,5299,google
 atl-tk:shanghai:back,2027-08-04,,2026-09-09,5299,google
@@ -29194,7 +29446,7 @@ atl-tk:shanghai:back,2027-08-04,,2026-11-02,5334,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-03,5334,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-04,5343,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-05,5325,google
-atl-tk:shanghai:back,2027-08-04,,2026-11-06,5326,google
+atl-tk:shanghai:back,2027-08-04,,2026-11-06,5322,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-07,5314,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-08,5323,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-09,5323,google
@@ -29216,6 +29468,7 @@ atl-tk:shanghai:back,2027-08-04,,2026-11-24,5498,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-25,5509,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-26,5508,google
 atl-tk:shanghai:back,2027-08-04,,2026-11-27,5508,google
+atl-tk:shanghai:back,2027-08-04,,2026-11-28,5508,google
 atl-tk:shanghai:back,2027-08-07,,2026-09-10,5300,google
 atl-tk:shanghai:back,2027-08-07,,2026-09-11,5300,google
 atl-tk:shanghai:back,2027-08-07,,2026-09-12,5303,google
@@ -29344,7 +29597,7 @@ atl-tk:shanghai:back,2027-08-10,,2026-11-02,5334,google
 atl-tk:shanghai:back,2027-08-10,,2026-11-03,5334,google
 atl-tk:shanghai:back,2027-08-10,,2026-11-04,5343,google
 atl-tk:shanghai:back,2027-08-10,,2026-11-05,5325,google
-atl-tk:shanghai:back,2027-08-10,,2026-11-06,5326,google
+atl-tk:shanghai:back,2027-08-10,,2026-11-06,5322,google
 atl-tk:shanghai:back,2027-08-10,,2026-11-07,5314,google
 atl-tk:shanghai:back,2027-08-10,,2026-11-08,5323,google
 atl-tk:shanghai:back,2027-08-10,,2026-11-09,5323,google
@@ -29413,7 +29666,7 @@ atl-tk:shanghai:back,2027-08-13,,2026-11-02,5334,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-03,5334,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-04,5343,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-05,5325,google
-atl-tk:shanghai:back,2027-08-13,,2026-11-06,5326,google
+atl-tk:shanghai:back,2027-08-13,,2026-11-06,5322,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-07,5314,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-08,5323,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-09,5323,google
@@ -29435,6 +29688,7 @@ atl-tk:shanghai:back,2027-08-13,,2026-11-24,5499,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-25,5510,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-26,5508,google
 atl-tk:shanghai:back,2027-08-13,,2026-11-27,5508,google
+atl-tk:shanghai:back,2027-08-13,,2026-11-28,5508,google
 atl-tk:shanghai:back,2027-08-16,,2026-09-19,5302,google
 atl-tk:shanghai:back,2027-08-16,,2026-09-20,5310,google
 atl-tk:shanghai:back,2027-08-16,,2026-09-21,5310,google
@@ -29505,6 +29759,7 @@ atl-tk:shanghai:back,2027-08-16,,2026-11-24,5498,google
 atl-tk:shanghai:back,2027-08-16,,2026-11-25,5509,google
 atl-tk:shanghai:back,2027-08-16,,2026-11-26,5508,google
 atl-tk:shanghai:back,2027-08-16,,2026-11-27,5508,google
+atl-tk:shanghai:back,2027-08-16,,2026-11-28,5508,google
 atl-tk:shanghai:back,2027-08-19,,2026-09-22,5309,google
 atl-tk:shanghai:back,2027-08-19,,2026-09-23,5310,google
 atl-tk:shanghai:back,2027-08-19,,2026-09-24,5307,google
@@ -29549,7 +29804,7 @@ atl-tk:shanghai:back,2027-08-19,,2026-11-01,4277,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-02,4277,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-03,4277,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-04,4284,google
-atl-tk:shanghai:back,2027-08-19,,2026-11-05,4263,google
+atl-tk:shanghai:back,2027-08-19,,2026-11-05,4270,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-06,4270,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-07,4261,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-08,4268,google
@@ -29569,7 +29824,10 @@ atl-tk:shanghai:back,2027-08-19,,2026-11-21,5507,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-22,5498,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-23,5498,google
 atl-tk:shanghai:back,2027-08-19,,2026-11-24,5499,google
-atl-tk:shanghai:back,2027-08-19,,2026-11-25,5510,google
+atl-tk:shanghai:back,2027-08-19,,2026-11-25,5509,google
+atl-tk:shanghai:back,2027-08-19,,2026-11-26,5508,google
+atl-tk:shanghai:back,2027-08-19,,2026-11-27,5508,google
+atl-tk:shanghai:back,2027-08-19,,2026-11-28,5509,google
 atl-tk:shanghai:back,2027-08-22,,2026-09-25,4250,google
 atl-tk:shanghai:back,2027-08-22,,2026-09-26,4250,google
 atl-tk:shanghai:back,2027-08-22,,2026-09-27,4249,google
@@ -29634,6 +29892,7 @@ atl-tk:shanghai:back,2027-08-22,,2026-11-24,5498,google
 atl-tk:shanghai:back,2027-08-22,,2026-11-25,5509,google
 atl-tk:shanghai:back,2027-08-22,,2026-11-26,5509,google
 atl-tk:shanghai:back,2027-08-22,,2026-11-27,5509,google
+atl-tk:shanghai:back,2027-08-22,,2026-11-28,5509,google
 atl-tk:shanghai:back,2027-08-25,,2026-09-28,4249,google
 atl-tk:shanghai:back,2027-08-25,,2026-09-29,4249,google
 atl-tk:shanghai:back,2027-08-25,,2026-09-30,4251,google
@@ -29695,6 +29954,7 @@ atl-tk:shanghai:back,2027-08-25,,2026-11-24,4444,google
 atl-tk:shanghai:back,2027-08-25,,2026-11-25,4453,google
 atl-tk:shanghai:back,2027-08-25,,2026-11-26,4453,google
 atl-tk:shanghai:back,2027-08-25,,2026-11-27,4452,google
+atl-tk:shanghai:back,2027-08-25,,2026-11-28,4452,google
 iah-ana:beijing,2026-10-23,,2026-08-11,5502,google
 iah-ana:beijing,2026-10-23,,2026-08-12,5502,google
 iah-ana:beijing,2026-10-23,,2026-08-13,5502,google
@@ -31788,6 +32048,7 @@ iah-ana:beijing,2027-05-01,,2026-11-24,6415,google
 iah-ana:beijing,2027-05-01,,2026-11-25,6415,google
 iah-ana:beijing,2027-05-01,,2026-11-26,6415,google
 iah-ana:beijing,2027-05-01,,2026-11-27,6415,google
+iah-ana:beijing,2027-05-01,,2026-11-28,6415,google
 iah-ana:beijing,2027-05-03,,2026-08-11,4752,google
 iah-ana:beijing,2027-05-03,,2026-08-12,4752,google
 iah-ana:beijing,2027-05-03,,2026-08-13,4752,google
@@ -32006,6 +32267,7 @@ iah-ana:beijing,2027-05-05,,2026-11-24,5598,google
 iah-ana:beijing,2027-05-05,,2026-11-25,5598,google
 iah-ana:beijing,2027-05-05,,2026-11-26,5598,google
 iah-ana:beijing,2027-05-05,,2026-11-27,5598,google
+iah-ana:beijing,2027-05-05,,2026-11-28,5598,google
 iah-ana:beijing,2027-05-07,,2026-08-11,4130,google
 iah-ana:beijing,2027-05-07,,2026-08-12,4130,google
 iah-ana:beijing,2027-05-07,,2026-08-13,4130,google
@@ -32115,6 +32377,7 @@ iah-ana:beijing,2027-05-07,,2026-11-24,6415,google
 iah-ana:beijing,2027-05-07,,2026-11-25,6415,google
 iah-ana:beijing,2027-05-07,,2026-11-26,6415,google
 iah-ana:beijing,2027-05-07,,2026-11-27,6415,google
+iah-ana:beijing,2027-05-07,,2026-11-28,6415,google
 iah-ana:beijing,2027-05-09,,2026-08-11,3834,google
 iah-ana:beijing,2027-05-09,,2026-08-12,3834,google
 iah-ana:beijing,2027-05-09,,2026-08-13,2712,google
@@ -32437,6 +32700,9 @@ iah-ana:beijing,2027-05-13,,2026-11-22,5598,google
 iah-ana:beijing,2027-05-13,,2026-11-23,5598,google
 iah-ana:beijing,2027-05-13,,2026-11-24,5598,google
 iah-ana:beijing,2027-05-13,,2026-11-25,5598,google
+iah-ana:beijing,2027-05-13,,2026-11-26,5598,google
+iah-ana:beijing,2027-05-13,,2026-11-27,5598,google
+iah-ana:beijing,2027-05-13,,2026-11-28,5598,google
 iah-ana:beijing,2027-05-15,,2026-08-11,4130,google
 iah-ana:beijing,2027-05-15,,2026-08-12,4130,google
 iah-ana:beijing,2027-05-15,,2026-08-13,3008,google
@@ -32545,6 +32811,8 @@ iah-ana:beijing,2027-05-15,,2026-11-23,6415,google
 iah-ana:beijing,2027-05-15,,2026-11-24,6415,google
 iah-ana:beijing,2027-05-15,,2026-11-25,6415,google
 iah-ana:beijing,2027-05-15,,2026-11-26,6415,google
+iah-ana:beijing,2027-05-15,,2026-11-27,6415,google
+iah-ana:beijing,2027-05-15,,2026-11-28,6415,google
 iah-ana:beijing,2027-05-17,,2026-08-11,3830,google
 iah-ana:beijing,2027-05-17,,2026-08-12,3830,google
 iah-ana:beijing,2027-05-17,,2026-08-13,2708,google
@@ -32763,6 +33031,7 @@ iah-ana:beijing,2027-05-19,,2026-11-24,5598,google
 iah-ana:beijing,2027-05-19,,2026-11-25,5598,google
 iah-ana:beijing,2027-05-19,,2026-11-26,5598,google
 iah-ana:beijing,2027-05-19,,2026-11-27,5598,google
+iah-ana:beijing,2027-05-19,,2026-11-28,5598,google
 iah-ana:beijing,2027-05-21,,2026-08-11,4130,google
 iah-ana:beijing,2027-05-21,,2026-08-12,3008,google
 iah-ana:beijing,2027-05-21,,2026-08-13,3008,google
@@ -32870,6 +33139,9 @@ iah-ana:beijing,2027-05-21,,2026-11-22,6415,google
 iah-ana:beijing,2027-05-21,,2026-11-23,6415,google
 iah-ana:beijing,2027-05-21,,2026-11-24,6415,google
 iah-ana:beijing,2027-05-21,,2026-11-25,6415,google
+iah-ana:beijing,2027-05-21,,2026-11-26,6415,google
+iah-ana:beijing,2027-05-21,,2026-11-27,6415,google
+iah-ana:beijing,2027-05-21,,2026-11-28,6415,google
 iah-ana:beijing,2027-05-23,,2026-08-11,3834,google
 iah-ana:beijing,2027-05-23,,2026-08-12,2712,google
 iah-ana:beijing,2027-05-23,,2026-08-13,2712,google
@@ -33088,6 +33360,7 @@ iah-ana:beijing,2027-05-25,,2026-11-24,5598,google
 iah-ana:beijing,2027-05-25,,2026-11-25,5598,google
 iah-ana:beijing,2027-05-25,,2026-11-26,5598,google
 iah-ana:beijing,2027-05-25,,2026-11-27,5598,google
+iah-ana:beijing,2027-05-25,,2026-11-28,5598,google
 iah-ana:beijing,2027-05-27,,2026-08-11,3830,google
 iah-ana:beijing,2027-05-27,,2026-08-12,3830,google
 iah-ana:beijing,2027-05-27,,2026-08-13,3830,google
@@ -33197,6 +33470,7 @@ iah-ana:beijing,2027-05-27,,2026-11-24,5598,google
 iah-ana:beijing,2027-05-27,,2026-11-25,5598,google
 iah-ana:beijing,2027-05-27,,2026-11-26,5598,google
 iah-ana:beijing,2027-05-27,,2026-11-27,5598,google
+iah-ana:beijing,2027-05-27,,2026-11-28,5598,google
 iah-ana:beijing,2027-05-29,,2026-08-11,4130,google
 iah-ana:beijing,2027-05-29,,2026-08-12,4130,google
 iah-ana:beijing,2027-05-29,,2026-08-13,4130,google
@@ -33306,6 +33580,7 @@ iah-ana:beijing,2027-05-29,,2026-11-24,6415,google
 iah-ana:beijing,2027-05-29,,2026-11-25,6415,google
 iah-ana:beijing,2027-05-29,,2026-11-26,6415,google
 iah-ana:beijing,2027-05-29,,2026-11-27,6415,google
+iah-ana:beijing,2027-05-29,,2026-11-28,6415,google
 iah-ana:beijing,2027-05-31,,2026-08-11,3830,google
 iah-ana:beijing,2027-05-31,,2026-08-12,3830,google
 iah-ana:beijing,2027-05-31,,2026-08-13,3830,google
@@ -33415,6 +33690,7 @@ iah-ana:beijing,2027-05-31,,2026-11-24,5598,google
 iah-ana:beijing,2027-05-31,,2026-11-25,5598,google
 iah-ana:beijing,2027-05-31,,2026-11-26,5598,google
 iah-ana:beijing,2027-05-31,,2026-11-27,5598,google
+iah-ana:beijing,2027-05-31,,2026-11-28,5598,google
 iah-ana:beijing,2027-06-02,,2026-08-11,3830,google
 iah-ana:beijing,2027-06-02,,2026-08-12,3830,google
 iah-ana:beijing,2027-06-02,,2026-08-13,3830,google
@@ -34475,6 +34751,7 @@ iah-ana:beijing:back,2027-08-01,,2026-11-24,6825,google
 iah-ana:beijing:back,2027-08-01,,2026-11-25,6839,google
 iah-ana:beijing:back,2027-08-01,,2026-11-26,6839,google
 iah-ana:beijing:back,2027-08-01,,2026-11-27,6839,google
+iah-ana:beijing:back,2027-08-01,,2026-11-28,6839,google
 iah-ana:beijing:back,2027-08-04,,2026-09-07,6418,google
 iah-ana:beijing:back,2027-08-04,,2026-09-08,6418,google
 iah-ana:beijing:back,2027-08-04,,2026-09-09,6418,google
@@ -34557,6 +34834,7 @@ iah-ana:beijing:back,2027-08-04,,2026-11-24,6451,google
 iah-ana:beijing:back,2027-08-04,,2026-11-25,6463,google
 iah-ana:beijing:back,2027-08-04,,2026-11-26,6463,google
 iah-ana:beijing:back,2027-08-04,,2026-11-27,6463,google
+iah-ana:beijing:back,2027-08-04,,2026-11-28,6463,google
 iah-ana:beijing:back,2027-08-07,,2026-09-10,6792,google
 iah-ana:beijing:back,2027-08-07,,2026-09-11,6792,google
 iah-ana:beijing:back,2027-08-07,,2026-09-12,6796,google
@@ -34614,7 +34892,7 @@ iah-ana:beijing:back,2027-08-07,,2026-11-02,6842,google
 iah-ana:beijing:back,2027-08-07,,2026-11-03,6842,google
 iah-ana:beijing:back,2027-08-07,,2026-11-04,6855,google
 iah-ana:beijing:back,2027-08-07,,2026-11-05,6832,google
-iah-ana:beijing:back,2027-08-07,,2026-11-06,6833,google
+iah-ana:beijing:back,2027-08-07,,2026-11-06,6829,google
 iah-ana:beijing:back,2027-08-07,,2026-11-07,6814,google
 iah-ana:beijing:back,2027-08-07,,2026-11-08,6826,google
 iah-ana:beijing:back,2027-08-07,,2026-11-09,6826,google
@@ -34636,6 +34914,7 @@ iah-ana:beijing:back,2027-08-07,,2026-11-24,6831,google
 iah-ana:beijing:back,2027-08-07,,2026-11-25,6844,google
 iah-ana:beijing:back,2027-08-07,,2026-11-26,6839,google
 iah-ana:beijing:back,2027-08-07,,2026-11-27,6839,google
+iah-ana:beijing:back,2027-08-07,,2026-11-28,6839,google
 iah-ana:beijing:back,2027-08-10,,2026-09-13,6421,google
 iah-ana:beijing:back,2027-08-10,,2026-09-14,6421,google
 iah-ana:beijing:back,2027-08-10,,2026-09-15,6421,google
@@ -34712,6 +34991,7 @@ iah-ana:beijing:back,2027-08-10,,2026-11-24,6451,google
 iah-ana:beijing:back,2027-08-10,,2026-11-25,6463,google
 iah-ana:beijing:back,2027-08-10,,2026-11-26,6463,google
 iah-ana:beijing:back,2027-08-10,,2026-11-27,6463,google
+iah-ana:beijing:back,2027-08-10,,2026-11-28,6463,google
 iah-ana:beijing:back,2027-08-13,,2026-09-16,6427,google
 iah-ana:beijing:back,2027-08-13,,2026-09-17,6424,google
 iah-ana:beijing:back,2027-08-13,,2026-09-18,6429,google
@@ -34785,6 +35065,7 @@ iah-ana:beijing:back,2027-08-13,,2026-11-24,6456,google
 iah-ana:beijing:back,2027-08-13,,2026-11-25,6469,google
 iah-ana:beijing:back,2027-08-13,,2026-11-26,6469,google
 iah-ana:beijing:back,2027-08-13,,2026-11-27,6469,google
+iah-ana:beijing:back,2027-08-13,,2026-11-28,6469,google
 iah-ana:beijing:back,2027-08-16,,2026-09-19,6422,google
 iah-ana:beijing:back,2027-08-16,,2026-09-20,6432,google
 iah-ana:beijing:back,2027-08-16,,2026-09-21,6432,google
@@ -34854,7 +35135,8 @@ iah-ana:beijing:back,2027-08-16,,2026-11-23,6451,google
 iah-ana:beijing:back,2027-08-16,,2026-11-24,6451,google
 iah-ana:beijing:back,2027-08-16,,2026-11-25,6463,google
 iah-ana:beijing:back,2027-08-16,,2026-11-26,6464,google
-iah-ana:beijing:back,2027-08-16,,2026-11-27,6464,google
+iah-ana:beijing:back,2027-08-16,,2026-11-27,6463,google
+iah-ana:beijing:back,2027-08-16,,2026-11-28,6463,google
 iah-ana:beijing:back,2027-08-19,,2026-09-22,6432,google
 iah-ana:beijing:back,2027-08-19,,2026-09-23,6434,google
 iah-ana:beijing:back,2027-08-19,,2026-09-24,6429,google
@@ -34900,7 +35182,7 @@ iah-ana:beijing:back,2027-08-19,,2026-11-02,6467,google
 iah-ana:beijing:back,2027-08-19,,2026-11-03,6467,google
 iah-ana:beijing:back,2027-08-19,,2026-11-04,6479,google
 iah-ana:beijing:back,2027-08-19,,2026-11-05,6457,google
-iah-ana:beijing:back,2027-08-19,,2026-11-06,6454,google
+iah-ana:beijing:back,2027-08-19,,2026-11-06,6458,google
 iah-ana:beijing:back,2027-08-19,,2026-11-07,6440,google
 iah-ana:beijing:back,2027-08-19,,2026-11-08,6452,google
 iah-ana:beijing:back,2027-08-19,,2026-11-09,6452,google
@@ -34921,7 +35203,8 @@ iah-ana:beijing:back,2027-08-19,,2026-11-23,6451,google
 iah-ana:beijing:back,2027-08-19,,2026-11-24,6451,google
 iah-ana:beijing:back,2027-08-19,,2026-11-25,6463,google
 iah-ana:beijing:back,2027-08-19,,2026-11-26,6464,google
-iah-ana:beijing:back,2027-08-19,,2026-11-27,6464,google
+iah-ana:beijing:back,2027-08-19,,2026-11-27,6463,google
+iah-ana:beijing:back,2027-08-19,,2026-11-28,6463,google
 iah-ana:beijing:back,2027-08-22,,2026-09-25,6791,google
 iah-ana:beijing:back,2027-08-22,,2026-09-26,6791,google
 iah-ana:beijing:back,2027-08-22,,2026-09-27,6789,google
@@ -34964,7 +35247,7 @@ iah-ana:beijing:back,2027-08-22,,2026-11-02,6842,google
 iah-ana:beijing:back,2027-08-22,,2026-11-03,6842,google
 iah-ana:beijing:back,2027-08-22,,2026-11-04,6855,google
 iah-ana:beijing:back,2027-08-22,,2026-11-05,6832,google
-iah-ana:beijing:back,2027-08-22,,2026-11-06,6833,google
+iah-ana:beijing:back,2027-08-22,,2026-11-06,6829,google
 iah-ana:beijing:back,2027-08-22,,2026-11-07,6814,google
 iah-ana:beijing:back,2027-08-22,,2026-11-08,6826,google
 iah-ana:beijing:back,2027-08-22,,2026-11-09,6826,google
@@ -34986,6 +35269,7 @@ iah-ana:beijing:back,2027-08-22,,2026-11-24,6825,google
 iah-ana:beijing:back,2027-08-22,,2026-11-25,6839,google
 iah-ana:beijing:back,2027-08-22,,2026-11-26,6839,google
 iah-ana:beijing:back,2027-08-22,,2026-11-27,6839,google
+iah-ana:beijing:back,2027-08-22,,2026-11-28,6839,google
 iah-ana:beijing:back,2027-08-25,,2026-09-28,6416,google
 iah-ana:beijing:back,2027-08-25,,2026-09-29,6416,google
 iah-ana:beijing:back,2027-08-25,,2026-09-30,6419,google
@@ -35024,8 +35308,8 @@ iah-ana:beijing:back,2027-08-25,,2026-11-01,6467,google
 iah-ana:beijing:back,2027-08-25,,2026-11-02,6467,google
 iah-ana:beijing:back,2027-08-25,,2026-11-03,6467,google
 iah-ana:beijing:back,2027-08-25,,2026-11-04,6479,google
-iah-ana:beijing:back,2027-08-25,,2026-11-05,6448,google
-iah-ana:beijing:back,2027-08-25,,2026-11-06,6458,google
+iah-ana:beijing:back,2027-08-25,,2026-11-05,6457,google
+iah-ana:beijing:back,2027-08-25,,2026-11-06,6454,google
 iah-ana:beijing:back,2027-08-25,,2026-11-07,6440,google
 iah-ana:beijing:back,2027-08-25,,2026-11-08,6452,google
 iah-ana:beijing:back,2027-08-25,,2026-11-09,6452,google
@@ -35045,6 +35329,9 @@ iah-ana:beijing:back,2027-08-25,,2026-11-22,6451,google
 iah-ana:beijing:back,2027-08-25,,2026-11-23,6451,google
 iah-ana:beijing:back,2027-08-25,,2026-11-24,6451,google
 iah-ana:beijing:back,2027-08-25,,2026-11-25,6463,google
+iah-ana:beijing:back,2027-08-25,,2026-11-26,6464,google
+iah-ana:beijing:back,2027-08-25,,2026-11-27,6463,google
+iah-ana:beijing:back,2027-08-25,,2026-11-28,6463,google
 iah-ana:china,2027-05-01,,2026-10-12,6215,observed
 iah-ana:china,2027-05-01,,2026-10-13,6215,observed
 iah-ana:china,2027-05-01,,2026-10-14,6215,observed
@@ -35163,6 +35450,7 @@ iah-ana:china,2027-05-05,,2026-11-22,5598,observed
 iah-ana:china,2027-05-05,,2026-11-23,5598,observed
 iah-ana:china,2027-05-05,,2026-11-24,5598,observed
 iah-ana:china,2027-05-05,,2026-11-25,5598,observed
+iah-ana:china,2027-05-05,,2026-11-28,5598,observed
 iah-ana:china,2027-05-07,,2026-10-12,6215,observed
 iah-ana:china,2027-05-07,,2026-10-14,6215,observed
 iah-ana:china,2027-05-07,,2026-10-15,6215,observed
@@ -35197,6 +35485,7 @@ iah-ana:china,2027-05-07,,2026-11-21,6415,observed
 iah-ana:china,2027-05-07,,2026-11-22,6415,observed
 iah-ana:china,2027-05-07,,2026-11-23,6415,observed
 iah-ana:china,2027-05-07,,2026-11-26,6415,observed
+iah-ana:china,2027-05-07,,2026-11-28,6415,observed
 iah-ana:china,2027-05-09,,2026-10-12,5402,observed
 iah-ana:china,2027-05-09,,2026-10-13,5402,observed
 iah-ana:china,2027-05-09,,2026-10-14,5402,observed
@@ -35272,6 +35561,7 @@ iah-ana:china,2027-05-11,,2026-11-21,5598,observed
 iah-ana:china,2027-05-11,,2026-11-22,5598,observed
 iah-ana:china,2027-05-11,,2026-11-25,5598,observed
 iah-ana:china,2027-05-11,,2026-11-27,5598,observed
+iah-ana:china,2027-05-11,,2026-11-28,5598,observed
 iah-ana:china,2027-05-13,,2026-10-12,5398,observed
 iah-ana:china,2027-05-13,,2026-10-14,5398,observed
 iah-ana:china,2027-05-13,,2026-10-15,5398,observed
@@ -35308,6 +35598,7 @@ iah-ana:china,2027-05-13,,2026-11-22,5598,observed
 iah-ana:china,2027-05-13,,2026-11-23,5598,observed
 iah-ana:china,2027-05-13,,2026-11-26,5598,observed
 iah-ana:china,2027-05-13,,2026-11-27,5598,observed
+iah-ana:china,2027-05-13,,2026-11-28,5598,observed
 iah-ana:china,2027-05-15,,2026-10-13,6215,observed
 iah-ana:china,2027-05-15,,2026-10-14,6215,observed
 iah-ana:china,2027-05-15,,2026-10-15,6215,observed
@@ -35343,6 +35634,7 @@ iah-ana:china,2027-05-15,,2026-11-21,6415,observed
 iah-ana:china,2027-05-15,,2026-11-22,6415,observed
 iah-ana:china,2027-05-15,,2026-11-23,6415,observed
 iah-ana:china,2027-05-15,,2026-11-25,6415,observed
+iah-ana:china,2027-05-15,,2026-11-28,6415,observed
 iah-ana:china,2027-05-17,,2026-10-13,5398,observed
 iah-ana:china,2027-05-17,,2026-10-14,5398,observed
 iah-ana:china,2027-05-17,,2026-10-16,5398,observed
@@ -35422,6 +35714,7 @@ iah-ana:china,2027-05-19,,2026-11-24,5598,observed
 iah-ana:china,2027-05-19,,2026-11-25,5598,observed
 iah-ana:china,2027-05-19,,2026-11-26,5598,observed
 iah-ana:china,2027-05-19,,2026-11-27,5598,observed
+iah-ana:china,2027-05-19,,2026-11-28,5598,observed
 iah-ana:china,2027-05-21,,2026-10-13,6215,observed
 iah-ana:china,2027-05-21,,2026-10-14,6215,observed
 iah-ana:china,2027-05-21,,2026-10-15,6215,observed
@@ -35456,6 +35749,7 @@ iah-ana:china,2027-05-21,,2026-11-20,6415,observed
 iah-ana:china,2027-05-21,,2026-11-21,6415,observed
 iah-ana:china,2027-05-21,,2026-11-22,6415,observed
 iah-ana:china,2027-05-21,,2026-11-24,6415,observed
+iah-ana:china,2027-05-21,,2026-11-28,6415,observed
 iah-ana:china,2027-05-23,,2026-10-13,5402,observed
 iah-ana:china,2027-05-23,,2026-10-14,5402,observed
 iah-ana:china,2027-05-23,,2026-10-15,5402,observed
@@ -35492,6 +35786,7 @@ iah-ana:china,2027-05-23,,2026-11-23,5602,observed
 iah-ana:china,2027-05-23,,2026-11-25,5602,observed
 iah-ana:china,2027-05-23,,2026-11-26,5602,observed
 iah-ana:china,2027-05-23,,2026-11-27,5602,observed
+iah-ana:china,2027-05-23,,2026-11-28,5602,observed
 iah-ana:china,2027-05-25,,2026-10-12,5398,observed
 iah-ana:china,2027-05-25,,2026-10-13,5398,observed
 iah-ana:china,2027-05-25,,2026-10-15,5398,observed
@@ -35528,6 +35823,7 @@ iah-ana:china,2027-05-25,,2026-11-21,5598,observed
 iah-ana:china,2027-05-25,,2026-11-22,5598,observed
 iah-ana:china,2027-05-25,,2026-11-23,5598,observed
 iah-ana:china,2027-05-25,,2026-11-27,5598,observed
+iah-ana:china,2027-05-25,,2026-11-28,5598,observed
 iah-ana:china,2027-05-27,,2026-10-13,5398,observed
 iah-ana:china,2027-05-27,,2026-10-14,5398,observed
 iah-ana:china,2027-05-27,,2026-10-15,5398,observed
@@ -35566,6 +35862,7 @@ iah-ana:china,2027-05-27,,2026-11-23,5598,observed
 iah-ana:china,2027-05-27,,2026-11-24,5598,observed
 iah-ana:china,2027-05-27,,2026-11-26,5598,observed
 iah-ana:china,2027-05-27,,2026-11-27,5598,observed
+iah-ana:china,2027-05-27,,2026-11-28,5598,observed
 iah-ana:china,2027-05-29,,2026-10-12,6215,observed
 iah-ana:china,2027-05-29,,2026-10-13,6215,observed
 iah-ana:china,2027-05-29,,2026-10-14,6215,observed
@@ -35648,6 +35945,7 @@ iah-ana:china,2027-05-31,,2026-11-20,5598,observed
 iah-ana:china,2027-05-31,,2026-11-22,5598,observed
 iah-ana:china,2027-05-31,,2026-11-24,5598,observed
 iah-ana:china,2027-05-31,,2026-11-25,5598,observed
+iah-ana:china,2027-05-31,,2026-11-28,5598,observed
 iah-ana:china:back,2027-08-01,,2026-10-12,5397,observed
 iah-ana:china:back,2027-08-01,,2026-10-13,5397,observed
 iah-ana:china:back,2027-08-01,,2026-10-14,5397,observed
@@ -35727,6 +36025,7 @@ iah-ana:china:back,2027-08-04,,2026-11-21,5034,observed
 iah-ana:china:back,2027-08-04,,2026-11-22,5034,observed
 iah-ana:china:back,2027-08-04,,2026-11-23,5044,observed
 iah-ana:china:back,2027-08-04,,2026-11-27,5044,observed
+iah-ana:china:back,2027-08-04,,2026-11-28,5044,observed
 iah-ana:china:back,2027-08-07,,2026-10-12,6756,observed
 iah-ana:china:back,2027-08-07,,2026-10-13,6756,observed
 iah-ana:china:back,2027-08-07,,2026-10-14,6755,observed
@@ -35763,6 +36062,7 @@ iah-ana:china:back,2027-08-07,,2026-11-20,6781,observed
 iah-ana:china:back,2027-08-07,,2026-11-21,6770,observed
 iah-ana:china:back,2027-08-07,,2026-11-22,6770,observed
 iah-ana:china:back,2027-08-07,,2026-11-25,6783,observed
+iah-ana:china:back,2027-08-07,,2026-11-28,6783,observed
 iah-ana:china:back,2027-08-10,,2026-10-12,6382,observed
 iah-ana:china:back,2027-08-10,,2026-10-13,5024,observed
 iah-ana:china:back,2027-08-10,,2026-10-14,5024,observed
@@ -35802,6 +36102,7 @@ iah-ana:china:back,2027-08-10,,2026-11-22,5034,observed
 iah-ana:china:back,2027-08-10,,2026-11-23,5044,observed
 iah-ana:china:back,2027-08-10,,2026-11-24,5044,observed
 iah-ana:china:back,2027-08-10,,2026-11-25,5044,observed
+iah-ana:china:back,2027-08-10,,2026-11-28,5044,observed
 iah-ana:china:back,2027-08-13,,2026-10-13,6382,observed
 iah-ana:china:back,2027-08-13,,2026-10-14,6382,observed
 iah-ana:china:back,2027-08-13,,2026-10-16,6383,observed
@@ -35874,6 +36175,7 @@ iah-ana:china:back,2027-08-16,,2026-11-21,5034,observed
 iah-ana:china:back,2027-08-16,,2026-11-23,5044,observed
 iah-ana:china:back,2027-08-16,,2026-11-24,5044,observed
 iah-ana:china:back,2027-08-16,,2026-11-25,5044,observed
+iah-ana:china:back,2027-08-16,,2026-11-28,5044,observed
 iah-ana:china:back,2027-08-19,,2026-10-13,6382,observed
 iah-ana:china:back,2027-08-19,,2026-10-14,6382,observed
 iah-ana:china:back,2027-08-19,,2026-10-16,6383,observed
@@ -35912,6 +36214,7 @@ iah-ana:china:back,2027-08-19,,2026-11-23,5044,observed
 iah-ana:china:back,2027-08-19,,2026-11-25,5044,observed
 iah-ana:china:back,2027-08-19,,2026-11-26,5044,observed
 iah-ana:china:back,2027-08-19,,2026-11-27,5044,observed
+iah-ana:china:back,2027-08-19,,2026-11-28,5044,observed
 iah-ana:china:back,2027-08-22,,2026-10-13,6756,observed
 iah-ana:china:back,2027-08-22,,2026-10-14,6756,observed
 iah-ana:china:back,2027-08-22,,2026-10-15,6755,observed
@@ -35949,6 +36252,7 @@ iah-ana:china:back,2027-08-22,,2026-11-23,5419,observed
 iah-ana:china:back,2027-08-22,,2026-11-24,5419,observed
 iah-ana:china:back,2027-08-22,,2026-11-25,5419,observed
 iah-ana:china:back,2027-08-22,,2026-11-27,5419,observed
+iah-ana:china:back,2027-08-22,,2026-11-28,5419,observed
 iah-ana:china:back,2027-08-25,,2026-10-12,6382,observed
 iah-ana:china:back,2027-08-25,,2026-10-13,6382,observed
 iah-ana:china:back,2027-08-25,,2026-10-14,6382,observed
@@ -35979,6 +36283,7 @@ iah-ana:china:back,2027-08-25,,2026-11-18,5042,observed
 iah-ana:china:back,2027-08-25,,2026-11-19,5041,observed
 iah-ana:china:back,2027-08-25,,2026-11-20,5042,observed
 iah-ana:china:back,2027-08-25,,2026-11-22,5034,observed
+iah-ana:china:back,2027-08-25,,2026-11-28,5044,observed
 iah-ana:shanghai,2026-10-23,,2026-08-11,4134,google
 iah-ana:shanghai,2026-10-23,,2026-08-12,4134,google
 iah-ana:shanghai,2026-10-23,,2026-08-13,5355,google
@@ -38072,6 +38377,7 @@ iah-ana:shanghai,2027-05-01,,2026-11-24,7210,google
 iah-ana:shanghai,2027-05-01,,2026-11-25,7210,google
 iah-ana:shanghai,2027-05-01,,2026-11-26,7210,google
 iah-ana:shanghai,2027-05-01,,2026-11-27,7210,google
+iah-ana:shanghai,2027-05-01,,2026-11-28,7210,google
 iah-ana:shanghai,2027-05-03,,2026-08-11,3841,google
 iah-ana:shanghai,2027-05-03,,2026-08-12,3840,google
 iah-ana:shanghai,2027-05-03,,2026-08-13,3840,google
@@ -38181,6 +38487,7 @@ iah-ana:shanghai,2027-05-03,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-03,,2026-11-25,6085,google
 iah-ana:shanghai,2027-05-03,,2026-11-26,6085,google
 iah-ana:shanghai,2027-05-03,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-03,,2026-11-28,6085,google
 iah-ana:shanghai,2027-05-05,,2026-08-11,3830,google
 iah-ana:shanghai,2027-05-05,,2026-08-12,3830,google
 iah-ana:shanghai,2027-05-05,,2026-08-13,2708,google
@@ -38290,6 +38597,7 @@ iah-ana:shanghai,2027-05-05,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-05,,2026-11-25,6085,google
 iah-ana:shanghai,2027-05-05,,2026-11-26,6085,google
 iah-ana:shanghai,2027-05-05,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-05,,2026-11-28,6085,google
 iah-ana:shanghai,2027-05-07,,2026-08-11,4130,google
 iah-ana:shanghai,2027-05-07,,2026-08-12,4130,google
 iah-ana:shanghai,2027-05-07,,2026-08-13,4130,google
@@ -38398,6 +38706,8 @@ iah-ana:shanghai,2027-05-07,,2026-11-23,7210,google
 iah-ana:shanghai,2027-05-07,,2026-11-24,7210,google
 iah-ana:shanghai,2027-05-07,,2026-11-25,7210,google
 iah-ana:shanghai,2027-05-07,,2026-11-26,7210,google
+iah-ana:shanghai,2027-05-07,,2026-11-27,7210,google
+iah-ana:shanghai,2027-05-07,,2026-11-28,7210,google
 iah-ana:shanghai,2027-05-09,,2026-08-11,4130,google
 iah-ana:shanghai,2027-05-09,,2026-08-12,4130,google
 iah-ana:shanghai,2027-05-09,,2026-08-13,4130,google
@@ -38507,6 +38817,7 @@ iah-ana:shanghai,2027-05-09,,2026-11-24,6089,google
 iah-ana:shanghai,2027-05-09,,2026-11-25,6089,google
 iah-ana:shanghai,2027-05-09,,2026-11-26,6089,google
 iah-ana:shanghai,2027-05-09,,2026-11-27,6089,google
+iah-ana:shanghai,2027-05-09,,2026-11-28,6089,google
 iah-ana:shanghai,2027-05-11,,2026-08-11,3830,google
 iah-ana:shanghai,2027-05-11,,2026-08-12,3830,google
 iah-ana:shanghai,2027-05-11,,2026-08-13,2708,google
@@ -38616,6 +38927,7 @@ iah-ana:shanghai,2027-05-11,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-11,,2026-11-25,6085,google
 iah-ana:shanghai,2027-05-11,,2026-11-26,6085,google
 iah-ana:shanghai,2027-05-11,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-11,,2026-11-28,6085,google
 iah-ana:shanghai,2027-05-13,,2026-08-11,3830,google
 iah-ana:shanghai,2027-05-13,,2026-08-12,3830,google
 iah-ana:shanghai,2027-05-13,,2026-08-13,2708,google
@@ -39050,6 +39362,9 @@ iah-ana:shanghai,2027-05-19,,2026-11-22,6085,google
 iah-ana:shanghai,2027-05-19,,2026-11-23,6085,google
 iah-ana:shanghai,2027-05-19,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-19,,2026-11-25,6085,google
+iah-ana:shanghai,2027-05-19,,2026-11-26,6085,google
+iah-ana:shanghai,2027-05-19,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-19,,2026-11-28,6085,google
 iah-ana:shanghai,2027-05-21,,2026-08-11,4130,google
 iah-ana:shanghai,2027-05-21,,2026-08-12,4130,google
 iah-ana:shanghai,2027-05-21,,2026-08-13,3008,google
@@ -39268,6 +39583,7 @@ iah-ana:shanghai,2027-05-23,,2026-11-24,6089,google
 iah-ana:shanghai,2027-05-23,,2026-11-25,6089,google
 iah-ana:shanghai,2027-05-23,,2026-11-26,6089,google
 iah-ana:shanghai,2027-05-23,,2026-11-27,6089,google
+iah-ana:shanghai,2027-05-23,,2026-11-28,6089,google
 iah-ana:shanghai,2027-05-25,,2026-08-11,3830,google
 iah-ana:shanghai,2027-05-25,,2026-08-12,2708,google
 iah-ana:shanghai,2027-05-25,,2026-08-13,2708,google
@@ -39377,6 +39693,7 @@ iah-ana:shanghai,2027-05-25,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-25,,2026-11-25,6085,google
 iah-ana:shanghai,2027-05-25,,2026-11-26,6085,google
 iah-ana:shanghai,2027-05-25,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-25,,2026-11-28,6085,google
 iah-ana:shanghai,2027-05-27,,2026-08-11,3830,google
 iah-ana:shanghai,2027-05-27,,2026-08-12,2708,google
 iah-ana:shanghai,2027-05-27,,2026-08-13,2708,google
@@ -39486,6 +39803,7 @@ iah-ana:shanghai,2027-05-27,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-27,,2026-11-25,6085,google
 iah-ana:shanghai,2027-05-27,,2026-11-26,6085,google
 iah-ana:shanghai,2027-05-27,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-27,,2026-11-28,6085,google
 iah-ana:shanghai,2027-05-29,,2026-08-11,4130,google
 iah-ana:shanghai,2027-05-29,,2026-08-12,4130,google
 iah-ana:shanghai,2027-05-29,,2026-08-13,3008,google
@@ -39595,6 +39913,7 @@ iah-ana:shanghai,2027-05-29,,2026-11-24,7210,google
 iah-ana:shanghai,2027-05-29,,2026-11-25,7210,google
 iah-ana:shanghai,2027-05-29,,2026-11-26,7210,google
 iah-ana:shanghai,2027-05-29,,2026-11-27,7210,google
+iah-ana:shanghai,2027-05-29,,2026-11-28,7210,google
 iah-ana:shanghai,2027-05-31,,2026-08-11,3830,google
 iah-ana:shanghai,2027-05-31,,2026-08-12,2718,google
 iah-ana:shanghai,2027-05-31,,2026-08-13,2718,google
@@ -39704,6 +40023,7 @@ iah-ana:shanghai,2027-05-31,,2026-11-24,6085,google
 iah-ana:shanghai,2027-05-31,,2026-11-25,6085,google
 iah-ana:shanghai,2027-05-31,,2026-11-26,6085,google
 iah-ana:shanghai,2027-05-31,,2026-11-27,6085,google
+iah-ana:shanghai,2027-05-31,,2026-11-28,6085,google
 iah-ana:shanghai,2027-06-02,,2026-08-11,3830,google
 iah-ana:shanghai,2027-06-02,,2026-08-12,2708,google
 iah-ana:shanghai,2027-06-02,,2026-08-13,2708,google
@@ -40765,6 +41085,7 @@ iah-ana:shanghai:back,2027-08-01,,2026-11-24,6770,google
 iah-ana:shanghai:back,2027-08-01,,2026-11-25,6783,google
 iah-ana:shanghai:back,2027-08-01,,2026-11-26,6783,google
 iah-ana:shanghai:back,2027-08-01,,2026-11-27,6783,google
+iah-ana:shanghai:back,2027-08-01,,2026-11-28,6783,google
 iah-ana:shanghai:back,2027-08-04,,2026-09-07,6363,google
 iah-ana:shanghai:back,2027-08-04,,2026-09-08,6363,google
 iah-ana:shanghai:back,2027-08-04,,2026-09-09,6363,google
@@ -40847,6 +41168,7 @@ iah-ana:shanghai:back,2027-08-04,,2026-11-24,6395,google
 iah-ana:shanghai:back,2027-08-04,,2026-11-25,6408,google
 iah-ana:shanghai:back,2027-08-04,,2026-11-26,6408,google
 iah-ana:shanghai:back,2027-08-04,,2026-11-27,6408,google
+iah-ana:shanghai:back,2027-08-04,,2026-11-28,6408,google
 iah-ana:shanghai:back,2027-08-07,,2026-09-10,6737,google
 iah-ana:shanghai:back,2027-08-07,,2026-09-11,6737,google
 iah-ana:shanghai:back,2027-08-07,,2026-09-12,6741,google
@@ -40926,6 +41248,7 @@ iah-ana:shanghai:back,2027-08-07,,2026-11-24,6770,google
 iah-ana:shanghai:back,2027-08-07,,2026-11-25,6783,google
 iah-ana:shanghai:back,2027-08-07,,2026-11-26,6783,google
 iah-ana:shanghai:back,2027-08-07,,2026-11-27,6783,google
+iah-ana:shanghai:back,2027-08-07,,2026-11-28,6783,google
 iah-ana:shanghai:back,2027-08-10,,2026-09-13,6366,google
 iah-ana:shanghai:back,2027-08-10,,2026-09-14,6366,google
 iah-ana:shanghai:back,2027-08-10,,2026-09-15,6366,google
@@ -41002,6 +41325,7 @@ iah-ana:shanghai:back,2027-08-10,,2026-11-24,6395,google
 iah-ana:shanghai:back,2027-08-10,,2026-11-25,6408,google
 iah-ana:shanghai:back,2027-08-10,,2026-11-26,6408,google
 iah-ana:shanghai:back,2027-08-10,,2026-11-27,6408,google
+iah-ana:shanghai:back,2027-08-10,,2026-11-28,6408,google
 iah-ana:shanghai:back,2027-08-13,,2026-09-16,6366,google
 iah-ana:shanghai:back,2027-08-13,,2026-09-17,6363,google
 iah-ana:shanghai:back,2027-08-13,,2026-09-18,6368,google
@@ -41075,6 +41399,7 @@ iah-ana:shanghai:back,2027-08-13,,2026-11-24,6395,google
 iah-ana:shanghai:back,2027-08-13,,2026-11-25,6408,google
 iah-ana:shanghai:back,2027-08-13,,2026-11-26,6408,google
 iah-ana:shanghai:back,2027-08-13,,2026-11-27,6408,google
+iah-ana:shanghai:back,2027-08-13,,2026-11-28,6408,google
 iah-ana:shanghai:back,2027-08-16,,2026-09-19,6367,google
 iah-ana:shanghai:back,2027-08-16,,2026-09-20,6376,google
 iah-ana:shanghai:back,2027-08-16,,2026-09-21,6376,google
@@ -41145,6 +41470,7 @@ iah-ana:shanghai:back,2027-08-16,,2026-11-24,6395,google
 iah-ana:shanghai:back,2027-08-16,,2026-11-25,6408,google
 iah-ana:shanghai:back,2027-08-16,,2026-11-26,6408,google
 iah-ana:shanghai:back,2027-08-16,,2026-11-27,6408,google
+iah-ana:shanghai:back,2027-08-16,,2026-11-28,6408,google
 iah-ana:shanghai:back,2027-08-19,,2026-09-22,6376,google
 iah-ana:shanghai:back,2027-08-19,,2026-09-23,6379,google
 iah-ana:shanghai:back,2027-08-19,,2026-09-24,6374,google
@@ -41190,7 +41516,7 @@ iah-ana:shanghai:back,2027-08-19,,2026-11-02,6411,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-03,6411,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-04,6423,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-05,6402,google
-iah-ana:shanghai:back,2027-08-19,,2026-11-06,6403,google
+iah-ana:shanghai:back,2027-08-19,,2026-11-06,6399,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-07,6385,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-08,6397,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-09,6397,google
@@ -41212,6 +41538,7 @@ iah-ana:shanghai:back,2027-08-19,,2026-11-24,6395,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-25,6408,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-26,6408,google
 iah-ana:shanghai:back,2027-08-19,,2026-11-27,6408,google
+iah-ana:shanghai:back,2027-08-19,,2026-11-28,6408,google
 iah-ana:shanghai:back,2027-08-22,,2026-09-25,6736,google
 iah-ana:shanghai:back,2027-08-22,,2026-09-26,6736,google
 iah-ana:shanghai:back,2027-08-22,,2026-09-27,6734,google
@@ -41252,8 +41579,8 @@ iah-ana:shanghai:back,2027-08-22,,2026-10-31,6786,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-01,6786,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-02,6786,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-03,6786,google
-iah-ana:shanghai:back,2027-08-22,,2026-11-04,6800,google
-iah-ana:shanghai:back,2027-08-22,,2026-11-05,6766,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-04,6799,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-05,6776,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-06,6778,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-07,6759,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-08,6771,google
@@ -41272,6 +41599,11 @@ iah-ana:shanghai:back,2027-08-22,,2026-11-20,6780,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-21,6781,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-22,6770,google
 iah-ana:shanghai:back,2027-08-22,,2026-11-23,6770,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-24,6770,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-25,6783,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-26,6783,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-27,6783,google
+iah-ana:shanghai:back,2027-08-22,,2026-11-28,6783,google
 iah-ana:shanghai:back,2027-08-25,,2026-09-28,6361,google
 iah-ana:shanghai:back,2027-08-25,,2026-09-29,6361,google
 iah-ana:shanghai:back,2027-08-25,,2026-09-30,6364,google
@@ -41311,7 +41643,7 @@ iah-ana:shanghai:back,2027-08-25,,2026-11-02,6411,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-03,6411,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-04,6423,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-05,6402,google
-iah-ana:shanghai:back,2027-08-25,,2026-11-06,6399,google
+iah-ana:shanghai:back,2027-08-25,,2026-11-06,6403,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-07,6385,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-08,6397,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-09,6397,google
@@ -41333,3 +41665,4 @@ iah-ana:shanghai:back,2027-08-25,,2026-11-24,6395,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-25,6408,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-26,6408,google
 iah-ana:shanghai:back,2027-08-25,,2026-11-27,6408,google
+iah-ana:shanghai:back,2027-08-25,,2026-11-28,6408,google
