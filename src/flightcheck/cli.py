@@ -24,17 +24,18 @@ def main(argv: list[str] | None = None) -> None:
     for name, help_text in (("collect", "run all searches and append to data/"), ("run", "collect, then report")):
         p = sub.add_parser(name, help=help_text, parents=[common])
         p.add_argument("--limit", type=int, help="only run the first N searches")
-        p.add_argument("--only", nargs="*", help="only these strategy keys, cities or ticket kinds (out, back, rt)")
+        p.add_argument("--only", nargs="*",
+                       help="only these strategy keys, origin airports (SEA), cities or ticket kinds (out, back, rt)")
         p.add_argument("--today", type=date.fromisoformat, help="pretend today is this date")
         p.add_argument("--max-minutes", type=float, help="stop searching after this long and keep what was collected")
         p.add_argument("--resume", action="store_true", help="skip searches already recorded today")
     sub.add_parser("report", help="train the model and write reports/latest.md", parents=[common])
     p_dash = sub.add_parser("dashboard", help="write the dashboard's data files (JSON) into a folder", parents=[common])
     p_dash.add_argument("--out", required=True, help="folder for the JSON files")
-    p_dash.add_argument("--past-fares", default="reference/past_fares.csv")
+    p_dash.add_argument("--past-fares", help="past-fares CSV (default: [reference] past_fares in the watchlist)")
     p_search = sub.add_parser("search", help="one ad-hoc search, printed to the terminal")
-    p_search.add_argument("origin", help="e.g. ATL or ATL,IAH")
-    p_search.add_argument("destination", help="e.g. PVG,SHA")
+    p_search.add_argument("origin", help="e.g. SEA or SEA,SFO")
+    p_search.add_argument("destination", help="e.g. HND,NRT")
     p_search.add_argument("date", type=date.fromisoformat)
     p_search.add_argument("--cabin", default="business")
     p_search.add_argument("--airlines", default="")
@@ -51,7 +52,8 @@ def main(argv: list[str] | None = None) -> None:
     if args.cmd == "dashboard":
         from .dashboard import build as build_dashboard
 
-        counts = build_dashboard(watchlist, data_dir, Path(args.reports), Path(args.past_fares), Path(args.out))
+        past = Path(args.past_fares) if getattr(args, "past_fares", None) else None
+        counts = build_dashboard(watchlist, data_dir, Path(args.reports), past, Path(args.out))
         print(" ".join(f"{name}={n}" for name, n in counts.items()))
         return
     if args.cmd in ("collect", "run"):

@@ -38,7 +38,7 @@ class FetchError(RuntimeError):
 class Itinerary:
     price: int
     airlines: list[str]
-    route: str  # e.g. "ATL-SEA-ICN-PVG"
+    route: str  # e.g. "SEA-HND" or "LAX-SFO-KIX"
     flight_numbers: list[str]
     stops: int
     duration_min: int | None

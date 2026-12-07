@@ -13,14 +13,18 @@ from .tfs import Search, Slice
 # same dates come back on every run and each one builds a continuous series.
 DATE_ANCHOR = date(2024, 1, 1)
 # one-way:      outbound only
-# round-trip:   one round-trip ticket, return = departure + return_after_days
-# two-one-ways: an outbound one-way plus a separate return one-way on
-#               departure + return_after_days (cheaper for stays over a month,
-#               where discounted round-trip business fares are not sold)
+# round-trip:   one round-trip ticket. Rolling grid: return = departure + return_after_days;
+#               fixed windows: each outbound date with each [dates] return date, or with
+#               departure + each of [dates] stays when stays are set
+# two-one-ways: an outbound one-way plus a separate return one-way. Two one-ways can
+#               beat a round trip; they are only paired when the return lands at the
+#               airport the outbound left from (Strategy.home), and with [dates] stays
+#               only when the gap lies between the shortest and the longest stay
 TRIP_MODES = ("one-way", "round-trip", "two-one-ways")
 # round_trip: a round-trip ticket, or two one-ways together, at or below this
 # one_way: a single one-way leg at or below this
 ALERT_KINDS = {"round_trip", "one_way"}
+DEFAULT_PAST_FARES = "reference/past_fares_japan.csv"
 
 
 @dataclass(frozen=True)
@@ -33,6 +37,18 @@ class Strategy:
     via: tuple[str, ...] = ()
     position_from: tuple[str, ...] = ()
     position_days_before: int = 1  # fly the separate positioning ticket this many days early
+    short: str = ""  # short name for the dashboard legend, e.g. 西雅图·任意航司
+
+    @property
+    def home(self) -> str:
+        """Where the trip starts and ends: the positioning airport, else the origin.
+        Two one-ways are only paired when both legs have the same home."""
+        return "/".join(self.position_from or self.origin)
+
+    @property
+    def any_airline(self) -> bool:
+        """An unfiltered search: Google returns its price history and it sees every carrier."""
+        return not (self.airlines or self.connecting or self.via)
 
 
 @dataclass(frozen=True)
@@ -58,7 +74,7 @@ class TripSettings:
 class PlaybookSettings:
     good: float = 5500  # [round_trip target, good]: buy at the recent floor, else wait a few days
     ok: float = 6000  # (good, ok]: acceptable once the cheap fares stop coming back
-    carrier_lines: dict[str, float] = field(default_factory=lambda: {"TK": 5500})  # buy same day at or below
+    carrier_lines: dict[str, float] = field(default_factory=dict)  # buy same day at or below, e.g. {"JL": 4900}
     allow: tuple[str, ...] = ("TK", "NH", "JL", "CX", "QR", "EY", "KE", "OZ", "CI", "BR", "SQ", "DL", "UA", "AA", "AC")
     checks_from: date | None = None  # start of the twice-weekly hand checks on airline sites
 
@@ -99,6 +115,10 @@ class Job:
         key = f"{self.strategy.key}:{self.city}"
         return key + ":back" if self.leg == "back" else key
 
+    @property
+    def origin(self) -> str:
+        return self.strategy.home
+
 
 @dataclass
 class Watchlist:
@@ -121,6 +141,51 @@ class Watchlist:
     round_trip_every: int = 1  # pair only every n-th window date for round trips (fewer searches)
     trip: TripSettings = field(default_factory=TripSettings)
     playbook: PlaybookSettings = field(default_factory=PlaybookSettings)
+    stays: tuple[int, ...] = ()  # fixed windows: round trips (and, without a return window, return one-ways)
+    #                              come back this many days after each round-trip outbound date
+    past_fares: Path | None = None  # [reference] past_fares: published fares from past years
+
+    @property
+    def stay_range(self) -> tuple[int, int]:
+        """Shortest and longest gap (days) between an outbound and its return."""
+        return (min(self.stays), max(self.stays)) if self.stays else (1, 10**6)
+
+    def stay_ok(self, depart, ret) -> bool:
+        """Can a return on `ret` belong to a trip leaving on `depart`? With stays: a gap between
+        the shortest and the longest stay (a range, so one-way lattices that step past the exact
+        stays still pair); without: any later return."""
+        lo, hi = self.stay_range
+        return lo <= (_day(ret) - _day(depart)).days <= hi
+
+    def home_of(self, strategy: str, route: str = "", kind: str = "out") -> str:
+        """The airport a leg leaves from ("out", "rt") or comes back to ("back").
+
+        The strategy's home, except that a strategy with several origins and no positioning
+        leg is pinned down by the route's own end, so its legs never mix airports."""
+        s = next((s for s in self.strategies if s.key == strategy), None)
+        if s is None:
+            return ""
+        ends = str(route).split("-") if route else []
+        if s.position_from or len(s.origin) == 1 or len(ends) < 2:
+            return s.home
+        return ends[-1] if kind == "back" else ends[0]
+
+    def city_of(self, airport: str) -> str:
+        """The [destinations] city an airport belongs to (the smallest destination that lists it,
+        so a "japan" catch-all never hides tokyo/osaka); an unknown airport is its own city."""
+        cities = [(len(codes), city) for city, codes in self.destinations.items() if airport in codes]
+        return min(cities)[1] if cities else airport
+
+    def return_dates(self, today: date) -> list[date]:
+        """Fixed windows: the dates of the return one-ways. Every [dates] return date when that window
+        is set; otherwise each round-trip outbound date plus each stay (the round trips' own returns),
+        so two one-ways line up with a round trip for every stay."""
+        if self.inbound is not None:
+            return self.inbound.dates(today)
+        if self.outbound is None or not self.stays:
+            return []
+        starts = self.outbound.dates(today, self.round_trip_every)
+        return sorted({d + timedelta(days=n) for d in starts for n in self.stays})
 
     def departure_dates(self, today: date) -> list[date]:
         first = today + timedelta(days=self.start_days)
@@ -141,9 +206,13 @@ class Watchlist:
     def jobs(self, today: date) -> list[Job]:
         """Every search for `today`, deduplicated, in the order they should run.
 
-        With fixed windows ([dates] outbound/return) every outbound date pairs
-        with every return date; otherwise the rolling grid is used and the
-        return is `return_after_days` after each departure.
+        With fixed windows ([dates] outbound, plus [dates] return or stays) outbound
+        one-ways run on every outbound date and return one-ways on return_dates(), and
+        round trips pair every `round_trip_every`-th outbound date with departure + each
+        of `stays` (or, without stays, with every `round_trip_every`-th return date). The
+        every-k dates count from the window start, so the same pairs come back each day
+        as dates pass. Otherwise the rolling grid is used and the return is
+        `return_after_days` after each departure.
         """
         legs = "one-way" in self.trips or "two-one-ways" in self.trips
         jobs: dict[tuple, Job] = {}
@@ -167,7 +236,7 @@ class Watchlist:
         # Fixed windows: single legs first (always on sale), round-trip pairs last,
         # so a time budget that runs out drops pairs rather than whole directions.
         out_dates = self.outbound.dates(today)
-        in_dates = self.inbound.dates(today) if self.inbound else []
+        in_dates = self.return_dates(today)
         if legs:
             for depart in out_dates:
                 for strategy, city, airports in places:
@@ -178,7 +247,10 @@ class Watchlist:
                     add(self._return_job(strategy, city, airports, day, None))
         if "round-trip" in self.trips:
             k = self.round_trip_every
-            pairs = [(d, r) for d in self.outbound.dates(today, k) for r in self.inbound.dates(today, k) if r > d]
+            if self.stays:
+                pairs = [(d, d + timedelta(days=n)) for d in self.outbound.dates(today, k) for n in self.stays]
+            else:
+                pairs = [(d, r) for d in self.outbound.dates(today, k) for r in self.inbound.dates(today, k) if r > d]
             if pairs:
                 # Start at a different pair each day, so if a time budget cuts the
                 # run short it is not always the same pairs that go unsearched.
@@ -214,6 +286,10 @@ class Watchlist:
         return Job(strategy, city, day, None, search, positioning, leg="back", trip_depart=trip_depart)
 
 
+def _day(value) -> date:
+    return value if isinstance(value, date) else date.fromisoformat(str(value)[:10])
+
+
 def _codes(value) -> tuple[str, ...]:
     if value is None:
         return ()
@@ -246,6 +322,7 @@ def load(path: str | Path) -> Watchlist:
                 via=_codes(s.get("via")),
                 position_from=_codes(s.get("position_from")),
                 position_days_before=int(s.get("position_days_before", 1)),
+                short=str(s.get("short", "")),
             )
         )
     if not strategies:
@@ -253,14 +330,21 @@ def load(path: str | Path) -> Watchlist:
     keys = [s.key for s in strategies]
     if len(set(keys)) != len(keys):
         raise ValueError(f"duplicate strategy keys in {keys}")
+    if any(":" in k for k in keys):
+        raise ValueError(f"strategy keys must not contain ':' (it separates strategy and city), got {keys}")
     trips = search.get("trip", "one-way")
     trips = tuple([trips] if isinstance(trips, str) else trips)
     for trip in trips:
         if trip not in TRIP_MODES:
             raise ValueError(f"trip must be one of {TRIP_MODES}, got {trip!r}")
     outbound, inbound = _range(dates.get("outbound")), _range(dates.get("return"))
-    if outbound and set(trips) & {"round-trip", "two-one-ways"} and not inbound:
-        raise ValueError("[dates] outbound is set, so round trips also need [dates] return")
+    stays = _stays(dates.get("stays"))
+    if stays and not outbound:
+        raise ValueError("[dates] stays needs [dates] outbound")
+    # With stays, round trips return after each stay and return one-ways fly on those same dates.
+    needs_return = not stays and ("two-one-ways" in trips or "round-trip" in trips)
+    if outbound and needs_return and not inbound:
+        raise ValueError("[dates] outbound is set, so round trips and two one-ways need [dates] return (or [dates] stays)")
     if inbound and not outbound:
         raise ValueError("[dates] return only works together with [dates] outbound")
     alerts = {k: float(v) for k, v in raw.get("alerts", {}).items()}
@@ -290,7 +374,27 @@ def load(path: str | Path) -> Watchlist:
         round_trip_every=max(1, int(dates.get("round_trip_every", 1))),
         trip=_trip(raw.get("trip", {})),
         playbook=_playbook(raw.get("playbook", {}), alerts.get("round_trip")),
+        stays=stays,
+        past_fares=_past_fares(raw.get("reference", {})),
     )
+
+
+def _stays(value) -> tuple[int, ...]:
+    if value is None:
+        return ()
+    values = value if isinstance(value, list) else [value]
+    if not values or any(isinstance(v, bool) or not isinstance(v, int) or v < 1 for v in values):
+        raise ValueError(f"[dates] stays must be a list of whole days >= 1, got {value!r}")
+    return tuple(sorted(set(values)))
+
+
+def _past_fares(raw: dict) -> Path | None:
+    unknown = set(raw) - {"past_fares"}
+    if unknown:
+        raise ValueError(f"unknown [reference] keys {sorted(unknown)}")
+    # Relative to the working directory, like --data and --reports; "" turns the reference off.
+    value = raw.get("past_fares", DEFAULT_PAST_FARES)
+    return Path(str(value)) if value else None
 
 
 def _date_or_none(value) -> date | None:

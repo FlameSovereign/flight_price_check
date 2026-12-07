@@ -50,6 +50,7 @@ def run_job(job: Job, today: date, fetch=google.search) -> tuple[dict, list[dict
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "series_key": job.series_key,
         "strategy": job.strategy.key,
+        "origin": job.origin,  # the airport the trip leaves from and comes back to
         "city": job.city,
         "depart": job.depart.isoformat(),
         "ret": job.ret.isoformat() if job.ret else "",
@@ -107,8 +108,8 @@ def run_job(job: Job, today: date, fetch=google.search) -> tuple[dict, list[dict
     history = []
     # The embedded history tracks Google's unfiltered cheapest price, so it only
     # matches our number when no local `via` filter changed the answer. Google
-    # dates each point by the origin's calendar, so a return leg from China
-    # searched after 16:00 UTC already has a point for tomorrow: leave it out.
+    # dates each point by the origin's calendar, so a return leg from Asia (Japan
+    # is UTC+9) searched after 15:00 UTC already has a point for tomorrow: leave it out.
     points = [(d, p) for d, p in insight.history if d <= today] if insight else []
     if points and not job.strategy.via:
         history = [{**base, "obs_date": d.isoformat(), "price": p, "source": "google"} for d, p in points]
@@ -197,7 +198,8 @@ def collect(
     today = today or local_today()
     jobs = watchlist.jobs(today)
     if only:
-        jobs = [j for j in jobs if j.strategy.key in only or j.city in only or j.leg in only]
+        jobs = [j for j in jobs if j.strategy.key in only or j.city in only or j.leg in only
+                or any(o in only for o in j.strategy.origin)]
     if resume:
         done = _done(data_dir, today)
         jobs = [j for j in jobs if (j.series_key, j.depart.isoformat(), j.ret.isoformat() if j.ret else "") not in done]
@@ -206,7 +208,7 @@ def collect(
     log(f"{len(jobs)} searches for {today}")
     if max_minutes and len(jobs) * SECONDS_PER_SEARCH > max_minutes * 60:
         log(f"warning: {len(jobs)} searches take about {len(jobs) * SECONDS_PER_SEARCH / 60:.0f} min, more than the "
-            f"{max_minutes:g} min budget; raise step_days or round_trip_every in [dates] to search fewer dates")
+            f"{max_minutes:g} min budget; raise step_days or round_trip_every, or list fewer stays, in [dates]")
     if not jobs:
         log("nothing to search: every date in the watchlist has passed (or --only matched nothing); update [dates]")
         return pd.DataFrame()
