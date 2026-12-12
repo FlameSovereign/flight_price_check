@@ -1,0 +1,139 @@
+# Frozen copy of the Japan watchlist for tests (the first draft of config/watchlist.toml for Japan: outbound
+# every 4 days, a step-4 [dates] return window and round trips on every other outbound date; the real config
+# now runs the outbound every 8 days and takes the return one-ways from the stays).
+# Edit config/watchlist.toml freely; tests use this file so that changing it never breaks them.
+# 监控清单 —— 改这里就能改要盯的航线、日期和舱位。
+# Watchlist: edit this file to change what gets tracked.
+#
+# 行程：2027 年夏天去日本，商务舱往返，玩 2–4 周。
+# 从亚特兰大开车到西海岸，从西雅图 / 旧金山 / 洛杉矶之一起飞，回程必须落回同一个机场（车停在那里）。
+# 东京（羽田、成田）或大阪（关西、伊丹）都行。开车和停车不算进票价。
+
+[search]
+cabin = "business"          # economy | premium-economy | business | first
+# 要比较的买法，可以同时写几种：
+# one-way       只查去程单程
+# round-trip    一张往返票（去程日期 + 下面 stays 里的每个停留天数）
+# two-one-ways  去程单程 + 回程单程分开买。两张单程有时比往返便宜；
+#               只配同一个机场去、同一个机场回、停留在 stays 最短和最长之间的组合
+trip = ["round-trip", "two-one-ways"]
+return_after_days = 21      # 只在没有设 [dates] outbound 时用：回程 = 出发 + N 天
+adults = 1
+currency = "USD"
+request_delay_seconds = 1.5 # 两次 Google 请求之间停多久；别太快
+
+[dates]
+# 设了 outbound，就只扫这些窗口：
+# - 去程单程：outbound 里每 step_days 天一个日期；
+# - 回程单程：return 里每 step_days 天一个日期（从最早出发 + 14 天到最晚出发 + 28 天）；
+# - 往返票：每 round_trip_every 个去程日期，各配 出发 + stays 里的每个天数 的回程。
+#   日期从窗口起点数，所以每天查的是同一批组合，价格曲线能连起来。
+# 每天的搜索量 =（去程 22 + 回程 25 + 往返 11×3）× 6 个策略 × 2 个城市 = 960 次，约 30 分钟（每次请求间隔 1.5 秒）。
+# step_days = 4 让出发日轮流落在一周的不同天。
+outbound = { from = "2027-05-08", to = "2027-08-01", step_days = 4 }
+return = { from = "2027-05-22", to = "2027-08-29", step_days = 4 }
+stays = [14, 21, 28]   # 停留天数：两周、三周、四周
+round_trip_every = 2   # 往返票只用每隔一个去程日期（控制搜索量）
+
+# 没设 outbound 时，改用滚动网格：
+# 扫描未来 start_days..end_days 天内的出发日，每 step_days 天一个。
+start_days = 10
+end_days = 270
+step_days = 6
+
+# 重点窗口：窗口内每天都扫（只对滚动网格有用）。
+windows = [
+  # { from = "2027-06-01", to = "2027-06-07" },
+]
+
+# 目的地：一个“城市”可以包含多个机场，一次搜索全覆盖。
+# 不设“日本任意”这种多城市目的地：多城市搜索 Google 不给 60 天价格历史。
+# 东京进、大阪出（或反过来）也算，两张单程会加上新干线的换城市费用（$150）。
+[destinations]
+tokyo = ["HND", "NRT"]
+osaka = ["KIX", "ITM"]
+
+# 策略：每个策略 × 每个目的地 × 每个日期 = 一次搜索。每个西海岸机场两种搜法：
+# - 任意航司：什么都看（包括 ZIPAIR、菲航这些 B 类票，只作参考）；
+# - 全服务航司：只看飞日本商务舱的全服务航司，免得 A 类票被更便宜的 B 类票
+#   挤出每次搜索存下的前 5 个行程。这些航司直飞日本，或经北美/夏威夷枢纽转一次。
+#   大韩、韩亚、国泰、长荣、华航经首尔/香港/台北绕路，不放在这里（任意航司那一路照样能看到）。
+# 任意航司那一路有 Google 的 60 天价格历史；全服务那一路筛了多家航司，Google 只给当天价格（实测 2026-12），
+# 价格序列靠每天的结果累积。
+# origin      出发机场（回程也落回这里）
+# airlines    只看这些航司（只写一家时 Google 仍返回 60 天价格历史；写多家时只有当天价格）
+# connecting  只允许在这些机场转机（Google 不再返回价格历史，只有当天价格）
+# via         结果里必须经过这些机场之一（本地过滤）
+# short       面板图例里的短名字
+
+[[strategy]]
+key = "sea-any"
+name = "西雅图出发 · 任意航司"
+short = "西雅图·任意航司"
+origin = ["SEA"]
+
+[[strategy]]
+key = "sea-full"
+name = "西雅图出发 · 全服务航司"
+short = "西雅图·全服务航司"
+origin = ["SEA"]
+airlines = ["JL", "NH", "UA", "DL", "AA", "AS", "HA", "AC", "SQ"]
+
+[[strategy]]
+key = "sfo-any"
+name = "旧金山出发 · 任意航司"
+short = "旧金山·任意航司"
+origin = ["SFO"]
+
+[[strategy]]
+key = "sfo-full"
+name = "旧金山出发 · 全服务航司"
+short = "旧金山·全服务航司"
+origin = ["SFO"]
+airlines = ["JL", "NH", "UA", "DL", "AA", "AS", "HA", "AC", "SQ"]
+
+[[strategy]]
+key = "lax-any"
+name = "洛杉矶出发 · 任意航司"
+short = "洛杉矶·任意航司"
+origin = ["LAX"]
+
+[[strategy]]
+key = "lax-full"
+name = "洛杉矶出发 · 全服务航司"
+short = "洛杉矶·全服务航司"
+origin = ["LAX"]
+airlines = ["JL", "NH", "UA", "DL", "AA", "AS", "HA", "AC", "SQ"]
+
+[model]
+horizon_days = 14     # 预测"未来 N 天内会不会更便宜"
+drop_threshold = 0.03 # 至少便宜 3% 才算"值得等"
+wait_above = 0.55     # 模型：P(降价) 高于这个 → 等，否则买
+min_days_out = 21     # 离出发不到这么多天就不建议再等
+rule_margin = 0.05    # 规则：比 28 天最低价贵这么多 → 便宜的舱位最近开过，可能再开，等
+
+[trip]
+# 先承诺，再盯价：没确认要去之前，报告只写“本来会买”，不会提醒你买。
+committed = false        # 确定这趟日本行要去，就改成 true
+decide_by = "2026-12-29" # 在这之前决定：去不去、候选出发日和停留天数、从哪个机场走、整趟封顶价（最早出发日 5/8 的 D-130）
+cap = 0                  # 整趟封顶价；超过它不建议买，到 D-80 问你。0 = 还没定（D-80 时比 ok 线贵的也先问你）
+purchased = false        # 买好了改成 true：不再建议、不再提醒
+
+[playbook]
+# 按你的买法（规则见 README「按你的买法」）。价格都是整趟（两张单程另加 $150 分票风险）。
+good = 5000              # 目标价 ~ good：在 14 天最低档就买，否则最多等 7 天
+ok = 5500                # good ~ ok：D-95 之后可以买
+carrier_lines = {}       # 某家航司到这条线就当天买，例如 { JL = 4900 }；现在不设
+# 长途段可以坐的航司（A 类判定用）。ZIPAIR（ZG）、菲航（PR）等不在里面，只作参考。
+allow = ["JL", "NH", "UA", "DL", "AA", "AS", "HA", "AC", "SQ", "KE", "OZ", "CX", "BR", "CI"]
+checks_from = "2026-12-29"     # 从这天起每周一、周四去航司官网手查，报告里给清单
+
+[reference]
+# 往年公开的美国出发日本商务舱票价（报告和面板里的“往年参考”）。
+past_fares = "reference/past_fares_japan.csv"
+
+[alerts]
+# 价格低于这些值时，GitHub Actions 会开一个 issue 提醒你（只算 A 类票）。
+# [trip] committed = true 之后，改成按上面的决策表提醒“该买了”。
+round_trip = 4500   # 往返票（或同一个机场去回的两张单程合计）：到这个价当天买
+one_way = 2300      # 单程（去程或回程）

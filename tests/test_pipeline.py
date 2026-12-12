@@ -3,19 +3,119 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pytest
 
 from flightcheck import collect, config, google, model
 
 ROOT = Path(__file__).resolve().parents[1]
-FIXTURE = Path(__file__).resolve().parent / "fixtures" / "watchlist.toml"
+FIXTURE = Path(__file__).resolve().parent / "fixtures" / "watchlist.toml"  # the generic machinery (China setup)
+JAPAN = Path(__file__).resolve().parent / "fixtures" / "watchlist_japan.toml"
 
 
 def test_real_watchlist_loads_and_expands():
     wl = config.load(ROOT / "config" / "watchlist.toml")
-    jobs = wl.jobs(date(2026, 10, 11))
+    jobs = wl.jobs(date(2026, 12, 7))
     assert jobs
     keys = [(j.series_key, j.depart, j.ret) for j in jobs]
     assert len(keys) == len(set(keys))
+    # the daily plan fits the 120-minute budget
+    assert 900 <= len(jobs) <= 1000
+    assert len(jobs) * collect.SECONDS_PER_SEARCH < 120 * 60
+    # every outbound date has round trips for every stay, and two one-ways can make each stay too
+    outs = {j.depart for j in jobs if j.leg == "out" and not j.ret}
+    backs = {j.depart for j in jobs if j.leg == "back"}
+    assert {(d, (r - d).days) for d, r in ((j.depart, j.ret) for j in jobs if j.ret)} == {(d, n) for d in outs for n in wl.stays}
+    gaps = {(b - o).days for o in outs for b in backs if wl.stay_ok(o, b)}
+    assert set(wl.stays) <= gaps and min(gaps) == 14 and max(gaps) == 28
+    # West Coast airports only, each with one unfiltered and one full-service search, no positioning legs
+    assert all(j.positioning is None for j in jobs)
+    assert {s.origin for s in wl.strategies} == {("SEA",), ("SFO",), ("LAX",)}
+    for origin in ("SEA", "SFO", "LAX"):
+        mine = [s for s in wl.strategies if s.origin == (origin,)]
+        assert sorted(bool(s.airlines) for s in mine) == [False, True] and all(s.short for s in mine)
+    assert not any(s.key.startswith(("atl", "iah")) for s in wl.strategies)
+    assert set(wl.destinations) == {"tokyo", "osaka"} and wl.stays == (14, 21, 28)
+    for j in jobs:
+        if j.ret:
+            assert (j.ret - j.depart).days in wl.stays
+            assert j.search.slices[1].destinations == j.strategy.origin  # a round trip comes back where it left
+    assert wl.alerts == {"round_trip": 4500, "one_way": 2300}
+    assert (wl.playbook.good, wl.playbook.ok, wl.playbook.carrier_lines) == (5000, 5500, {})
+    assert {"JL", "NH", "AS"} <= set(wl.playbook.allow) and not {"ZG", "PR"} & set(wl.playbook.allow)
+    assert wl.past_fares == Path("reference/past_fares_japan.csv") and (ROOT / wl.past_fares).exists()
+    assert wl.request_delay >= 1.5
+
+
+def test_stays_pair_each_outbound_with_its_stays():
+    wl = config.load(JAPAN)
+    wl.outbound = config.DateRange(date(2027, 5, 8), date(2027, 5, 24), 4)  # 5 dates
+    wl.inbound = config.DateRange(date(2027, 5, 22), date(2027, 6, 21), 4)
+    assert (wl.stays, wl.round_trip_every) == ((14, 21, 28), 2)
+
+    def pairs(today):
+        return {(j.depart, j.ret) for j in wl.jobs(today) if j.ret}
+
+    early = pairs(date(2026, 12, 7))
+    starts = (date(2027, 5, 8), date(2027, 5, 16), date(2027, 5, 24))
+    assert early == {(d, d + timedelta(days=n)) for d in starts for n in (14, 21, 28)}
+    for today in (date(2027, 5, 9), date(2027, 5, 13), date(2027, 5, 17)):  # the same pairs, minus the passed ones
+        assert pairs(today) == {(d, r) for d, r in early if d > today}
+    jobs = wl.jobs(date(2026, 12, 7))
+    places = len(wl.strategies) * len(wl.destinations)
+    kinds = [("rt" if j.ret else j.leg) for j in jobs]
+    assert kinds.count("out") == 5 * places and kinds.count("back") == 8 * places and kinds.count("rt") == 9 * places
+
+
+def test_only_picks_origin_airports(tmp_path):
+    wl = config.load(JAPAN)
+    wl.request_delay = 0
+    seen = []
+    collect.collect(wl, tmp_path, today=date(2026, 12, 7), limit=30, only={"SEA"},
+                    fetch=lambda s: seen.append(s.slices[0].origins) or _japan_fetch(s), log=lambda *_: None)
+    obs = pd.read_csv(tmp_path / "observations.csv")
+    assert len(obs) == 30 and set(obs["strategy"]) <= {"sea-any", "sea-full"} and set(obs["origin"]) == {"SEA"}
+
+
+def _japan_fetch(search):
+    """JAL fares from the West Coast: Seattle the cheapest, Los Angeles the dearest, and a cheaper
+    ZIPAIR seat (tier B) on top of every search."""
+    s = search.slices[0]
+    o, d = s.origins[0], s.destinations[0]
+    west = s.origins if s.origins[0] in ("SEA", "SFO", "LAX") else s.destinations
+    step = {"SEA": 0, "SFO": 100, "LAX": 200}[west[0]]
+    rt = len(search.slices) == 2
+    price = (4200 if rt else 2000) + step + (s.date.toordinal() % 3) * 30
+    its = [google.Itinerary(price, ["Japan Airlines"], f"{o}-{d}", ["JL1"], 0, 600, None, None)]
+    if not search.slices[0].airlines:
+        its.append(google.Itinerary(price - 700, ["ZIPAIR"], f"{o}-{d}", ["ZG2"], 0, 600, None, None))
+    hist = [(date(2026, 12, 7) - timedelta(days=i), price + 10 * i) for i in range(5)][::-1]
+    return google.Result(its, google.Insight(price, price, price - 300, price + 300, 2, hist))
+
+
+def test_japan_trip_end_to_end(tmp_path):
+    from flightcheck import report
+
+    wl = config.load(JAPAN)
+    wl.request_delay = 0
+    wl.outbound = config.DateRange(date(2027, 5, 8), date(2027, 5, 16), 4)
+    wl.inbound = config.DateRange(date(2027, 5, 22), date(2027, 6, 13), 4)
+    data, reports = tmp_path / "data", tmp_path / "reports"
+    collect.collect(wl, data, today=date(2026, 12, 7), fetch=_japan_fetch, log=lambda *_: None)
+    obs = pd.read_csv(data / "observations.csv")
+    assert dict(zip(obs["strategy"], obs["origin"])) == {s.key: s.origin[0] for s in wl.strategies}
+    info = report.build(wl, data, reports)
+    md = (reports / "latest.md").read_text()
+    assert md.startswith("# SEA/SFO/LAX ⇄ 东京/大阪 商务舱价格监控 · 2026-12-07")
+    assert "## 今天该做什么（按你的买法）" in md and "停留 14/21/28 天" in md and "去程 \\ 停留" in md
+    assert "两张单程只配同一个机场去、同一个机场回的" in md and "定位" not in md
+    assert "## 往年参考" in md and "past_fares_japan.csv" in md
+    # the cheapest pair is from Seattle, within the stays
+    latest, _, _ = report.load_latest_run(data, wl)
+    priced = latest.dropna(subset=["total_price"])
+    o, b, total = report._two_one_ways(wl, priced[priced["kind"] == "out"], priced[priced["kind"] == "back"], "tokyo")
+    assert o["home"] == b["home"] == "SEA" and 14 <= (date.fromisoformat(b["depart"]) - date.fromisoformat(o["depart"])).days <= 28
+    assert total == o["total_price"] + b["total_price"]
+    assert info["alerts"]  # tier-A JAL round trips at $4,200 are under the $4,500 line
 
 
 def test_departure_dates_are_stable_across_days():
@@ -135,7 +235,7 @@ def test_report_renders_and_alerts_only_on_new_lows(tmp_path):
     collect.collect(wl, data, today=date(2026, 10, 10), limit=16, fetch=_fake_fetch, log=lambda *_: None)
     info = report.build(wl, data, reports)
     md = (reports / "latest.md").read_text()
-    assert "回国商务舱价格监控 · 2026-10-10" in md and "### 上海" in md
+    assert "# ATL ⇄ 上海/北京 商务舱价格监控 · 2026-10-10" in md and "### 上海" in md and "回国" not in md
     assert info["alerts"] and (reports / "alerts.md").exists()
 
     # Same prices the next day: nothing new under the limit, so no alert.
@@ -384,6 +484,7 @@ def test_config_rejects_settings_that_would_be_silently_ignored(tmp_path):
     base = FIXTURE.read_text()
     for extra, message in (
         ('[dates]\nreturn = { from = "2027-08-01", to = "2027-08-25" }\n', "only works together"),
+        ('[dates]\nstays = [14, 21]\n', "stays needs [dates] outbound"),
         ('[alerts]\nshanghai = 3800\n', "unknown [alerts] keys"),
     ):
         text = base.replace("[dates]\n", "[dates_unused]\n") if extra.startswith("[dates]") else base.replace("[alerts]\n", "[alerts_unused]\n")
@@ -401,6 +502,42 @@ def test_config_rejects_settings_that_would_be_silently_ignored(tmp_path):
         pass
     else:
         raise AssertionError("step_days = 0 must be rejected")
+
+
+def test_config_checks_stays_and_the_return_window(tmp_path):
+    path = tmp_path / "w.toml"
+    japan = JAPAN.read_text()
+    for bad in ("stays = [0, 14]", "stays = [14.5]", 'stays = ["14"]', "stays = [-7]"):
+        path.write_text(japan.replace("stays = [14, 21, 28]", bad))
+        with pytest.raises(ValueError, match="stays"):
+            config.load(path)
+    path.write_text(japan.replace("stays = [14, 21, 28]", "stays = [28, 14, 14]"))
+    assert config.load(path).stays == (14, 28)
+    # with stays no return window is needed: round trips come back after each stay, and the return
+    # one-ways fly on those same days (each round-trip outbound date + each stay)
+    no_return = "\n".join(line for line in japan.splitlines() if not line.startswith("return = "))
+    path.write_text(no_return.replace('trip = ["round-trip", "two-one-ways"]', 'trip = ["round-trip"]'))
+    wl = config.load(path)
+    assert wl.inbound is None and {(j.ret - j.depart).days for j in wl.jobs(date(2026, 12, 7)) if j.ret} == {14, 21, 28}
+    path.write_text(no_return)
+    wl = config.load(path)
+    jobs = wl.jobs(date(2026, 12, 7))
+    backs = {j.depart for j in jobs if j.leg == "back"}
+    assert backs == {j.ret for j in jobs if j.ret} == set(wl.return_dates(date(2026, 12, 7)))
+    # without stays, two one-ways (and round trips) still need a return window
+    path.write_text(no_return.replace("stays = [14, 21, 28]", ""))
+    with pytest.raises(ValueError, match="return"):
+        config.load(path)
+    path.write_text(japan.replace('key = "sea-any"', 'key = "sea:any"'))
+    with pytest.raises(ValueError, match="':'"):
+        config.load(path)
+    path.write_text(japan.replace('past_fares = "reference/past_fares_japan.csv"', 'past_fares = "a.csv"\nother = "x"'))
+    with pytest.raises(ValueError, match="reference"):
+        config.load(path)
+    path.write_text(japan.replace('past_fares = "reference/past_fares_japan.csv"', 'past_fares = "elsewhere/fares.csv"'))
+    assert config.load(path).past_fares == Path("elsewhere/fares.csv")
+    path.write_text(FIXTURE.read_text())
+    assert config.load(path).past_fares == Path(config.DEFAULT_PAST_FARES)  # no [reference]: the default file
 
 
 def test_round_trip_pairs_rotate_daily_and_only_filters_by_leg():

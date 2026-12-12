@@ -16,6 +16,10 @@ from .config import Watchlist
 
 WEEKDAYS = "一二三四五六日"
 CITY_NAMES = {
+    "tokyo": "东京",
+    "osaka": "大阪",
+    "nagoya": "名古屋",
+    "japan": "日本任意",
     "china": "全国任意",
     "shanghai": "上海",
     "beijing": "北京",
@@ -25,6 +29,13 @@ CITY_NAMES = {
     "hangzhou": "杭州",
 }
 TOP_N = 15
+# Past fares: only single published fares (not averages or market estimates), round trips from the
+# US mainland to Japan with a known posting month.
+NOT_ONE_FARE = r"\[aggregate statistic|\[market level|not a single fare"
+NOT_MAINLAND_US = r"\[Hawaii\]|all origins|^US\b"
+JAPAN = r"Tokyo|Osaka|Japan|\b(?:TYO|OSA|NRT|HND|KIX|ITM)\b"
+UNKNOWN_DATE = r"not stated"  # month_posted is only when a page was updated or fetched, not when the fare was seen
+NOT_ONE_TICKET = r"unverified|mixed cabin|may not be one ticket"  # airline notes on fares that may not be one business ticket
 
 
 def _money(v) -> str:
@@ -68,6 +79,9 @@ class NothingToReport(RuntimeError):
     pass
 
 
+NO_DATA = "还没有数据：先跑 `flightcheck collect`（或等下一次每日任务）"
+
+
 def _job_key(j) -> tuple[str, str, str, str]:
     return (j.series_key, j.depart.isoformat(), j.ret.isoformat() if j.ret else "", (j.trip_depart or j.depart).isoformat())
 
@@ -79,7 +93,12 @@ def load_latest_run(data_dir: Path, watchlist: Watchlist) -> tuple[pd.DataFrame,
     Rows from an older setup (other dates, trip type, cities or strategies) stay in
     the data for the model but not in the report.
     """
-    obs = pd.read_csv(Path(data_dir) / "observations.csv", dtype={"ret": str}, keep_default_na=False)
+    path = Path(data_dir) / "observations.csv"
+    if not path.exists() or not path.stat().st_size:
+        raise NothingToReport(NO_DATA)
+    obs = pd.read_csv(path, dtype={"ret": str}, keep_default_na=False)
+    if obs.empty:
+        raise NothingToReport(NO_DATA)
     for col in ("price", "total_price", "position_price", "g_current", "g_low", "g_high", "days_out"):
         obs[col] = pd.to_numeric(obs[col], errors="coerce")
     obs["leg"] = obs["leg"].replace("", "out") if "leg" in obs else "out"
@@ -95,6 +114,8 @@ def load_latest_run(data_dir: Path, watchlist: Watchlist) -> tuple[pd.DataFrame,
     if latest.empty:
         raise RuntimeError("the latest run does not match the current watchlist; run `flightcheck collect` first")
     latest["kind"] = [_kind(r) for _, r in latest.iterrows()]
+    latest = _with_home(watchlist, latest)
+    latest["origin"] = latest["home"]
     present = set(zip(latest["series_key"], latest["depart"], latest["ret"], latest["trip_depart"]))
     missing = {k: 0 for k in ("rt", "out", "back")}
     for key, kind in wanted.items():
@@ -108,7 +129,7 @@ def build(watchlist: Watchlist, data_dir: Path, reports_dir: Path) -> dict:
     try:
         obs, run_date, missing = load_latest_run(data_dir, watchlist)
     except NothingToReport as exc:
-        (reports_dir / "latest.md").write_text(f"# 回国{_cabin(watchlist.cabin)}价格监控\n\n> {exc}\n", encoding="utf-8")
+        (reports_dir / "latest.md").write_text(f"# {_title(watchlist)}\n\n> {exc}\n", encoding="utf-8")
         (reports_dir / "alerts.md").unlink(missing_ok=True)
         return {"run_date": None, "alerts": False, "metrics": {"status": str(exc)}}
     history = model.load_history(data_dir)
@@ -191,17 +212,39 @@ def _deal_row(r, names) -> list[str]:
     ]
 
 
+def _positioned(watchlist: Watchlist) -> bool:
+    return any(s.position_from for s in watchlist.strategies)
+
+
+def _homes(watchlist: Watchlist) -> list[str]:
+    return list(dict.fromkeys(s.home for s in watchlist.strategies))
+
+
+def _title(w: Watchlist) -> str:
+    """e.g. "SEA/SFO/LAX ⇄ 东京/大阪 商务舱价格监控"."""
+    return f"{'/'.join(_homes(w))} ⇄ {'/'.join(_city(c) for c in w.destinations)} {_cabin(w.cabin)}价格监控"
+
+
 def _deal_headers(watchlist: Watchlist, kind: str = "out") -> list[str]:
     m = watchlist.model
     leg = "去程" if kind == "rt" else ""
-    return ["日期", "城市", "策略", "价格", f"{leg}航线 / 航司", f"{leg}航班", "Google 判断（常见区间）", "历史最低（不含定位）",
+    low = "历史最低（不含定位）" if _positioned(watchlist) else "历史最低"
+    return ["日期", "城市", "策略", "价格", f"{leg}航线 / 航司", f"{leg}航班", "Google 判断（常见区间）", low,
             f"P({m.horizon_days}天内降≥{m.drop_threshold:.0%})", "建议"]
 
 
 def _describe_dates(w: Watchlist) -> str:
     if w.outbound is not None:
         text = f"去程 {w.outbound.start}–{w.outbound.end}（每 {w.outbound.step} 天）"
-        if w.inbound is not None:
+        if w.stays:
+            text += f"，停留 {'/'.join(map(str, w.stays))} 天"
+            if "round-trip" in w.trips and w.round_trip_every > 1:
+                text += f"（往返票用每 {w.round_trip_every} 个去程日期）"
+            if w.inbound is not None and "two-one-ways" in w.trips:
+                text += f"，回程单程 {w.inbound.start}–{w.inbound.end}（每 {w.inbound.step} 天）"
+            elif "two-one-ways" in w.trips:
+                text += "，回程单程在去程 + 停留天数那几天" + ("（和往返票的回程同一天）" if "round-trip" in w.trips else "")
+        elif w.inbound is not None:
             text += f"，回程 {w.inbound.start}–{w.inbound.end}（每 {w.inbound.step} 天）"
         return text
     text = f"未来 {w.start_days}–{w.end_days} 天出发（每 {w.step_days} 天）"
@@ -225,30 +268,77 @@ def _best_legs(legs: pd.DataFrame, city: str, by: str | None):
     return c.loc[c.groupby(by)["total_price"].idxmin()].set_index(by)
 
 
+def _with_home(watchlist: Watchlist, df: pd.DataFrame) -> pd.DataFrame:
+    """Add `home`: the airport each row's trip leaves from (out, rt) or comes back to (back)."""
+    if df.empty:
+        return df.assign(home=pd.Series(dtype=str, index=df.index))
+    kinds = df["kind"] if "kind" in df else pd.Series("out", index=df.index)
+    return df.assign(home=[watchlist.home_of(s, r, "back" if k == "back" else "out")
+                           for s, r, k in zip(df["strategy"], df["route"], kinds)])
+
+
+OPEN_JAW = "open-jaw"  # _two_one_ways: out to one [destinations] city, back from another
+
+
 def _two_one_ways(watchlist: Watchlist, out: pd.DataFrame, back: pd.DataFrame, city: str):
     """(outbound row, return row, total) for the cheapest pairing, or None.
 
-    Fixed windows: any outbound date with any return date. Rolling grid: each
-    outbound with the return leg searched for it."""
+    `city` is a [destinations] city (both legs searched for it), or OPEN_JAW: out to one city and
+    back from another (e.g. into Tokyo, home from Osaka). The total is all-in like the playbook's
+    pair legs: it includes playbook.TRANSFER_COST whenever the outbound lands in a different city
+    (watchlist.city_of) from the one the return leaves; each row's `at` is that city.
+    Both legs leave from and come back to the same airport (the car is parked there): the pairs
+    are found per airport and the cheapest wins. Fixed windows: an outbound with any return that
+    fits the stays (any later one without stays). Rolling grid: each outbound with the return
+    leg searched for it."""
+    out, back = _with_home(watchlist, out), _with_home(watchlist, back)
+    best = None
+    for home in sorted(set(out["home"]) & set(back["home"])):
+        pair = _pair_at(watchlist, out[out["home"] == home], back[back["home"] == home], city)
+        if pair is not None and (best is None or pair[2] < best[2]):
+            best = pair
+    return best
+
+
+def _cheapest_per_place(watchlist: Watchlist, legs: pd.DataFrame, by: str, end: int) -> pd.DataFrame:
+    """The cheapest priced leg per date (`by`), searched city and `at`: the city at the far end of the
+    trip (end=-1: where an outbound lands; end=0: where a return leaves from)."""
+    legs = legs.dropna(subset=["total_price"])
+    legs = legs.assign(at=[watchlist.city_of(str(r).split("-")[end]) for r in legs["route"]])
+    return legs.loc[legs.groupby([by, "city", "at"])["total_price"].idxmin()] if not legs.empty else legs
+
+
+def _pair_at(watchlist: Watchlist, out: pd.DataFrame, back: pd.DataFrame, city: str):
+    """_two_one_ways for the legs of one airport."""
+    if city != OPEN_JAW:
+        out, back = out[out["city"] == city], back[back["city"] == city]
+    by = "depart" if watchlist.outbound is not None else "trip_depart"
+    o, b = _cheapest_per_place(watchlist, out, by, -1), _cheapest_per_place(watchlist, back, by, 0)
+    if o.empty or b.empty:
+        return None
+    grid = o[[by, "at"]].reset_index(names="o").merge(b[[by, "at"]].reset_index(names="b"), how="cross",
+                                                       suffixes=("_o", "_b"))
     if watchlist.outbound is not None:
-        o, b = _best_legs(out, city, "depart"), _best_legs(back, city, "depart")
-        if o is None or b is None:
-            return None
-        pairs = [(o.loc[d], b.loc[r], o.loc[d, "total_price"] + b.loc[r, "total_price"])
-                 for d in o.index for r in b.index if r > d]
-        if not pairs:
-            return None
-        best = min(pairs, key=lambda p: p[2])
-        return best[0].rename(None).to_dict() | {"depart": best[0].name}, best[1].rename(None).to_dict() | {"depart": best[1].name}, best[2]
-    o, b = _best_legs(out, city, "trip_depart"), _best_legs(back, city, "trip_depart")
-    if o is None or b is None:
+        grid = grid[[watchlist.stay_ok(d, r) for d, r in zip(grid[f"{by}_o"], grid[f"{by}_b"])]]
+    else:
+        grid = grid[grid[f"{by}_o"] == grid[f"{by}_b"]]
+    if city == OPEN_JAW:
+        grid = grid[grid["at_o"] != grid["at_b"]]
+    if grid.empty:
         return None
-    both = o.index.intersection(b.index)
-    if both.empty:
-        return None
-    totals = o.loc[both, "total_price"] + b.loc[both, "total_price"]
-    k = totals.idxmin()
-    return o.loc[k], b.loc[k], totals[k]
+    totals = (o.loc[grid["o"], "total_price"].to_numpy() + b.loc[grid["b"], "total_price"].to_numpy()
+              + np.where(grid["at_o"].to_numpy() != grid["at_b"].to_numpy(), playbook.TRANSFER_COST, 0))
+    i = int(np.argmin(totals))
+    return o.loc[grid["o"].iloc[i]], b.loc[grid["b"].iloc[i]], float(totals[i])
+
+
+def _pair_place(city: str, o, b) -> str:
+    """Where a pair of one-ways goes, e.g. "东京（SEA）" or "东京进、大阪出，含换城市 $150（SEA）"."""
+    home = o.get("home", "")
+    home = f"（{home}）" if home else ""
+    if city != OPEN_JAW:
+        return f"{_city(city)}{home}"
+    return f"{_city(o['at'])}进、{_city(b['at'])}出，含换城市 {_money(playbook.TRANSFER_COST)}{home}"
 
 
 def _leg_line(r, names) -> str:
@@ -261,12 +351,22 @@ def _render(watchlist, run_date, obs, names, metrics, alerts, missing=None, outl
     order = [s.key for s in watchlist.strategies]
     priced = obs.dropna(subset=["total_price"]).sort_values("total_price")
     rt, out, back = (priced[priced["kind"] == k] for k in ("rt", "out", "back"))
+    if _positioned(watchlist):
+        prices = ("价格含定位航段（如有：去程提前一天飞到出发机场，回程当天飞回；分开出票的经济舱，不含酒店；"
+                  "查不到定位航段时不给价格）。")
+    else:
+        prices = f"价格从出发机场（{'/'.join(_homes(watchlist))}）算起，不含去机场的路费和停车。"
+    if "two-one-ways" in watchlist.trips:
+        lo, hi = watchlist.stay_range
+        prices += "两张单程只配同一个机场去、同一个机场回的" + (f"，停留 {lo}–{hi} 天。" if watchlist.stays else "。")
+        if len(watchlist.destinations) > 1:
+            prices += f"一个城市进、另一个城市出的两张单程另加换城市费 {_money(playbook.TRANSFER_COST)}。"
     lines = [
-        f"# 回国{_cabin(watchlist.cabin)}价格监控 · {run_date}",
+        f"# {_title(watchlist)} · {run_date}",
         "",
         f"> Google Flights · {_describe_trips(watchlist)} · {_describe_dates(watchlist)} · {watchlist.adults} 成人 · "
         f"{watchlist.currency}。今天共 {len(obs)} 次搜索，{obs['total_price'].notna().sum()} 次有价格。"
-        "价格含定位航段（如有：去程提前一天飞到出发机场，回程当天飞回；分开出票的经济舱，不含酒店；查不到定位航段时不给价格）。"
+        + prices
         + ("往返票的航线和航班是去程，回程在 Google Flights 上再选。" if "round-trip" in watchlist.trips else ""),
         "",
     ]
@@ -279,6 +379,9 @@ def _render(watchlist, run_date, obs, names, metrics, alerts, missing=None, outl
 
     if decision is not None:
         lines += _playbook_section(decision)
+    past = _past_line(watchlist)
+    if past:
+        lines += ["## 往年参考", "", past, ""]
     lines += ["## 今日速览", ""]
     for city in watchlist.destinations:
         lines.append(f"- **{_city(city)}**")
@@ -289,7 +392,7 @@ def _render(watchlist, run_date, obs, names, metrics, alerts, missing=None, outl
             if best_rt is not None:
                 lines.append(f"  - 往返票最低 **{_leg_line(best_rt, names)}**")
             elif searched:
-                lines.append("  - 往返票：Google 上还没有这些日期组合的往返票价（便宜的往返票往往要等航司放出夏季运价）")
+                lines.append("  - 往返票：Google 上还没有这些日期组合的往返票价（航司一般提前约 330 天放票）")
             else:
                 lines.append("  - 往返票：今天没有搜到这一项（没跑到或搜索失败）")
         if pair is not None:
@@ -305,6 +408,14 @@ def _render(watchlist, run_date, obs, names, metrics, alerts, missing=None, outl
         if best_rt is not None and pair is not None:
             cheaper = "往返票" if best_rt["total_price"] <= pair[2] else "两张单程"
             lines.append(f"  - 现在更便宜的买法：**{cheaper}**（差 {_money(abs(best_rt['total_price'] - pair[2]))}）")
+    jaw = _two_one_ways(watchlist, out, back, OPEN_JAW) \
+        if "two-one-ways" in watchlist.trips and len(watchlist.destinations) > 1 else None
+    if jaw is not None:
+        o, b, total = jaw
+        lines += ["- **一个城市进、另一个城市出**",
+                  f"  - 两张单程最低合计 **{_money(total)}**：{_pair_place(OPEN_JAW, o, b)}",
+                  f"    - 去程 {_leg_line(o, names)}",
+                  f"    - 回程 {_leg_line(b, names)}"]
     lines.append("")
 
     kinds = [k for k in ("rt", "out", "back") if not priced[priced["kind"] == k].empty]
@@ -327,7 +438,10 @@ def _render(watchlist, run_date, obs, names, metrics, alerts, missing=None, outl
             if c.empty:
                 continue
             lines += [f"### {_city(city)}", ""]
-            if watchlist.outbound is not None:
+            if watchlist.outbound is not None and watchlist.stays:
+                lines += ["各策略里最便宜的往返票（后面是出发机场）：行 = 去程日期，列 = 停留天数，“—” = 还没有票价。最低价加粗。", "",
+                          _rt_matrix(c, watchlist.stays), ""]
+            elif watchlist.outbound is not None:
                 lines += ["各策略里最便宜的往返票：行 = 去程日期，列 = 回程日期，“—” = 还没有票价。最低价加粗。", "", _rt_matrix(c), ""]
             else:
                 lines += [_strategy_pivot(c, names, order), ""]
@@ -355,7 +469,9 @@ def _render(watchlist, run_date, obs, names, metrics, alerts, missing=None, outl
     return "\n".join(lines).rstrip() + "\n"
 
 
-def _rt_matrix(rt: pd.DataFrame) -> str:
+def _rt_matrix(rt: pd.DataFrame, stays: tuple[int, ...] = ()) -> str:
+    if stays:
+        return _stay_matrix(rt, stays)
     best = rt.groupby(["depart", "ret"])["total_price"].min()
     outs, rets = sorted(rt["depart"].unique()), sorted(rt["ret"].unique())
     cheapest = best.min()
@@ -367,6 +483,27 @@ def _rt_matrix(rt: pd.DataFrame) -> str:
             cells.append(f"**{_money(v)}**" if pd.notna(v) and v == cheapest else _money(v))
         rows.append(cells)
     return _table(["去程 \\ 回程"] + [_day(r) for r in rets], rows)
+
+
+def _stay_matrix(rt: pd.DataFrame, stays: tuple[int, ...]) -> str:
+    """Departure date x stay length, each cell the cheapest round trip and the airport it leaves from."""
+    rt = rt.assign(stay=[(date.fromisoformat(r) - date.fromisoformat(d)).days for d, r in zip(rt["depart"], rt["ret"])])
+    priced = rt.dropna(subset=["total_price"])
+    best = priced.loc[priced.groupby(["depart", "stay"])["total_price"].idxmin()].set_index(["depart", "stay"]) \
+        if not priced.empty else priced
+    cheapest = priced["total_price"].min() if not priced.empty else np.nan
+    rows = []
+    for d in sorted(rt["depart"].unique()):
+        cells = [_day(d)]
+        for n in stays:
+            if (d, n) not in best.index:
+                cells.append("—")
+                continue
+            v, home = best.loc[(d, n), "total_price"], best.loc[(d, n)].get("home", "")
+            cell = f"{_money(v)} {home}".strip()
+            cells.append(f"**{cell}**" if v == cheapest else cell)
+        rows.append(cells)
+    return _table(["去程 \\ 停留"] + [f"{n} 天" for n in stays], rows)
 
 
 def _strategy_pivot(obs: pd.DataFrame, names: dict, order: list[str]) -> str:
@@ -384,22 +521,24 @@ def _strategy_pivot(obs: pd.DataFrame, names: dict, order: list[str]) -> str:
 
 
 def _paired_legs(watchlist: Watchlist, out: pd.DataFrame, back: pd.DataFrame, names: dict) -> list[str]:
-    """Rolling grid with two-one-ways: each outbound date with its own return leg."""
-    lines = ["## 按日期：两张单程合计", "", "每段取当天所有策略里最便宜的那张；合计最低的一行加粗。", ""]
+    """Rolling grid with two-one-ways: each outbound date with its own return leg, per airport."""
+    lines = ["## 按日期：两张单程合计", "", "每段取当天同一个机场所有策略里最便宜的那张；合计最低的一行加粗。", ""]
+    out, back = _with_home(watchlist, out), _with_home(watchlist, back)
     for city in watchlist.destinations:
-        o, b = _best_legs(out, city, "trip_depart"), _best_legs(back, city, "trip_depart")
-        if o is None or b is None:
+        found = []
+        for home in sorted(set(out["home"]) & set(back["home"])):
+            o, b = _best_legs(out[out["home"] == home], city, "trip_depart"), _best_legs(back[back["home"] == home], city, "trip_depart")
+            if o is None or b is None:
+                continue
+            for k in o.index.intersection(b.index):
+                found.append((k, home, o.loc[k], b.loc[k], o.loc[k, "total_price"] + b.loc[k, "total_price"]))
+        if not found:
             continue
-        both = o.index.intersection(b.index).sort_values()
-        totals = o.loc[both, "total_price"] + b.loc[both, "total_price"]
-        rows = []
-        for k in both:
-            total = _money(totals[k])
-            rows.append([_day(k), _day(b.loc[k, "depart"]),
-                         f"{_money(o.loc[k, 'total_price'])} {names.get(o.loc[k, 'strategy'], '')}",
-                         f"{_money(b.loc[k, 'total_price'])} {names.get(b.loc[k, 'strategy'], '')}",
-                         f"**{total}**" if totals[k] == totals.min() else total])
-        lines += [f"### {_city(city)}", "", _table(["去程", "回程", "去程最低", "回程最低", "合计"], rows), ""]
+        low = min(t for *_, t in found)
+        rows = [[_day(k), home, _day(b["depart"]), f"{_money(o['total_price'])} {names.get(o['strategy'], '')}",
+                 f"{_money(b['total_price'])} {names.get(b['strategy'], '')}", f"**{_money(t)}**" if t == low else _money(t)]
+                for k, home, o, b, t in sorted(found, key=lambda f: (f[0], f[1]))]
+        lines += [f"### {_city(city)}", "", _table(["去程", "机场", "回程", "去程最低", "回程最低", "合计"], rows), ""]
     return lines
 
 
@@ -419,10 +558,11 @@ def _playbook_section(d: playbook.Decision) -> list[str]:
     shown = d.shown()
     if shown:
         lines += [_table(
-            ["动作", "类别", "价格（含定位）", "日期", "走法", "依据"],
+            ["动作", "类别", "价格（整趟）", "日期", "走法", "依据"],
             [[f"**{playbook.ACTIONS[o.action]}**" if o.action == "buy" else playbook.ACTIONS[o.action], o.tier,
               _money(o.total), _trip_dates(o), o.desc.replace("|", "/"), o.reason] for o in shown],
-        ), "", "类别：A1 = 一张票、一家航司、每程最多转一次；A2 = 一张票、同一联盟，多的一站是北美国内接驳；B = 其他，只作参考。", ""]
+        ), "", ("类别：A1 = 一张票、一家航司、每程最多转一次（直飞也算）；A2 = 一张票、同一联盟，多的一站是北美国内接驳；"
+                "B = 其他（例如 ZIPAIR、菲航，或不在白名单的航司），只作参考。"), ""]
     if d.milestones:
         picks = d.milestones if len(d.milestones) <= 5 else [d.milestones[round(i * (len(d.milestones) - 1) / 4)] for i in range(5)]
         lines += ["按出发日倒推的时间点（D-130 主窗口 / D-95 不再等旧低价 / D-80 兜底比两张单程 / D-63 出局）：", "", _table(
@@ -448,15 +588,17 @@ def _forecast_section(o: forecast.Outlook, names: dict) -> list[str]:
         f"用最近 {forecast.TRAIN_DAYS} 天的价格变化，给每段单程模拟 {forecast.N_PATHS:,} 条未来的每日价格走势"
         "（两个模拟器各算一遍取平均：一个照搬相似状态下真实发生过的涨跌，一个把票价当成在几个舱位档位之间跳）。",
         "",
-        f"> ⚠️ 回测只验证到 {forecast.RANGE_DAYS} 天以内（两个检验时点，误差比随机游走小约三到六成）。更远的概率只是“如果接下来几个月和最近一样”的推演："
-        "它不知道航司春季放出便宜夏季往返价这类事件。那种票一出现，每日任务会直接提醒。"
-        "往年参考（README）：2026 年 1–3 月见到的 5–8 月出发商务舱往返，16 条里 14 条低于 $5,000。",
+        f"> ⚠️ 回测只验证到 {forecast.RANGE_DAYS} 天以内，而且是在已归档的上一趟行程的航线数据上做的（两个检验时点，误差比随机游走小约三到六成）；"
+        "这些日本航线还没有自己的回测。更远的概率只是“如果接下来几个月和最近一样”的推演："
+        "它不知道航司放出促销价这类事件。那种票一出现，每日任务会直接提醒。",
         "",
     ]
     if o.split is not None:
         out, back = o.split
+        where = f"（{o.origin} 去回）" if o.origin else ""
+        transfer = f"，另加换城市 {_money(o.transfer)}" if o.transfer else ""
         lines += [
-            f"**凑到 {_money(o.target)} 胜算最大的分法：去程 ≤ {_money(out)}、回程 ≤ {_money(back)}**"
+            f"**凑到 {_money(o.target)} 胜算最大的分法{where}：去程 ≤ {_money(out)}、回程 ≤ {_money(back)}{transfer}**"
             "（两段分开买，按两段走势互不相关估算；可以照这两个价设提醒）",
             "",
             _table([""] + when, [["两段都买到"] + [_chance(p) for p in o.pair_hit]]),
@@ -475,6 +617,55 @@ def _forecast_section(o: forecast.Outlook, names: dict) -> list[str]:
     lines += [f"每个走法今天最便宜的日期，以及在各日期前至少有一天跌到目标价的概率（数据截至 {o.as_of}）：", "",
               _table(headers, rows), ""]
     return lines
+
+
+def past_fares(path: Path | None) -> pd.DataFrame:
+    """Published US-mainland -> Japan business round trips with a known posting month (`month`),
+    without averages, market estimates, fare ranges, fares whose date is not stated, or fares the
+    source itself doubts are one business ticket. Empty when there is no file."""
+    cols = ["year", "month_posted", "origin", "destination", "trip", "price_usd", "airline", "travel_window",
+            "max_stay", "source_url", "quote", "month"]
+    if path is None or not Path(path).exists():
+        return pd.DataFrame(columns=cols)
+    past = pd.read_csv(path, dtype=str, keep_default_na=False)
+    past["month"] = past["month_posted"].str.extract(r"^(\d{4}-\d{2})")[0]
+    keep = (
+        past["trip"].str.strip().eq("round-trip") & past["month"].notna()
+        & ~past["month_posted"].str.contains(UNKNOWN_DATE)
+        & ~past["airline"].str.contains(NOT_ONE_TICKET)
+        & ~past["origin"].str.contains(f"{NOT_ONE_FARE}|{NOT_MAINLAND_US}")
+        & past["destination"].str.contains(JAPAN) & ~past["destination"].str.contains("stopover only")
+        & pd.to_numeric(past["price_usd"], errors="coerce").notna()
+    )
+    return past[keep].sort_values("month", kind="stable").reset_index(drop=True)
+
+
+def _past_line(watchlist: Watchlist) -> str:
+    """One line on what past years' published fares say about the target."""
+    if watchlist.past_fares is not None and not Path(watchlist.past_fares).exists():
+        return f"⚠️ [reference] past_fares 指向的 `{watchlist.past_fares}` 不存在（文件没提交，或者路径写错了），这一节先空着。"
+    past = past_fares(watchlist.past_fares)
+    if past.empty:
+        return ""
+    target = watchlist.alerts.get("round_trip")
+    price = past["price_usd"].astype(float)
+
+    def under(p) -> str:
+        return f"，{int((p <= target).sum())} 条 ≤ 目标 {_money(target)}" if target else ""
+
+    years = past["month"].str[:4]
+    text = (f"`{Path(watchlist.past_fares).name}`：{years.min()}–{years.max()} 年 {len(past)} 条有出处、单张的美国出发日本商务舱往返"
+            f"{under(price)}，中位 {_money(price.median())}")
+    airports = list(dict.fromkeys(a for h in _homes(watchlist) for a in h.split("/")))
+    mine = past["origin"].str.contains(r"\((?:" + "|".join(airports) + r")\)")
+    if mine.any():
+        text += f"；其中从 {'/'.join(airports)} 出发的 {int(mine.sum())} 条{under(price[mine])}，中位 {_money(price[mine].median())}"
+    early = past[past["month"].str[5:7] <= "03"]
+    if not early.empty:
+        year = early["month"].str[:4].max()
+        q1 = early[early["month"].str[:4] == year]["price_usd"].astype(float)
+        text += f"。{year} 年 1–3 月发布的 {len(q1)} 条{under(q1)}"
+    return text + "（含 ZIPAIR 这类 B 类纯座位价；票价按发布月份，不一定是暑假出发）。"
 
 
 POLICY_NAMES = {"model": "模型", "rule": "规则", "buy-now": "直接买"}
@@ -542,8 +733,9 @@ def _alerts(obs: pd.DataFrame, watchlist: Watchlist, names: dict, state_path: Pa
     """What to open an issue about today; empty when nothing is new.
 
     Before the trip is committed: price alerts. [alerts] round_trip applies to round-trip
-    tickets and to two one-ways together, one_way to single legs, and only tier-A tickets
-    (one ticket, one airline or alliance) count. Once committed: the playbook's "buy" calls
+    tickets and to two one-ways together (from and back to one airport, per city and, all-in
+    with the transfer, into one city and home from another), one_way to single legs, and only
+    tier-A tickets (one ticket, one airline or alliance) count. Once committed: the playbook's "buy" calls
     instead. Once purchased: nothing.
     The alerted prices live in a state file, so a partial run, a failed search or a
     same-day rerun cannot make old alerts look new. A ticket that climbs back above
@@ -582,7 +774,8 @@ def _alerts(obs: pd.DataFrame, watchlist: Watchlist, names: dict, state_path: Pa
     if pair_hits:
         sections += ["### 两张单程合计", "", _table(
             ["城市", "去程", "回程", "合计"],
-            [[_city(c), _leg_line(o, names), _leg_line(b, names), f"**{_money(t)}**"] for c, (o, b, t) in pair_hits],
+            [[_pair_place(c, o, b), _leg_line(o, names), _leg_line(b, names), f"**{_money(t)}**"]
+             for c, (o, b, t) in pair_hits],
         ), ""]
     for kind in ("rt", "out", "back"):
         rows_k = [r for r in hits if r["kind"] == kind]
@@ -610,13 +803,14 @@ def _playbook_hits(decision: playbook.Decision | None, state: dict) -> list:
 
 def _new_low(alerted: float | None, price: float) -> bool:
     """Never alerted, or at least one fare step (3%) under the alerted price: a $1 currency
-    wiggle on a return priced in yuan is not news."""
+    wiggle on a return priced in yen is not news."""
     return alerted is None or price < alerted * (1 - playbook.STEP)
 
 
 def _price_hits(obs: pd.DataFrame, watchlist: Watchlist, state: dict) -> tuple[list, list]:
     allow = watchlist.playbook.allow
-    obs = obs[[playbook.tier(f, r, allow) != "B" for f, r in zip(obs["flights"], obs["route"])]] if not obs.empty else obs
+    if not obs.empty:
+        obs = obs[[playbook.tier(f, r, allow, k) != "B" for f, r, k in zip(obs["flights"], obs["route"], obs["kind"])]]
     hits = []
     for _, r in obs.sort_values("total_price").iterrows():
         limit = watchlist.alerts.get("round_trip" if r["kind"] == "rt" else "one_way")
@@ -624,8 +818,8 @@ def _price_hits(obs: pd.DataFrame, watchlist: Watchlist, state: dict) -> tuple[l
         if limit is None or pd.isna(total):
             continue  # no alert configured, or no price today: keep what we knew
         key = tuple(str(r[k]) for k in ALERT_KEY)
-        # The same flights on the same dates found by several city searches (e.g. "china"
-        # and "beijing") are one fare: alert it once.
+        # The same flights on the same dates found by several searches (the any-airline and
+        # the full-service search from one airport) are one fare: alert it once.
         fare = (f"fare:{r['kind']}:{r['flights']}", str(r["depart"]), str(r["ret"]))
         if total <= limit:
             new_low = _new_low(state.get(key), total)
@@ -639,13 +833,15 @@ def _price_hits(obs: pd.DataFrame, watchlist: Watchlist, state: dict) -> tuple[l
             state.pop(key, None)
             state.pop(fare, None)
 
-    # Two one-ways count as a round trip: alert when together they beat round_trip.
+    # Two one-ways count as a round trip: alert when together (all-in, with the transfer when
+    # they use two cities) they beat round_trip.
     pair_hits = []
     limit = watchlist.alerts.get("round_trip")
     if limit is not None and "two-one-ways" in watchlist.trips:
         priced = obs.dropna(subset=["total_price"])
         out, back = priced[priced["kind"] == "out"], priced[priced["kind"] == "back"]
-        for city in watchlist.destinations:
+        places = list(watchlist.destinations) + ([OPEN_JAW] if len(watchlist.destinations) > 1 else [])
+        for city in places:
             pair = _two_one_ways(watchlist, out, back, city)
             if pair is None:
                 continue

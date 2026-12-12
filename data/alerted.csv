@@ -1,19 +1,20 @@
 series_key,depart,ret,total_price
-atl-any:beijing:back,2027-08-04,,2715
-atl-any:beijing:back,2027-08-10,,2715
-atl-any:beijing:back,2027-08-13,,2715
-atl-any:beijing:back,2027-08-16,,2715
-atl-any:beijing:back,2027-08-19,,2715
-atl-any:beijing:back,2027-08-25,,2715
-atl-any:china:back,2027-08-04,,2715
-atl-any:china:back,2027-08-10,,2715
-atl-any:china:back,2027-08-13,,2715
-atl-any:china:back,2027-08-16,,2715
-atl-any:china:back,2027-08-19,,2715
-atl-any:china:back,2027-08-25,,2715
-fare:back:QR893 QR755,2027-08-04,,2715
-fare:back:QR893 QR755,2027-08-10,,2715
-fare:back:QR893 QR755,2027-08-13,,2715
-fare:back:QR893 QR755,2027-08-16,,2715
-fare:back:QR893 QR755,2027-08-19,,2715
-fare:back:QR893 QR755,2027-08-25,,2715
+fare:rt:AS867,2027-07-19,2027-08-09,4401
+fare:rt:AS867,2027-07-19,2027-08-16,4401
+fare:rt:JL67,2027-07-19,2027-08-02,4398
+fare:rt:JL67,2027-07-19,2027-08-09,4398
+fare:rt:JL67 JL3009,2027-07-27,2027-08-24,4408
+fare:rt:NH117,2027-07-19,2027-08-09,4398
+fare:rt:NH117,2027-07-27,2027-08-10,4398
+fare:rt:NH117,2027-07-27,2027-08-17,4398
+fare:rt:NH117,2027-07-27,2027-08-24,4398
+sea-any:osaka,2027-07-19,2027-08-09,4401
+sea-any:osaka,2027-07-19,2027-08-16,4401
+sea-full:osaka,2027-07-19,2027-08-09,4401
+sea-full:osaka,2027-07-19,2027-08-16,4401
+sea-full:osaka,2027-07-27,2027-08-24,4408
+sea-full:tokyo,2027-07-19,2027-08-02,4398
+sea-full:tokyo,2027-07-19,2027-08-09,4398
+sea-full:tokyo,2027-07-27,2027-08-10,4398
+sea-full:tokyo,2027-07-27,2027-08-17,4398
+sea-full:tokyo,2027-07-27,2027-08-24,4398
