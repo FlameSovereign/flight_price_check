@@ -5,3 +5,4 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-10,hold,rt,A1,4398,2027-07-19,2027-08-02,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-NRT（JAL）,SEA
 2026-12-11,hold,rt,A1,4398,2027-07-19,2027-08-02,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-HND（ANA）,SEA
 2026-12-12,hold,rt,A1,4398,2027-07-19,2027-08-09,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-NRT（JAL）,SEA
+2026-12-13,hold,rt,A1,4398,2027-07-19,2027-08-09,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 全服务航司 · SEA-NRT（JAL）,SEA
