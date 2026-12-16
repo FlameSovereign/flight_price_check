@@ -8954,7 +8954,7 @@ lax-any:tokyo:back,2027-06-22,,2026-11-21,1669,google
 lax-any:tokyo:back,2027-06-22,,2026-11-22,1682,google
 lax-any:tokyo:back,2027-06-22,,2026-11-23,1682,google
 lax-any:tokyo:back,2027-06-22,,2026-11-24,1678,google
-lax-any:tokyo:back,2027-06-22,,2026-11-25,1675,google
+lax-any:tokyo:back,2027-06-22,,2026-11-25,1677,google
 lax-any:tokyo:back,2027-06-22,,2026-11-26,1674,google
 lax-any:tokyo:back,2027-06-22,,2026-11-27,1675,google
 lax-any:tokyo:back,2027-06-22,,2026-11-28,1672,google
@@ -10266,7 +10266,7 @@ lax-any:tokyo:back,2027-08-10,,2026-11-21,1568,google
 lax-any:tokyo:back,2027-08-10,,2026-11-22,1579,google
 lax-any:tokyo:back,2027-08-10,,2026-11-23,1579,google
 lax-any:tokyo:back,2027-08-10,,2026-11-24,1575,google
-lax-any:tokyo:back,2027-08-10,,2026-11-25,1573,google
+lax-any:tokyo:back,2027-08-10,,2026-11-25,1575,google
 lax-any:tokyo:back,2027-08-10,,2026-11-26,1572,google
 lax-any:tokyo:back,2027-08-10,,2026-11-27,1573,google
 lax-any:tokyo:back,2027-08-10,,2026-11-28,1570,google
@@ -10287,7 +10287,7 @@ lax-any:tokyo:back,2027-08-10,,2026-12-12,1554,google
 lax-any:tokyo:back,2027-08-10,,2026-12-13,1554,google
 lax-any:tokyo:back,2027-08-10,,2026-12-14,1554,google
 lax-any:tokyo:back,2027-08-10,,2026-12-15,1548,google
-lax-any:tokyo:back,2027-08-10,,2026-12-16,1546,google
+lax-any:tokyo:back,2027-08-10,,2026-12-16,1547,google
 lax-any:tokyo:back,2027-08-16,,2026-10-08,1581,google
 lax-any:tokyo:back,2027-08-16,,2026-10-09,1583,google
 lax-any:tokyo:back,2027-08-16,,2026-10-10,1583,google
@@ -11360,7 +11360,7 @@ lax-full:tokyo:back,2027-08-17,,2026-12-11,2443,observed
 lax-full:tokyo:back,2027-08-17,,2026-12-12,2443,observed
 lax-full:tokyo:back,2027-08-17,,2026-12-13,2440,observed
 lax-full:tokyo:back,2027-08-17,,2026-12-15,2434,observed
-lax-full:tokyo:back,2027-08-17,,2026-12-16,2431,observed
+lax-full:tokyo:back,2027-08-17,,2026-12-16,2428,observed
 lax-full:tokyo:back,2027-08-24,,2026-12-07,2446,observed
 lax-full:tokyo:back,2027-08-24,,2026-12-08,2438,observed
 lax-full:tokyo:back,2027-08-24,,2026-12-09,2447,observed
@@ -13327,7 +13327,8 @@ sea-any:osaka,2027-07-03,,2026-12-11,2353,google
 sea-any:osaka,2027-07-03,,2026-12-12,2208,google
 sea-any:osaka,2027-07-03,,2026-12-13,2208,google
 sea-any:osaka,2027-07-03,,2026-12-14,2352,google
-sea-any:osaka,2027-07-03,,2026-12-15,2895,google
+sea-any:osaka,2027-07-03,,2026-12-15,2352,google
+sea-any:osaka,2027-07-03,,2026-12-16,2895,google
 sea-any:osaka,2027-07-03,2027-07-17,2026-10-10,3866,google
 sea-any:osaka,2027-07-03,2027-07-17,2026-10-11,3866,google
 sea-any:osaka,2027-07-03,2027-07-17,2026-10-12,3866,google
@@ -15423,7 +15424,7 @@ sea-any:osaka:back,2027-07-07,,2026-11-21,2079,google
 sea-any:osaka:back,2027-07-07,,2026-11-22,2095,google
 sea-any:osaka:back,2027-07-07,,2026-11-23,2095,google
 sea-any:osaka:back,2027-07-07,,2026-11-24,2089,google
-sea-any:osaka:back,2027-07-07,,2026-11-25,2085,google
+sea-any:osaka:back,2027-07-07,,2026-11-25,2088,google
 sea-any:osaka:back,2027-07-07,,2026-11-26,2731,google
 sea-any:osaka:back,2027-07-07,,2026-11-27,2086,google
 sea-any:osaka:back,2027-07-07,,2026-11-28,2082,google
@@ -15444,6 +15445,7 @@ sea-any:osaka:back,2027-07-07,,2026-12-12,1698,google
 sea-any:osaka:back,2027-07-07,,2026-12-13,1698,google
 sea-any:osaka:back,2027-07-07,,2026-12-14,2061,google
 sea-any:osaka:back,2027-07-07,,2026-12-15,2053,google
+sea-any:osaka:back,2027-07-07,,2026-12-16,2051,google
 sea-any:osaka:back,2027-07-08,,2026-10-09,2056,google
 sea-any:osaka:back,2027-07-08,,2026-10-10,2056,google
 sea-any:osaka:back,2027-07-08,,2026-10-11,2054,google
@@ -16610,7 +16612,7 @@ sea-any:osaka:back,2027-08-24,,2026-12-12,2395,google
 sea-any:osaka:back,2027-08-24,,2026-12-13,2395,google
 sea-any:osaka:back,2027-08-24,,2026-12-14,2395,google
 sea-any:osaka:back,2027-08-24,,2026-12-15,2386,google
-sea-any:osaka:back,2027-08-24,,2026-12-16,2383,google
+sea-any:osaka:back,2027-08-24,,2026-12-16,2384,google
 sea-any:tokyo,2027-05-08,,2026-10-08,2079,google
 sea-any:tokyo,2027-05-08,,2026-10-09,2144,google
 sea-any:tokyo,2027-05-08,,2026-10-10,2079,google
@@ -17224,6 +17226,7 @@ sea-any:tokyo,2027-05-24,,2026-12-12,2658,google
 sea-any:tokyo,2027-05-24,,2026-12-13,2658,google
 sea-any:tokyo,2027-05-24,,2026-12-14,2658,google
 sea-any:tokyo,2027-05-24,,2026-12-15,2658,google
+sea-any:tokyo,2027-05-24,,2026-12-16,2658,google
 sea-any:tokyo,2027-05-24,2027-06-07,2026-10-11,4639,google
 sea-any:tokyo,2027-05-24,2027-06-07,2026-10-12,4639,google
 sea-any:tokyo,2027-05-24,2027-06-07,2026-10-13,4639,google
@@ -21844,7 +21847,7 @@ sea-any:tokyo:back,2027-08-24,,2026-11-21,2597,google
 sea-any:tokyo:back,2027-08-24,,2026-11-22,2616,google
 sea-any:tokyo:back,2027-08-24,,2026-11-23,2616,google
 sea-any:tokyo:back,2027-08-24,,2026-11-24,2610,google
-sea-any:tokyo:back,2027-08-24,,2026-11-25,2335,google
+sea-any:tokyo:back,2027-08-24,,2026-11-25,2338,google
 sea-any:tokyo:back,2027-08-24,,2026-11-26,2335,google
 sea-any:tokyo:back,2027-08-24,,2026-11-27,2606,google
 sea-any:tokyo:back,2027-08-24,,2026-11-28,2601,google
@@ -21865,7 +21868,7 @@ sea-any:tokyo:back,2027-08-24,,2026-12-12,2532,google
 sea-any:tokyo:back,2027-08-24,,2026-12-13,2532,google
 sea-any:tokyo:back,2027-08-24,,2026-12-14,2532,google
 sea-any:tokyo:back,2027-08-24,,2026-12-15,2523,google
-sea-any:tokyo:back,2027-08-24,,2026-12-16,2520,google
+sea-any:tokyo:back,2027-08-24,,2026-12-16,2521,google
 sea-full:osaka,2027-05-08,,2026-12-09,3629,observed
 sea-full:osaka,2027-05-08,,2026-12-11,3644,observed
 sea-full:osaka,2027-05-08,,2026-12-12,3644,observed
@@ -21901,6 +21904,7 @@ sea-full:osaka,2027-05-16,2027-06-06,2026-12-10,6048,observed
 sea-full:osaka,2027-05-16,2027-06-06,2026-12-11,6048,observed
 sea-full:osaka,2027-05-16,2027-06-06,2026-12-12,6105,observed
 sea-full:osaka,2027-05-16,2027-06-06,2026-12-15,6105,observed
+sea-full:osaka,2027-05-16,2027-06-06,2026-12-16,6105,observed
 sea-full:osaka,2027-05-16,2027-06-13,2026-12-07,6072,observed
 sea-full:osaka,2027-05-16,2027-06-13,2026-12-10,6096,observed
 sea-full:osaka,2027-05-16,2027-06-13,2026-12-11,6412,observed
@@ -21929,6 +21933,7 @@ sea-full:osaka,2027-06-01,,2026-12-16,3614,observed
 sea-full:osaka,2027-06-01,2027-06-15,2026-12-07,5877,observed
 sea-full:osaka,2027-06-01,2027-06-15,2026-12-08,5877,observed
 sea-full:osaka,2027-06-01,2027-06-15,2026-12-15,5820,observed
+sea-full:osaka,2027-06-01,2027-06-15,2026-12-16,5820,observed
 sea-full:osaka,2027-06-01,2027-06-22,2026-12-09,5877,observed
 sea-full:osaka,2027-06-01,2027-06-22,2026-12-10,5820,observed
 sea-full:osaka,2027-06-01,2027-06-22,2026-12-11,5820,observed
@@ -21945,6 +21950,7 @@ sea-full:osaka,2027-06-09,,2026-12-16,3614,observed
 sea-full:osaka,2027-06-09,2027-06-23,2026-12-07,5984,observed
 sea-full:osaka,2027-06-09,2027-06-23,2026-12-10,5984,observed
 sea-full:osaka,2027-06-09,2027-06-23,2026-12-13,5984,observed
+sea-full:osaka,2027-06-09,2027-06-23,2026-12-16,5984,observed
 sea-full:osaka,2027-06-09,2027-06-30,2026-12-07,5984,observed
 sea-full:osaka,2027-06-09,2027-06-30,2026-12-09,5984,observed
 sea-full:osaka,2027-06-09,2027-06-30,2026-12-13,5984,observed
@@ -22253,11 +22259,12 @@ sea-full:osaka:back,2027-08-09,,2026-12-11,3489,observed
 sea-full:osaka:back,2027-08-09,,2026-12-12,3489,observed
 sea-full:osaka:back,2027-08-09,,2026-12-13,3485,observed
 sea-full:osaka:back,2027-08-09,,2026-12-15,3476,observed
+sea-full:osaka:back,2027-08-09,,2026-12-16,3467,observed
 sea-full:osaka:back,2027-08-10,,2026-12-10,3480,observed
 sea-full:osaka:back,2027-08-10,,2026-12-11,3489,observed
 sea-full:osaka:back,2027-08-10,,2026-12-13,3485,observed
 sea-full:osaka:back,2027-08-10,,2026-12-15,3476,observed
-sea-full:osaka:back,2027-08-10,,2026-12-16,3472,observed
+sea-full:osaka:back,2027-08-10,,2026-12-16,3467,observed
 sea-full:osaka:back,2027-08-16,,2026-12-07,2845,observed
 sea-full:osaka:back,2027-08-16,,2026-12-08,2836,observed
 sea-full:osaka:back,2027-08-16,,2026-12-09,3528,observed
@@ -22602,7 +22609,7 @@ sea-full:tokyo:back,2027-07-15,,2026-12-08,3104,observed
 sea-full:tokyo:back,2027-07-15,,2026-12-09,3101,observed
 sea-full:tokyo:back,2027-07-15,,2026-12-10,3088,observed
 sea-full:tokyo:back,2027-07-15,,2026-12-13,3092,observed
-sea-full:tokyo:back,2027-07-15,,2026-12-16,3080,observed
+sea-full:tokyo:back,2027-07-15,,2026-12-16,3076,observed
 sea-full:tokyo:back,2027-07-16,,2026-12-09,3492,observed
 sea-full:tokyo:back,2027-07-16,,2026-12-10,3477,observed
 sea-full:tokyo:back,2027-07-16,,2026-12-12,3486,observed
@@ -25452,6 +25459,7 @@ sfo-any:osaka,2027-07-27,,2026-12-12,2871,google
 sfo-any:osaka,2027-07-27,,2026-12-13,2871,google
 sfo-any:osaka,2027-07-27,,2026-12-14,2871,google
 sfo-any:osaka,2027-07-27,,2026-12-15,2871,google
+sfo-any:osaka,2027-07-27,,2026-12-16,2871,google
 sfo-any:osaka,2027-07-27,2027-08-10,2026-10-08,3735,google
 sfo-any:osaka,2027-07-27,2027-08-10,2026-10-09,3735,google
 sfo-any:osaka,2027-07-27,2027-08-10,2026-10-10,3735,google
@@ -25981,8 +25989,8 @@ sfo-any:osaka:back,2027-06-06,,2026-11-20,2535,google
 sfo-any:osaka:back,2027-06-06,,2026-11-21,2530,google
 sfo-any:osaka:back,2027-06-06,,2026-11-22,2549,google
 sfo-any:osaka:back,2027-06-06,,2026-11-23,2549,google
-sfo-any:osaka:back,2027-06-06,,2026-11-24,2536,google
-sfo-any:osaka:back,2027-06-06,,2026-11-25,2537,google
+sfo-any:osaka:back,2027-06-06,,2026-11-24,2542,google
+sfo-any:osaka:back,2027-06-06,,2026-11-25,2541,google
 sfo-any:osaka:back,2027-06-06,,2026-11-26,2538,google
 sfo-any:osaka:back,2027-06-06,,2026-11-27,2538,google
 sfo-any:osaka:back,2027-06-06,,2026-11-28,2533,google
@@ -26001,8 +26009,9 @@ sfo-any:osaka:back,2027-06-06,,2026-12-10,2060,google
 sfo-any:osaka:back,2027-06-06,,2026-12-11,2054,google
 sfo-any:osaka:back,2027-06-06,,2026-12-12,2060,google
 sfo-any:osaka:back,2027-06-06,,2026-12-13,2061,google
-sfo-any:osaka:back,2027-06-06,,2026-12-14,2061,google
-sfo-any:osaka:back,2027-06-06,,2026-12-15,2053,google
+sfo-any:osaka:back,2027-06-06,,2026-12-14,1698,google
+sfo-any:osaka:back,2027-06-06,,2026-12-15,1691,google
+sfo-any:osaka:back,2027-06-06,,2026-12-16,2051,google
 sfo-any:osaka:back,2027-06-07,,2026-10-09,1686,google
 sfo-any:osaka:back,2027-06-07,,2026-10-10,1686,google
 sfo-any:osaka:back,2027-06-07,,2026-10-11,1684,google
@@ -27618,8 +27627,8 @@ sfo-any:osaka:back,2027-08-09,,2026-11-20,2586,google
 sfo-any:osaka:back,2027-08-09,,2026-11-21,2581,google
 sfo-any:osaka:back,2027-08-09,,2026-11-22,2601,google
 sfo-any:osaka:back,2027-08-09,,2026-11-23,2601,google
-sfo-any:osaka:back,2027-08-09,,2026-11-24,2588,google
-sfo-any:osaka:back,2027-08-09,,2026-11-25,2589,google
+sfo-any:osaka:back,2027-08-09,,2026-11-24,2594,google
+sfo-any:osaka:back,2027-08-09,,2026-11-25,2592,google
 sfo-any:osaka:back,2027-08-09,,2026-11-26,2589,google
 sfo-any:osaka:back,2027-08-09,,2026-11-27,2590,google
 sfo-any:osaka:back,2027-08-09,,2026-11-28,2585,google
@@ -27638,6 +27647,9 @@ sfo-any:osaka:back,2027-08-09,,2026-12-10,2060,google
 sfo-any:osaka:back,2027-08-09,,2026-12-11,2054,google
 sfo-any:osaka:back,2027-08-09,,2026-12-12,1698,google
 sfo-any:osaka:back,2027-08-09,,2026-12-13,2061,google
+sfo-any:osaka:back,2027-08-09,,2026-12-14,2061,google
+sfo-any:osaka:back,2027-08-09,,2026-12-15,2053,google
+sfo-any:osaka:back,2027-08-09,,2026-12-16,2051,google
 sfo-any:osaka:back,2027-08-10,,2026-10-09,1686,google
 sfo-any:osaka:back,2027-08-10,,2026-10-10,2056,google
 sfo-any:osaka:back,2027-08-10,,2026-10-11,2054,google
@@ -27774,7 +27786,7 @@ sfo-any:osaka:back,2027-08-16,,2026-12-12,1698,google
 sfo-any:osaka:back,2027-08-16,,2026-12-13,1698,google
 sfo-any:osaka:back,2027-08-16,,2026-12-14,2061,google
 sfo-any:osaka:back,2027-08-16,,2026-12-15,2053,google
-sfo-any:osaka:back,2027-08-16,,2026-12-16,2050,google
+sfo-any:osaka:back,2027-08-16,,2026-12-16,2051,google
 sfo-any:osaka:back,2027-08-17,,2026-10-09,1686,google
 sfo-any:osaka:back,2027-08-17,,2026-10-10,1686,google
 sfo-any:osaka:back,2027-08-17,,2026-10-11,1684,google
@@ -29392,7 +29404,8 @@ sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-11,4127,google
 sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-12,4130,google
 sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-13,4130,google
 sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-14,4248,google
-sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-15,4249,google
+sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-15,4246,google
+sfo-any:tokyo,2027-06-17,2027-07-01,2026-12-16,4247,google
 sfo-any:tokyo,2027-06-17,2027-07-08,2026-10-08,3945,google
 sfo-any:tokyo,2027-06-17,2027-07-08,2026-10-09,3945,google
 sfo-any:tokyo,2027-06-17,2027-07-08,2026-10-10,3945,google
@@ -30983,7 +30996,7 @@ sfo-any:tokyo:back,2027-05-29,,2026-11-21,1832,google
 sfo-any:tokyo:back,2027-05-29,,2026-11-22,1846,google
 sfo-any:tokyo:back,2027-05-29,,2026-11-23,1846,google
 sfo-any:tokyo:back,2027-05-29,,2026-11-24,1841,google
-sfo-any:tokyo:back,2027-05-29,,2026-11-25,1838,google
+sfo-any:tokyo:back,2027-05-29,,2026-11-25,1840,google
 sfo-any:tokyo:back,2027-05-29,,2026-11-26,1838,google
 sfo-any:tokyo:back,2027-05-29,,2026-11-27,1838,google
 sfo-any:tokyo:back,2027-05-29,,2026-11-28,1835,google
@@ -31004,7 +31017,7 @@ sfo-any:tokyo:back,2027-05-29,,2026-12-12,1816,google
 sfo-any:tokyo:back,2027-05-29,,2026-12-13,1816,google
 sfo-any:tokyo:back,2027-05-29,,2026-12-14,1816,google
 sfo-any:tokyo:back,2027-05-29,,2026-12-15,1809,google
-sfo-any:tokyo:back,2027-05-29,,2026-12-16,1807,google
+sfo-any:tokyo:back,2027-05-29,,2026-12-16,1808,google
 sfo-any:tokyo:back,2027-05-30,,2026-10-08,1725,google
 sfo-any:tokyo:back,2027-05-30,,2026-10-09,1727,google
 sfo-any:tokyo:back,2027-05-30,,2026-10-10,1727,google
@@ -32232,7 +32245,7 @@ sfo-any:tokyo:back,2027-07-16,,2026-11-21,1832,google
 sfo-any:tokyo:back,2027-07-16,,2026-11-22,1846,google
 sfo-any:tokyo:back,2027-07-16,,2026-11-23,1846,google
 sfo-any:tokyo:back,2027-07-16,,2026-11-24,1841,google
-sfo-any:tokyo:back,2027-07-16,,2026-11-25,1838,google
+sfo-any:tokyo:back,2027-07-16,,2026-11-25,1840,google
 sfo-any:tokyo:back,2027-07-16,,2026-11-26,1838,google
 sfo-any:tokyo:back,2027-07-16,,2026-11-27,1838,google
 sfo-any:tokyo:back,2027-07-16,,2026-11-28,1835,google
@@ -32253,7 +32266,7 @@ sfo-any:tokyo:back,2027-07-16,,2026-12-12,1695,google
 sfo-any:tokyo:back,2027-07-16,,2026-12-13,1695,google
 sfo-any:tokyo:back,2027-07-16,,2026-12-14,1695,google
 sfo-any:tokyo:back,2027-07-16,,2026-12-15,1809,google
-sfo-any:tokyo:back,2027-07-16,,2026-12-16,1807,google
+sfo-any:tokyo:back,2027-07-16,,2026-12-16,1808,google
 sfo-any:tokyo:back,2027-07-17,,2026-10-08,1681,google
 sfo-any:tokyo:back,2027-07-17,,2026-10-09,1850,google
 sfo-any:tokyo:back,2027-07-17,,2026-10-10,1850,google
@@ -33169,6 +33182,7 @@ sfo-full:osaka,2027-05-08,2027-05-29,2026-12-15,7473,observed
 sfo-full:osaka,2027-05-08,2027-06-05,2026-12-07,6060,observed
 sfo-full:osaka,2027-05-08,2027-06-05,2026-12-10,6097,observed
 sfo-full:osaka,2027-05-08,2027-06-05,2026-12-11,6097,observed
+sfo-full:osaka,2027-05-08,2027-06-05,2026-12-16,6097,observed
 sfo-full:osaka,2027-05-16,,2026-12-08,3686,observed
 sfo-full:osaka,2027-05-16,,2026-12-09,4707,observed
 sfo-full:osaka,2027-05-16,,2026-12-12,3750,observed
@@ -33226,6 +33240,7 @@ sfo-full:osaka,2027-06-01,2027-06-29,2026-12-07,6060,observed
 sfo-full:osaka,2027-06-01,2027-06-29,2026-12-09,6060,observed
 sfo-full:osaka,2027-06-01,2027-06-29,2026-12-10,6097,observed
 sfo-full:osaka,2027-06-01,2027-06-29,2026-12-13,6097,observed
+sfo-full:osaka,2027-06-01,2027-06-29,2026-12-16,6097,observed
 sfo-full:osaka,2027-06-09,,2026-12-07,3728,observed
 sfo-full:osaka,2027-06-09,,2026-12-08,3728,observed
 sfo-full:osaka,2027-06-09,,2026-12-09,3733,observed
@@ -33240,6 +33255,7 @@ sfo-full:osaka,2027-06-09,2027-06-23,2026-12-09,7471,observed
 sfo-full:osaka,2027-06-09,2027-06-23,2026-12-10,7471,observed
 sfo-full:osaka,2027-06-09,2027-06-23,2026-12-12,6740,observed
 sfo-full:osaka,2027-06-09,2027-06-23,2026-12-15,6740,observed
+sfo-full:osaka,2027-06-09,2027-06-23,2026-12-16,6255,observed
 sfo-full:osaka,2027-06-09,2027-06-30,2026-12-07,6064,observed
 sfo-full:osaka,2027-06-09,2027-06-30,2026-12-09,6064,observed
 sfo-full:osaka,2027-06-09,2027-06-30,2026-12-15,6101,observed
@@ -33659,6 +33675,7 @@ sfo-full:tokyo,2027-06-09,,2026-12-16,3750,observed
 sfo-full:tokyo,2027-06-09,2027-06-23,2026-12-07,6057,observed
 sfo-full:tokyo,2027-06-09,2027-06-23,2026-12-11,7648,observed
 sfo-full:tokyo,2027-06-09,2027-06-23,2026-12-15,6094,observed
+sfo-full:tokyo,2027-06-09,2027-06-23,2026-12-16,7648,observed
 sfo-full:tokyo,2027-06-09,2027-06-30,2026-12-07,6057,observed
 sfo-full:tokyo,2027-06-09,2027-06-30,2026-12-10,6094,observed
 sfo-full:tokyo,2027-06-09,2027-06-30,2026-12-13,6094,observed
@@ -33794,7 +33811,7 @@ sfo-full:tokyo:back,2027-05-22,,2026-12-11,2757,observed
 sfo-full:tokyo:back,2027-05-22,,2026-12-12,2757,observed
 sfo-full:tokyo:back,2027-05-22,,2026-12-13,2754,observed
 sfo-full:tokyo:back,2027-05-22,,2026-12-15,2747,observed
-sfo-full:tokyo:back,2027-05-22,,2026-12-16,2744,observed
+sfo-full:tokyo:back,2027-05-22,,2026-12-16,2740,observed
 sfo-full:tokyo:back,2027-05-29,,2026-12-07,2762,observed
 sfo-full:tokyo:back,2027-05-29,,2026-12-11,2578,observed
 sfo-full:tokyo:back,2027-05-29,,2026-12-12,2578,observed
