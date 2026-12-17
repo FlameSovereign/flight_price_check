@@ -7,5 +7,5 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-12,hold,rt,A1,4398,2027-07-19,2027-08-09,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-NRT（JAL）,SEA
 2026-12-13,hold,rt,A1,4398,2027-07-19,2027-08-09,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 全服务航司 · SEA-NRT（JAL）,SEA
 2026-12-15,hold,rt,A1,4398,2027-07-19,2027-08-02,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-NRT（JAL）,SEA
-2026-12-16,pass,rt,A1,5189,2027-05-24,2027-06-07,osaka,"$5,000–5,500 之间，D-95 之前不买",西雅图出发 · 任意航司 · SEA-KIX（Alaska）,SEA
+2026-12-16,hold,rt,A1,4398,2027-07-19,2027-08-09,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-NRT（JAL）,SEA
 2026-12-17,pass,rt,A1,6101,2027-06-09,2027-06-30,osaka,"> $5,500，兜底点（D-80）之前不买",旧金山出发 · 全服务航司 · SFO-YVR-KIX（Air Canada）,SFO
