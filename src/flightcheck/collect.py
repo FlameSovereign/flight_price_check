@@ -144,10 +144,26 @@ def _tidy(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def _merge_csv(path: Path, new: pd.DataFrame, key: list[str]) -> None:
+def _keep_prices(old: pd.DataFrame, new: pd.DataFrame, key: list[str]) -> pd.DataFrame:
+    """The `new` observation rows to write. A same-day rerun often gets an empty page from
+    Google for a search the earlier run priced: drop such a row so the earlier price stays.
+    Only for the very same search (same URL), so a watchlist edit never keeps a stale price."""
+    cols = key + ["url"]
+    if not all(c in df for df in (old, new) for c in cols + ["price"]):
+        return new
+    priced = set(map(tuple, old.loc[old["price"] != "", cols].to_numpy()))
+    wiped = [p == "" and tuple(k) in priced for p, k in zip(new["price"], new[cols].to_numpy())]
+    return new[[not w for w in wiped]]
+
+
+def _merge_csv(path: Path, new: pd.DataFrame, key: list[str], *, keep=None) -> None:
+    """Add `new` rows to the CSV at `path`; a row with the same `key` replaces the old one.
+    `keep(old, new, key)`, if given, picks which new rows to write."""
     new = pd.read_csv(io.StringIO(_tidy(new).to_csv(index=False)), dtype=str, keep_default_na=False)
     if path.exists() and path.stat().st_size:
         old = pd.read_csv(path, dtype=str, keep_default_na=False)
+        if keep is not None:
+            new = keep(old, new, key)
         new = pd.concat([old, new], ignore_index=True)
     new = new.drop_duplicates(subset=key, keep="last").sort_values(key)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -166,7 +182,8 @@ def _done(data_dir: Path, today: date) -> set[tuple[str, str, str]]:
 
 def _save(data_dir: Path, today: date, observations: list, history: list, itineraries: list) -> None:
     if observations:
-        _merge_csv(data_dir / "observations.csv", pd.DataFrame(observations), ["run_date", "series_key", "depart", "ret"])
+        _merge_csv(data_dir / "observations.csv", pd.DataFrame(observations), ["run_date", "series_key", "depart", "ret"],
+                   keep=_keep_prices)
     if history:
         _merge_csv(data_dir / "history.csv", pd.DataFrame(history), HISTORY_KEY)
     if itineraries:

@@ -1,3 +1,4 @@
+from dataclasses import replace
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -293,6 +294,43 @@ def test_same_day_rerun_merges_itineraries(tmp_path):
     assert not after.duplicated(subset=key).any()  # re-fetched searches replaced, not appended
     kept = before.merge(after[key], on=key, how="left", indicator=True)
     assert (kept["_merge"] == "both").all()  # nothing from the first run was lost
+
+
+def test_same_day_rerun_keeps_prices_an_empty_page_would_wipe(tmp_path):
+    wl = config.load(FIXTURE)
+    wl.request_delay = 0
+    today = date(2026, 10, 11)
+    first = collect.collect(wl, tmp_path, today=today, limit=8, fetch=_fake_fetch, log=lambda *_: None)
+    assert first["total_price"].notna().all()
+
+    # The rerun gets Google's empty page for every search but one, which now
+    # comes back $1 cheaper.
+    priced_url = next(j for j in wl.jobs(today)[:8] if j.positioning is None).search.url()
+
+    def mostly_empty(search):
+        if search.url() == priced_url:
+            result = _fake_fetch(search)
+            return google.Result([replace(it, price=it.price - 1) for it in result.itineraries], result.insight)
+        return google.Result([], None)
+
+    collect.collect(wl, tmp_path, today=today, limit=8, fetch=mostly_empty, log=lambda *_: None)
+    after = pd.read_csv(tmp_path / "observations.csv", dtype={"ret": str}, keep_default_na=False)
+    assert len(after) == 8
+    assert (after["total_price"] != "").all()  # nothing the first run priced was wiped
+    key = ["series_key", "depart", "ret"]
+    merged = first.astype({"ret": str}).merge(after, on=key, suffixes=("_first", "_after"))
+    changed = merged[merged["price_first"].astype(int) != merged["price_after"].astype(int)]
+    assert len(changed) == 1  # the one search the rerun priced took the newer price
+    assert int(changed["price_after"].iloc[0]) == int(changed["price_first"].iloc[0]) - 1
+
+    # After a watchlist edit the same series is a different search (another URL):
+    # an empty page must not leave the old search's price standing.
+    wl.strategies = [replace(s, airlines=("NH",)) if s.key == "atl-tk" else s for s in wl.strategies]
+    collect.collect(wl, tmp_path, today=today, limit=8, fetch=lambda s: google.Result([], None), log=lambda *_: None)
+    final = pd.read_csv(tmp_path / "observations.csv", dtype=str, keep_default_na=False)
+    edited = final["strategy"] == "atl-tk"
+    assert edited.any() and (final.loc[edited, "price"] == "").all()
+    assert (final.loc[~edited, "total_price"] != "").all()
 
 
 def test_label_window_does_not_span_a_gap():
