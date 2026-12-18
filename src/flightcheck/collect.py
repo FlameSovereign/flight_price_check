@@ -50,6 +50,7 @@ def run_job(job: Job, today: date, fetch=google.search) -> tuple[dict, list[dict
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "series_key": job.series_key,
         "strategy": job.strategy.key,
+        "origin": job.origin,  # the airport the trip leaves from and comes back to
         "city": job.city,
         "depart": job.depart.isoformat(),
         "ret": job.ret.isoformat() if job.ret else "",
@@ -107,8 +108,8 @@ def run_job(job: Job, today: date, fetch=google.search) -> tuple[dict, list[dict
     history = []
     # The embedded history tracks Google's unfiltered cheapest price, so it only
     # matches our number when no local `via` filter changed the answer. Google
-    # dates each point by the origin's calendar, so a return leg from China
-    # searched after 16:00 UTC already has a point for tomorrow: leave it out.
+    # dates each point by the origin's calendar, so a return leg from Asia (Japan
+    # is UTC+9) searched after 15:00 UTC already has a point for tomorrow: leave it out.
     points = [(d, p) for d, p in insight.history if d <= today] if insight else []
     if points and not job.strategy.via:
         history = [{**base, "obs_date": d.isoformat(), "price": p, "source": "google"} for d, p in points]
@@ -143,10 +144,26 @@ def _tidy(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def _merge_csv(path: Path, new: pd.DataFrame, key: list[str]) -> None:
+def _keep_prices(old: pd.DataFrame, new: pd.DataFrame, key: list[str]) -> pd.DataFrame:
+    """The `new` observation rows to write. A same-day rerun often gets an empty page from
+    Google for a search the earlier run priced: drop such a row so the earlier price stays.
+    Only for the very same search (same URL), so a watchlist edit never keeps a stale price."""
+    cols = key + ["url"]
+    if not all(c in df for df in (old, new) for c in cols + ["price"]):
+        return new
+    priced = set(map(tuple, old.loc[old["price"] != "", cols].to_numpy()))
+    wiped = [p == "" and tuple(k) in priced for p, k in zip(new["price"], new[cols].to_numpy())]
+    return new[[not w for w in wiped]]
+
+
+def _merge_csv(path: Path, new: pd.DataFrame, key: list[str], *, keep=None) -> None:
+    """Add `new` rows to the CSV at `path`; a row with the same `key` replaces the old one.
+    `keep(old, new, key)`, if given, picks which new rows to write."""
     new = pd.read_csv(io.StringIO(_tidy(new).to_csv(index=False)), dtype=str, keep_default_na=False)
     if path.exists() and path.stat().st_size:
         old = pd.read_csv(path, dtype=str, keep_default_na=False)
+        if keep is not None:
+            new = keep(old, new, key)
         new = pd.concat([old, new], ignore_index=True)
     new = new.drop_duplicates(subset=key, keep="last").sort_values(key)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -165,7 +182,8 @@ def _done(data_dir: Path, today: date) -> set[tuple[str, str, str]]:
 
 def _save(data_dir: Path, today: date, observations: list, history: list, itineraries: list) -> None:
     if observations:
-        _merge_csv(data_dir / "observations.csv", pd.DataFrame(observations), ["run_date", "series_key", "depart", "ret"])
+        _merge_csv(data_dir / "observations.csv", pd.DataFrame(observations), ["run_date", "series_key", "depart", "ret"],
+                   keep=_keep_prices)
     if history:
         _merge_csv(data_dir / "history.csv", pd.DataFrame(history), HISTORY_KEY)
     if itineraries:
@@ -197,7 +215,8 @@ def collect(
     today = today or local_today()
     jobs = watchlist.jobs(today)
     if only:
-        jobs = [j for j in jobs if j.strategy.key in only or j.city in only or j.leg in only]
+        jobs = [j for j in jobs if j.strategy.key in only or j.city in only or j.leg in only
+                or any(o in only for o in j.strategy.origin)]
     if resume:
         done = _done(data_dir, today)
         jobs = [j for j in jobs if (j.series_key, j.depart.isoformat(), j.ret.isoformat() if j.ret else "") not in done]
@@ -206,7 +225,7 @@ def collect(
     log(f"{len(jobs)} searches for {today}")
     if max_minutes and len(jobs) * SECONDS_PER_SEARCH > max_minutes * 60:
         log(f"warning: {len(jobs)} searches take about {len(jobs) * SECONDS_PER_SEARCH / 60:.0f} min, more than the "
-            f"{max_minutes:g} min budget; raise step_days or round_trip_every in [dates] to search fewer dates")
+            f"{max_minutes:g} min budget; raise step_days or round_trip_every, or list fewer stays, in [dates]")
     if not jobs:
         log("nothing to search: every date in the watchlist has passed (or --only matched nothing); update [dates]")
         return pd.DataFrame()
