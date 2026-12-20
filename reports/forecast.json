@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-20",
   "checkpoints": [
     "2027-01-01",
     "2027-02-01",
@@ -8,190 +8,32 @@
   ],
   "legs": [
     {
-      "series_key": "sea-any:tokyo",
-      "strategy": "sea-any",
-      "city": "tokyo",
-      "kind": "out",
-      "depart": "2027-05-08",
-      "price": 2117.0,
-      "range30": [
-        1929.9277563705746,
-        2675.378382866258,
-        3148.8309034206573
-      ],
-      "target": 2450.0,
-      "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "origin": "SEA"
-    },
-    {
-      "series_key": "sfo-any:tokyo",
-      "strategy": "sfo-any",
-      "city": "tokyo",
-      "kind": "out",
-      "depart": "2027-05-08",
-      "price": 2184.0,
-      "range30": [
-        2100.8810251426426,
-        2174.9939045670562,
-        2394.7083936578497
-      ],
-      "target": 2450.0,
-      "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "origin": "SFO"
-    },
-    {
-      "series_key": "lax-any:tokyo",
-      "strategy": "lax-any",
-      "city": "tokyo",
-      "kind": "out",
-      "depart": "2027-06-01",
-      "price": 2334.0,
-      "range30": [
-        2121.953879224617,
-        2324.4537424514942,
-        2386.957630717846
-      ],
-      "target": 2450.0,
-      "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "origin": "LAX"
-    },
-    {
-      "series_key": "lax-any:osaka",
-      "strategy": "lax-any",
-      "city": "osaka",
-      "kind": "out",
-      "depart": "2027-05-16",
-      "price": 2445.0,
-      "range30": [
-        2382.3710515872262,
-        2444.248703867729,
-        2645.4879551345416
-      ],
-      "target": 2450.0,
-      "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "origin": "LAX"
-    },
-    {
-      "series_key": "sea-any:tokyo:back",
-      "strategy": "sea-any",
-      "city": "tokyo",
-      "kind": "back",
-      "depart": "2027-07-23",
-      "price": 1688.0,
-      "range30": [
-        1641.0498509407173,
-        1828.2186572720784,
-        2345.3374681688706
-      ],
-      "target": 2050.0,
-      "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "origin": "SEA"
-    },
-    {
-      "series_key": "lax-any:tokyo:back",
-      "strategy": "lax-any",
-      "city": "tokyo",
-      "kind": "back",
-      "depart": "2027-07-24",
-      "price": 1688.0,
-      "range30": [
-        1607.766727425422,
-        1696.8838761973614,
-        1869.609568908417
-      ],
-      "target": 2050.0,
-      "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
-      ],
-      "origin": "LAX"
-    },
-    {
       "series_key": "lax-any:osaka:back",
       "strategy": "lax-any",
       "city": "osaka",
       "kind": "back",
-      "depart": "2027-06-07",
-      "price": 1691.0,
+      "depart": "2027-08-08",
+      "price": 2501.0,
       "range30": [
-        1628.2389067088259,
-        1707.3850899188435,
-        2149.6723435524864
+        1684.882898704824,
+        2070.3843304777843,
+        2727.5126961869837
       ],
-      "target": 2050.0,
+      "target": 2300.0,
       "hit": [
-        1.0,
-        1.0,
-        1.0,
-        1.0
+        0.38125000000000003,
+        0.74075,
+        0.8415,
+        0.9045000000000001
       ],
       "origin": "LAX"
-    },
-    {
-      "series_key": "sfo-any:osaka:back",
-      "strategy": "sfo-any",
-      "city": "osaka",
-      "kind": "back",
-      "depart": "2027-07-24",
-      "price": 2052.0,
-      "range30": [
-        1693.3951926796526,
-        2062.292414943747,
-        2594.1320605498286
-      ],
-      "target": 2050.0,
-      "hit": [
-        0.82975,
-        0.9545,
-        0.98525,
-        0.9962500000000001
-      ],
-      "origin": "SFO"
     }
   ],
-  "target": 4500.0,
-  "split": [
-    2450.0,
-    2050.0
-  ],
-  "pair_hit": [
-    1.0,
-    1.0,
-    1.0,
-    1.0
-  ],
+  "target": null,
+  "split": null,
+  "pair_hit": [],
   "status": "ok",
-  "origin": "LAX",
-  "pair": [
-    3,
-    6
-  ],
+  "origin": null,
+  "pair": null,
   "transfer": 0.0
 }

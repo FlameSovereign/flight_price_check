@@ -11,3 +11,4 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-17,pass,rt,A1,6101,2027-06-09,2027-06-30,osaka,"> $5,500，兜底点（D-80）之前不买",旧金山出发 · 全服务航司 · SFO-YVR-KIX（Air Canada）,SFO
 2026-12-18,pass,rt,A1,5819,2027-06-01,2027-06-15,osaka,"> $5,500，兜底点（D-80）之前不买",西雅图出发 · 全服务航司 · SEA-HNL-KIX（Alaska）,SEA
 2026-12-19,pass,rt,A1,5936,2027-05-24,2027-06-07,osaka,"> $5,500，兜底点（D-80）之前不买",旧金山出发 · 任意航司 · SFO-TPE-KIX（EVA Air）,SFO
+2026-12-20,pass,rt,A1,5132,2027-07-03,2027-07-31,tokyo,"$5,000–5,500 之间，D-95 之前不买",西雅图出发 · 任意航司 · SEA-YVR-NRT（Air Canada）,SEA
