@@ -14,3 +14,4 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-20,pass,rt,A1,5132,2027-07-03,2027-07-31,tokyo,"$5,000–5,500 之间，D-95 之前不买",西雅图出发 · 任意航司 · SEA-YVR-NRT（Air Canada）,SEA
 2026-12-21,hold,rt,A1,4087,2027-07-27,2027-08-17,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-YVR-NRT（Air Canada）,SEA
 2026-12-22,hold,rt,A1,4087,2027-07-27,2027-08-17,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 全服务航司 · SEA-YVR-NRT（Air Canada）,SEA
+2026-12-23,hold,rt,A1,4467,2027-06-25,2027-07-16,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-YVR-NRT（Air Canada）,SEA
