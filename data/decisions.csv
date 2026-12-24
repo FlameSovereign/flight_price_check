@@ -15,3 +15,4 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-21,hold,rt,A1,4087,2027-07-27,2027-08-17,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-YVR-NRT（Air Canada）,SEA
 2026-12-22,hold,rt,A1,4087,2027-07-27,2027-08-17,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 全服务航司 · SEA-YVR-NRT（Air Canada）,SEA
 2026-12-23,hold,rt,A1,4467,2027-06-25,2027-07-16,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 任意航司 · SEA-YVR-NRT（Air Canada）,SEA
+2026-12-24,pass,pair,A1,6412,2027-06-01,2027-06-21,osaka/tokyo,两张单程只在兜底点（D-80）才考虑，之前先别动,"去 SEA-YVR-KIX（Air Canada）$3,469 + 回 NRT-TPE-SEA（China Airlines）$2,643 + 换城市 $150 + 分票风险 $150",SEA
