@@ -22,3 +22,4 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-28,pass,pair,A1,5992,2027-05-24,2027-06-07,osaka,两张单程只在兜底点（D-80）才考虑，之前先别动,"去 SEA-YVR-KIX（Air Canada）$3,469 + 回 KIX-TPE-SEA（China Airlines）$2,373 + 分票风险 $150",SEA
 2026-12-29,hold,rt,A1,4701,2027-06-01,2027-06-22,osaka,"≤ $5,000，还没有 14 天价格历史，用 24 小时取消代替“等”：买",西雅图出发 · 任意航司 · SEA-YVR-KIX（Air Canada）,SEA
 2026-12-30,hold,rt,A1,4087,2027-07-27,2027-08-10,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 全服务航司 · SEA-YVR-NRT（Air Canada）,SEA
+2026-12-31,pass,rt,A1,5858,2027-06-09,2027-07-07,osaka,"> $5,500，兜底点（D-80）之前不买",旧金山出发 · 任意航司 · SFO-TPE-KIX（China Airlines）,SFO
