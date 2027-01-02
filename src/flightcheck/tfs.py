@@ -4,7 +4,7 @@
 project needs are encoded by hand, so no protobuf dependency is required.
 Field numbers follow the schema reverse-engineered by the fast-flights project
 (https://github.com/AWeirdDev/flights); `to_airport` and `from_airport` are
-repeated, which is what lets one search cover a whole metro area (PVG + SHA).
+repeated, which is what lets one search cover a whole metro area (HND + NRT).
 """
 
 from __future__ import annotations
