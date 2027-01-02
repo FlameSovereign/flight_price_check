@@ -24,3 +24,4 @@ date,action,kind,tier,total,depart,ret,city,reason,desc,origin
 2026-12-30,hold,rt,A1,4087,2027-07-27,2027-08-10,tokyo,"≤ 目标 $4,500：当天买",西雅图出发 · 全服务航司 · SEA-YVR-NRT（Air Canada）,SEA
 2026-12-31,pass,rt,A1,5858,2027-06-09,2027-07-07,osaka,"> $5,500，兜底点（D-80）之前不买",旧金山出发 · 任意航司 · SFO-TPE-KIX（China Airlines）,SFO
 2027-01-01,pass,,,,,,,,,
+2027-01-02,pass,,,,,,,,,
